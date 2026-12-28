@@ -3,12 +3,11 @@
 **Proyek Kelompok — Mata Kuliah Visualisasi Data dan Informasi**  
 **Sektor Industri:** Sektor 1 — Kesehatan (Prevalensi Stunting, BOR Rumah Sakit, Distribusi Tenaga Medis, dan Beban Penyakit 34 Provinsi)
 
-> **Identitas Proyek & Akses Publik:**
-> - **Anggota 1:** Mohamad Rizal Rahmadi (`230660121114`)
-> - **Anggota 2–5:** `[Anggota 2 — NIM]`, `[Anggota 3 — NIM]`, `[Anggota 4 — NIM]`, `[Anggota 5 — NIM]`
+> **Kelompok 8 & Akses Publik:**
+> - **Anggota Kelompok:** Mohamad Rizal Rahmadi (`230660121114`), Muhamad Fazri Fadilah (`230660121131`), Adin Setia Mulya (`230660121143`), Dede Maulana Abdan Syakur (`230660121150`), Muslim Suryadiwangsa (`230660121163`)
 > - **URL Domain Publik (Peta 3D WebGL · HTTP 200 OK):** https://nusasehat-analytics.vercel.app *(aktif tanpa login)*
 > - **URL Alternatif (Peta 2D Plotly):** https://nusasehat-analytics.vercel.app/2d
-> - **Repositori GitHub:** https://github.com/Jayouss/nusasehat-analytics
+> - **Repositori GitHub Publik:** https://github.com/Jayouss/nusasehat-analytics
 
 ---
 
