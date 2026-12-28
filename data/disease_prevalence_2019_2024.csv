@@ -1,0 +1,1225 @@
+province_code,province,region,year,disease,category,prevalence_value,unit
+ID-AC,Aceh,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),32.98,% Dewasa ≥18 thn
+ID-AC,Aceh,Sumatera,2019,ISPA,Penyakit Menular (PM),8.85,% Period Prevalence
+ID-AC,Aceh,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.92,% Dewasa ≥15 thn
+ID-AC,Aceh,Sumatera,2019,Diare Balita,Penyakit Menular (PM),8.41,% Balita
+ID-AC,Aceh,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.53,Per 1.000 Penduduk
+ID-AC,Aceh,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),4.56,Per 10.000 Penduduk
+ID-AC,Aceh,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),27.22,% Dewasa ≥18 thn
+ID-AC,Aceh,Sumatera,2020,ISPA,Penyakit Menular (PM),10.25,% Period Prevalence
+ID-AC,Aceh,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.67,% Dewasa ≥15 thn
+ID-AC,Aceh,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.64,% Balita
+ID-AC,Aceh,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.61,Per 1.000 Penduduk
+ID-AC,Aceh,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.44,Per 10.000 Penduduk
+ID-AC,Aceh,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),30.65,% Dewasa ≥18 thn
+ID-AC,Aceh,Sumatera,2021,ISPA,Penyakit Menular (PM),11.38,% Period Prevalence
+ID-AC,Aceh,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.74,% Dewasa ≥15 thn
+ID-AC,Aceh,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.05,% Balita
+ID-AC,Aceh,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.72,Per 1.000 Penduduk
+ID-AC,Aceh,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),3.02,Per 10.000 Penduduk
+ID-AC,Aceh,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),28.58,% Dewasa ≥18 thn
+ID-AC,Aceh,Sumatera,2022,ISPA,Penyakit Menular (PM),9.16,% Period Prevalence
+ID-AC,Aceh,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.66,% Dewasa ≥15 thn
+ID-AC,Aceh,Sumatera,2022,Diare Balita,Penyakit Menular (PM),6.32,% Balita
+ID-AC,Aceh,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),3.9,Per 1.000 Penduduk
+ID-AC,Aceh,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.58,Per 10.000 Penduduk
+ID-AC,Aceh,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),28.28,% Dewasa ≥18 thn
+ID-AC,Aceh,Sumatera,2023,ISPA,Penyakit Menular (PM),8.46,% Period Prevalence
+ID-AC,Aceh,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.91,% Dewasa ≥15 thn
+ID-AC,Aceh,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.24,% Balita
+ID-AC,Aceh,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),3.79,Per 1.000 Penduduk
+ID-AC,Aceh,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.42,Per 10.000 Penduduk
+ID-AC,Aceh,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),27.75,% Dewasa ≥18 thn
+ID-AC,Aceh,Sumatera,2024,ISPA,Penyakit Menular (PM),7.92,% Period Prevalence
+ID-AC,Aceh,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.29,% Dewasa ≥15 thn
+ID-AC,Aceh,Sumatera,2024,Diare Balita,Penyakit Menular (PM),5.93,% Balita
+ID-AC,Aceh,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.68,Per 1.000 Penduduk
+ID-AC,Aceh,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),4.95,Per 10.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),29.28,% Dewasa ≥18 thn
+ID-SU,Sumatera Utara,Sumatera,2019,ISPA,Penyakit Menular (PM),9.01,% Period Prevalence
+ID-SU,Sumatera Utara,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.28,% Dewasa ≥15 thn
+ID-SU,Sumatera Utara,Sumatera,2019,Diare Balita,Penyakit Menular (PM),8.16,% Balita
+ID-SU,Sumatera Utara,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.62,Per 1.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),5.18,Per 10.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),29.49,% Dewasa ≥18 thn
+ID-SU,Sumatera Utara,Sumatera,2020,ISPA,Penyakit Menular (PM),10.97,% Period Prevalence
+ID-SU,Sumatera Utara,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.66,% Dewasa ≥15 thn
+ID-SU,Sumatera Utara,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.54,% Balita
+ID-SU,Sumatera Utara,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.55,Per 1.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.77,Per 10.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),27.15,% Dewasa ≥18 thn
+ID-SU,Sumatera Utara,Sumatera,2021,ISPA,Penyakit Menular (PM),11.67,% Period Prevalence
+ID-SU,Sumatera Utara,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.81,% Dewasa ≥15 thn
+ID-SU,Sumatera Utara,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.47,% Balita
+ID-SU,Sumatera Utara,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.57,Per 1.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),3.06,Per 10.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),27.8,% Dewasa ≥18 thn
+ID-SU,Sumatera Utara,Sumatera,2022,ISPA,Penyakit Menular (PM),8.65,% Period Prevalence
+ID-SU,Sumatera Utara,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.69,% Dewasa ≥15 thn
+ID-SU,Sumatera Utara,Sumatera,2022,Diare Balita,Penyakit Menular (PM),6.96,% Balita
+ID-SU,Sumatera Utara,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),4.07,Per 1.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.95,Per 10.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),29.11,% Dewasa ≥18 thn
+ID-SU,Sumatera Utara,Sumatera,2023,ISPA,Penyakit Menular (PM),8.94,% Period Prevalence
+ID-SU,Sumatera Utara,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.04,% Dewasa ≥15 thn
+ID-SU,Sumatera Utara,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.34,% Balita
+ID-SU,Sumatera Utara,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),4.26,Per 1.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.49,Per 10.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),28.78,% Dewasa ≥18 thn
+ID-SU,Sumatera Utara,Sumatera,2024,ISPA,Penyakit Menular (PM),8.33,% Period Prevalence
+ID-SU,Sumatera Utara,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.94,% Dewasa ≥15 thn
+ID-SU,Sumatera Utara,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.46,% Balita
+ID-SU,Sumatera Utara,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.94,Per 1.000 Penduduk
+ID-SU,Sumatera Utara,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),5.03,Per 10.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),29.11,% Dewasa ≥18 thn
+ID-SB,Sumatera Barat,Sumatera,2019,ISPA,Penyakit Menular (PM),8.63,% Period Prevalence
+ID-SB,Sumatera Barat,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.48,% Dewasa ≥15 thn
+ID-SB,Sumatera Barat,Sumatera,2019,Diare Balita,Penyakit Menular (PM),7.89,% Balita
+ID-SB,Sumatera Barat,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.7,Per 1.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),4.67,Per 10.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),30.33,% Dewasa ≥18 thn
+ID-SB,Sumatera Barat,Sumatera,2020,ISPA,Penyakit Menular (PM),10.67,% Period Prevalence
+ID-SB,Sumatera Barat,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.49,% Dewasa ≥15 thn
+ID-SB,Sumatera Barat,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.01,% Balita
+ID-SB,Sumatera Barat,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.18,Per 1.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.45,Per 10.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),26.48,% Dewasa ≥18 thn
+ID-SB,Sumatera Barat,Sumatera,2021,ISPA,Penyakit Menular (PM),11.14,% Period Prevalence
+ID-SB,Sumatera Barat,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.09,% Dewasa ≥15 thn
+ID-SB,Sumatera Barat,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.29,% Balita
+ID-SB,Sumatera Barat,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.77,Per 1.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),2.86,Per 10.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),29.21,% Dewasa ≥18 thn
+ID-SB,Sumatera Barat,Sumatera,2022,ISPA,Penyakit Menular (PM),9.01,% Period Prevalence
+ID-SB,Sumatera Barat,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.47,% Dewasa ≥15 thn
+ID-SB,Sumatera Barat,Sumatera,2022,Diare Balita,Penyakit Menular (PM),7.36,% Balita
+ID-SB,Sumatera Barat,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),3.97,Per 1.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.59,Per 10.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),30.32,% Dewasa ≥18 thn
+ID-SB,Sumatera Barat,Sumatera,2023,ISPA,Penyakit Menular (PM),9.06,% Period Prevalence
+ID-SB,Sumatera Barat,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.85,% Dewasa ≥15 thn
+ID-SB,Sumatera Barat,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.67,% Balita
+ID-SB,Sumatera Barat,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),3.86,Per 1.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.12,Per 10.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),30.74,% Dewasa ≥18 thn
+ID-SB,Sumatera Barat,Sumatera,2024,ISPA,Penyakit Menular (PM),8.01,% Period Prevalence
+ID-SB,Sumatera Barat,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.97,% Dewasa ≥15 thn
+ID-SB,Sumatera Barat,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.52,% Balita
+ID-SB,Sumatera Barat,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.54,Per 1.000 Penduduk
+ID-SB,Sumatera Barat,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),5.12,Per 10.000 Penduduk
+ID-RI,Riau,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),29.22,% Dewasa ≥18 thn
+ID-RI,Riau,Sumatera,2019,ISPA,Penyakit Menular (PM),8.82,% Period Prevalence
+ID-RI,Riau,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.22,% Dewasa ≥15 thn
+ID-RI,Riau,Sumatera,2019,Diare Balita,Penyakit Menular (PM),8.63,% Balita
+ID-RI,Riau,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.61,Per 1.000 Penduduk
+ID-RI,Riau,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),4.77,Per 10.000 Penduduk
+ID-RI,Riau,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),28.49,% Dewasa ≥18 thn
+ID-RI,Riau,Sumatera,2020,ISPA,Penyakit Menular (PM),10.93,% Period Prevalence
+ID-RI,Riau,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.93,% Dewasa ≥15 thn
+ID-RI,Riau,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.54,% Balita
+ID-RI,Riau,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.28,Per 1.000 Penduduk
+ID-RI,Riau,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.58,Per 10.000 Penduduk
+ID-RI,Riau,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),30.85,% Dewasa ≥18 thn
+ID-RI,Riau,Sumatera,2021,ISPA,Penyakit Menular (PM),11.48,% Period Prevalence
+ID-RI,Riau,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.38,% Dewasa ≥15 thn
+ID-RI,Riau,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.41,% Balita
+ID-RI,Riau,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.94,Per 1.000 Penduduk
+ID-RI,Riau,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),3.16,Per 10.000 Penduduk
+ID-RI,Riau,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),27.91,% Dewasa ≥18 thn
+ID-RI,Riau,Sumatera,2022,ISPA,Penyakit Menular (PM),9.65,% Period Prevalence
+ID-RI,Riau,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.06,% Dewasa ≥15 thn
+ID-RI,Riau,Sumatera,2022,Diare Balita,Penyakit Menular (PM),6.98,% Balita
+ID-RI,Riau,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),4.22,Per 1.000 Penduduk
+ID-RI,Riau,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.64,Per 10.000 Penduduk
+ID-RI,Riau,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),27.63,% Dewasa ≥18 thn
+ID-RI,Riau,Sumatera,2023,ISPA,Penyakit Menular (PM),8.26,% Period Prevalence
+ID-RI,Riau,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.24,% Dewasa ≥15 thn
+ID-RI,Riau,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.53,% Balita
+ID-RI,Riau,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),3.76,Per 1.000 Penduduk
+ID-RI,Riau,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.33,Per 10.000 Penduduk
+ID-RI,Riau,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),30.05,% Dewasa ≥18 thn
+ID-RI,Riau,Sumatera,2024,ISPA,Penyakit Menular (PM),8.25,% Period Prevalence
+ID-RI,Riau,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.29,% Dewasa ≥15 thn
+ID-RI,Riau,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.43,% Balita
+ID-RI,Riau,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.65,Per 1.000 Penduduk
+ID-RI,Riau,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),4.67,Per 10.000 Penduduk
+ID-JA,Jambi,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),28.14,% Dewasa ≥18 thn
+ID-JA,Jambi,Sumatera,2019,ISPA,Penyakit Menular (PM),9.61,% Period Prevalence
+ID-JA,Jambi,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.66,% Dewasa ≥15 thn
+ID-JA,Jambi,Sumatera,2019,Diare Balita,Penyakit Menular (PM),8.25,% Balita
+ID-JA,Jambi,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.31,Per 1.000 Penduduk
+ID-JA,Jambi,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),5.11,Per 10.000 Penduduk
+ID-JA,Jambi,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),29.27,% Dewasa ≥18 thn
+ID-JA,Jambi,Sumatera,2020,ISPA,Penyakit Menular (PM),10.99,% Period Prevalence
+ID-JA,Jambi,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.07,% Dewasa ≥15 thn
+ID-JA,Jambi,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.92,% Balita
+ID-JA,Jambi,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.41,Per 1.000 Penduduk
+ID-JA,Jambi,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.52,Per 10.000 Penduduk
+ID-JA,Jambi,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),30.58,% Dewasa ≥18 thn
+ID-JA,Jambi,Sumatera,2021,ISPA,Penyakit Menular (PM),11.2,% Period Prevalence
+ID-JA,Jambi,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.87,% Dewasa ≥15 thn
+ID-JA,Jambi,Sumatera,2021,Diare Balita,Penyakit Menular (PM),6.93,% Balita
+ID-JA,Jambi,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.75,Per 1.000 Penduduk
+ID-JA,Jambi,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),2.89,Per 10.000 Penduduk
+ID-JA,Jambi,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),31.28,% Dewasa ≥18 thn
+ID-JA,Jambi,Sumatera,2022,ISPA,Penyakit Menular (PM),9.63,% Period Prevalence
+ID-JA,Jambi,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.45,% Dewasa ≥15 thn
+ID-JA,Jambi,Sumatera,2022,Diare Balita,Penyakit Menular (PM),6.6,% Balita
+ID-JA,Jambi,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),4.0,Per 1.000 Penduduk
+ID-JA,Jambi,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.7,Per 10.000 Penduduk
+ID-JA,Jambi,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),27.43,% Dewasa ≥18 thn
+ID-JA,Jambi,Sumatera,2023,ISPA,Penyakit Menular (PM),8.95,% Period Prevalence
+ID-JA,Jambi,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.34,% Dewasa ≥15 thn
+ID-JA,Jambi,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.08,% Balita
+ID-JA,Jambi,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),4.02,Per 1.000 Penduduk
+ID-JA,Jambi,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.42,Per 10.000 Penduduk
+ID-JA,Jambi,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),26.28,% Dewasa ≥18 thn
+ID-JA,Jambi,Sumatera,2024,ISPA,Penyakit Menular (PM),7.52,% Period Prevalence
+ID-JA,Jambi,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.82,% Dewasa ≥15 thn
+ID-JA,Jambi,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.65,% Balita
+ID-JA,Jambi,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.53,Per 1.000 Penduduk
+ID-JA,Jambi,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),5.13,Per 10.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),30.35,% Dewasa ≥18 thn
+ID-SS,Sumatera Selatan,Sumatera,2019,ISPA,Penyakit Menular (PM),9.39,% Period Prevalence
+ID-SS,Sumatera Selatan,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.0,% Dewasa ≥15 thn
+ID-SS,Sumatera Selatan,Sumatera,2019,Diare Balita,Penyakit Menular (PM),8.18,% Balita
+ID-SS,Sumatera Selatan,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.9,Per 1.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),4.86,Per 10.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),29.64,% Dewasa ≥18 thn
+ID-SS,Sumatera Selatan,Sumatera,2020,ISPA,Penyakit Menular (PM),10.56,% Period Prevalence
+ID-SS,Sumatera Selatan,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.03,% Dewasa ≥15 thn
+ID-SS,Sumatera Selatan,Sumatera,2020,Diare Balita,Penyakit Menular (PM),8.14,% Balita
+ID-SS,Sumatera Selatan,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.6,Per 1.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.25,Per 10.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),29.4,% Dewasa ≥18 thn
+ID-SS,Sumatera Selatan,Sumatera,2021,ISPA,Penyakit Menular (PM),11.16,% Period Prevalence
+ID-SS,Sumatera Selatan,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.21,% Dewasa ≥15 thn
+ID-SS,Sumatera Selatan,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.94,% Balita
+ID-SS,Sumatera Selatan,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.76,Per 1.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),3.16,Per 10.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),28.65,% Dewasa ≥18 thn
+ID-SS,Sumatera Selatan,Sumatera,2022,ISPA,Penyakit Menular (PM),9.7,% Period Prevalence
+ID-SS,Sumatera Selatan,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.86,% Dewasa ≥15 thn
+ID-SS,Sumatera Selatan,Sumatera,2022,Diare Balita,Penyakit Menular (PM),7.19,% Balita
+ID-SS,Sumatera Selatan,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),4.16,Per 1.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.44,Per 10.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),26.5,% Dewasa ≥18 thn
+ID-SS,Sumatera Selatan,Sumatera,2023,ISPA,Penyakit Menular (PM),8.47,% Period Prevalence
+ID-SS,Sumatera Selatan,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.83,% Dewasa ≥15 thn
+ID-SS,Sumatera Selatan,Sumatera,2023,Diare Balita,Penyakit Menular (PM),7.06,% Balita
+ID-SS,Sumatera Selatan,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),4.12,Per 1.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.35,Per 10.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),25.99,% Dewasa ≥18 thn
+ID-SS,Sumatera Selatan,Sumatera,2024,ISPA,Penyakit Menular (PM),7.83,% Period Prevalence
+ID-SS,Sumatera Selatan,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.43,% Dewasa ≥15 thn
+ID-SS,Sumatera Selatan,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.32,% Balita
+ID-SS,Sumatera Selatan,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),4.05,Per 1.000 Penduduk
+ID-SS,Sumatera Selatan,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),5.01,Per 10.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),29.36,% Dewasa ≥18 thn
+ID-BE,Bengkulu,Sumatera,2019,ISPA,Penyakit Menular (PM),9.09,% Period Prevalence
+ID-BE,Bengkulu,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.61,% Dewasa ≥15 thn
+ID-BE,Bengkulu,Sumatera,2019,Diare Balita,Penyakit Menular (PM),8.21,% Balita
+ID-BE,Bengkulu,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.69,Per 1.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),4.82,Per 10.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),29.23,% Dewasa ≥18 thn
+ID-BE,Bengkulu,Sumatera,2020,ISPA,Penyakit Menular (PM),10.48,% Period Prevalence
+ID-BE,Bengkulu,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.33,% Dewasa ≥15 thn
+ID-BE,Bengkulu,Sumatera,2020,Diare Balita,Penyakit Menular (PM),8.09,% Balita
+ID-BE,Bengkulu,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.37,Per 1.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.7,Per 10.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),26.81,% Dewasa ≥18 thn
+ID-BE,Bengkulu,Sumatera,2021,ISPA,Penyakit Menular (PM),10.63,% Period Prevalence
+ID-BE,Bengkulu,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.66,% Dewasa ≥15 thn
+ID-BE,Bengkulu,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.31,% Balita
+ID-BE,Bengkulu,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.65,Per 1.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),3.18,Per 10.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),27.33,% Dewasa ≥18 thn
+ID-BE,Bengkulu,Sumatera,2022,ISPA,Penyakit Menular (PM),9.18,% Period Prevalence
+ID-BE,Bengkulu,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.79,% Dewasa ≥15 thn
+ID-BE,Bengkulu,Sumatera,2022,Diare Balita,Penyakit Menular (PM),6.48,% Balita
+ID-BE,Bengkulu,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),4.34,Per 1.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.84,Per 10.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),28.25,% Dewasa ≥18 thn
+ID-BE,Bengkulu,Sumatera,2023,ISPA,Penyakit Menular (PM),9.1,% Period Prevalence
+ID-BE,Bengkulu,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.53,% Dewasa ≥15 thn
+ID-BE,Bengkulu,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.84,% Balita
+ID-BE,Bengkulu,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),3.8,Per 1.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.5,Per 10.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),25.59,% Dewasa ≥18 thn
+ID-BE,Bengkulu,Sumatera,2024,ISPA,Penyakit Menular (PM),8.26,% Period Prevalence
+ID-BE,Bengkulu,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.92,% Dewasa ≥15 thn
+ID-BE,Bengkulu,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.96,% Balita
+ID-BE,Bengkulu,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.6,Per 1.000 Penduduk
+ID-BE,Bengkulu,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),4.64,Per 10.000 Penduduk
+ID-LA,Lampung,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),28.89,% Dewasa ≥18 thn
+ID-LA,Lampung,Sumatera,2019,ISPA,Penyakit Menular (PM),9.01,% Period Prevalence
+ID-LA,Lampung,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.98,% Dewasa ≥15 thn
+ID-LA,Lampung,Sumatera,2019,Diare Balita,Penyakit Menular (PM),7.9,% Balita
+ID-LA,Lampung,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.8,Per 1.000 Penduduk
+ID-LA,Lampung,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),5.37,Per 10.000 Penduduk
+ID-LA,Lampung,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),28.09,% Dewasa ≥18 thn
+ID-LA,Lampung,Sumatera,2020,ISPA,Penyakit Menular (PM),10.7,% Period Prevalence
+ID-LA,Lampung,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.67,% Dewasa ≥15 thn
+ID-LA,Lampung,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.83,% Balita
+ID-LA,Lampung,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.7,Per 1.000 Penduduk
+ID-LA,Lampung,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.66,Per 10.000 Penduduk
+ID-LA,Lampung,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),27.51,% Dewasa ≥18 thn
+ID-LA,Lampung,Sumatera,2021,ISPA,Penyakit Menular (PM),11.01,% Period Prevalence
+ID-LA,Lampung,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.31,% Dewasa ≥15 thn
+ID-LA,Lampung,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.15,% Balita
+ID-LA,Lampung,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.65,Per 1.000 Penduduk
+ID-LA,Lampung,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),2.96,Per 10.000 Penduduk
+ID-LA,Lampung,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),29.72,% Dewasa ≥18 thn
+ID-LA,Lampung,Sumatera,2022,ISPA,Penyakit Menular (PM),9.53,% Period Prevalence
+ID-LA,Lampung,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.62,% Dewasa ≥15 thn
+ID-LA,Lampung,Sumatera,2022,Diare Balita,Penyakit Menular (PM),6.77,% Balita
+ID-LA,Lampung,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),4.02,Per 1.000 Penduduk
+ID-LA,Lampung,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.51,Per 10.000 Penduduk
+ID-LA,Lampung,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),27.13,% Dewasa ≥18 thn
+ID-LA,Lampung,Sumatera,2023,ISPA,Penyakit Menular (PM),8.96,% Period Prevalence
+ID-LA,Lampung,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.3,% Dewasa ≥15 thn
+ID-LA,Lampung,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.78,% Balita
+ID-LA,Lampung,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),3.99,Per 1.000 Penduduk
+ID-LA,Lampung,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.43,Per 10.000 Penduduk
+ID-LA,Lampung,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),28.46,% Dewasa ≥18 thn
+ID-LA,Lampung,Sumatera,2024,ISPA,Penyakit Menular (PM),8.83,% Period Prevalence
+ID-LA,Lampung,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.81,% Dewasa ≥15 thn
+ID-LA,Lampung,Sumatera,2024,Diare Balita,Penyakit Menular (PM),5.95,% Balita
+ID-LA,Lampung,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.93,Per 1.000 Penduduk
+ID-LA,Lampung,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),4.95,Per 10.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),29.82,% Dewasa ≥18 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2019,ISPA,Penyakit Menular (PM),9.29,% Period Prevalence
+ID-BB,Kep. Bangka Belitung,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.18,% Dewasa ≥15 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2019,Diare Balita,Penyakit Menular (PM),7.7,% Balita
+ID-BB,Kep. Bangka Belitung,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.54,Per 1.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),4.97,Per 10.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),31.83,% Dewasa ≥18 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2020,ISPA,Penyakit Menular (PM),10.59,% Period Prevalence
+ID-BB,Kep. Bangka Belitung,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.95,% Dewasa ≥15 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.09,% Balita
+ID-BB,Kep. Bangka Belitung,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.57,Per 1.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.78,Per 10.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),28.04,% Dewasa ≥18 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2021,ISPA,Penyakit Menular (PM),11.51,% Period Prevalence
+ID-BB,Kep. Bangka Belitung,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.45,% Dewasa ≥15 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2021,Diare Balita,Penyakit Menular (PM),7.18,% Balita
+ID-BB,Kep. Bangka Belitung,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.92,Per 1.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),2.82,Per 10.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),29.0,% Dewasa ≥18 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2022,ISPA,Penyakit Menular (PM),9.01,% Period Prevalence
+ID-BB,Kep. Bangka Belitung,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.6,% Dewasa ≥15 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2022,Diare Balita,Penyakit Menular (PM),7.09,% Balita
+ID-BB,Kep. Bangka Belitung,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),4.03,Per 1.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.53,Per 10.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),28.44,% Dewasa ≥18 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2023,ISPA,Penyakit Menular (PM),8.86,% Period Prevalence
+ID-BB,Kep. Bangka Belitung,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.94,% Dewasa ≥15 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.42,% Balita
+ID-BB,Kep. Bangka Belitung,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),3.6,Per 1.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.31,Per 10.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),27.95,% Dewasa ≥18 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2024,ISPA,Penyakit Menular (PM),8.4,% Period Prevalence
+ID-BB,Kep. Bangka Belitung,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.22,% Dewasa ≥15 thn
+ID-BB,Kep. Bangka Belitung,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.26,% Balita
+ID-BB,Kep. Bangka Belitung,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.59,Per 1.000 Penduduk
+ID-BB,Kep. Bangka Belitung,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),5.16,Per 10.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2019,Hipertensi,Penyakit Tidak Menular (PTM),30.22,% Dewasa ≥18 thn
+ID-KR,Kepulauan Riau,Sumatera,2019,ISPA,Penyakit Menular (PM),8.86,% Period Prevalence
+ID-KR,Kepulauan Riau,Sumatera,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.63,% Dewasa ≥15 thn
+ID-KR,Kepulauan Riau,Sumatera,2019,Diare Balita,Penyakit Menular (PM),7.97,% Balita
+ID-KR,Kepulauan Riau,Sumatera,2019,TB Paru (TBC),Penyakit Menular (PM),3.4,Per 1.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2019,DBD (Dengue),Penyakit Menular (PM),4.68,Per 10.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2020,Hipertensi,Penyakit Tidak Menular (PTM),30.97,% Dewasa ≥18 thn
+ID-KR,Kepulauan Riau,Sumatera,2020,ISPA,Penyakit Menular (PM),11.39,% Period Prevalence
+ID-KR,Kepulauan Riau,Sumatera,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.56,% Dewasa ≥15 thn
+ID-KR,Kepulauan Riau,Sumatera,2020,Diare Balita,Penyakit Menular (PM),7.47,% Balita
+ID-KR,Kepulauan Riau,Sumatera,2020,TB Paru (TBC),Penyakit Menular (PM),3.46,Per 1.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2020,DBD (Dengue),Penyakit Menular (PM),3.53,Per 10.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2021,Hipertensi,Penyakit Tidak Menular (PTM),29.46,% Dewasa ≥18 thn
+ID-KR,Kepulauan Riau,Sumatera,2021,ISPA,Penyakit Menular (PM),10.95,% Period Prevalence
+ID-KR,Kepulauan Riau,Sumatera,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.05,% Dewasa ≥15 thn
+ID-KR,Kepulauan Riau,Sumatera,2021,Diare Balita,Penyakit Menular (PM),6.97,% Balita
+ID-KR,Kepulauan Riau,Sumatera,2021,TB Paru (TBC),Penyakit Menular (PM),3.69,Per 1.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2021,DBD (Dengue),Penyakit Menular (PM),3.17,Per 10.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2022,Hipertensi,Penyakit Tidak Menular (PTM),29.31,% Dewasa ≥18 thn
+ID-KR,Kepulauan Riau,Sumatera,2022,ISPA,Penyakit Menular (PM),9.44,% Period Prevalence
+ID-KR,Kepulauan Riau,Sumatera,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.02,% Dewasa ≥15 thn
+ID-KR,Kepulauan Riau,Sumatera,2022,Diare Balita,Penyakit Menular (PM),6.55,% Balita
+ID-KR,Kepulauan Riau,Sumatera,2022,TB Paru (TBC),Penyakit Menular (PM),3.92,Per 1.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2022,DBD (Dengue),Penyakit Menular (PM),4.8,Per 10.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2023,Hipertensi,Penyakit Tidak Menular (PTM),30.72,% Dewasa ≥18 thn
+ID-KR,Kepulauan Riau,Sumatera,2023,ISPA,Penyakit Menular (PM),8.14,% Period Prevalence
+ID-KR,Kepulauan Riau,Sumatera,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.52,% Dewasa ≥15 thn
+ID-KR,Kepulauan Riau,Sumatera,2023,Diare Balita,Penyakit Menular (PM),6.47,% Balita
+ID-KR,Kepulauan Riau,Sumatera,2023,TB Paru (TBC),Penyakit Menular (PM),4.01,Per 1.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2023,DBD (Dengue),Penyakit Menular (PM),4.1,Per 10.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2024,Hipertensi,Penyakit Tidak Menular (PTM),29.68,% Dewasa ≥18 thn
+ID-KR,Kepulauan Riau,Sumatera,2024,ISPA,Penyakit Menular (PM),8.13,% Period Prevalence
+ID-KR,Kepulauan Riau,Sumatera,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.98,% Dewasa ≥15 thn
+ID-KR,Kepulauan Riau,Sumatera,2024,Diare Balita,Penyakit Menular (PM),6.34,% Balita
+ID-KR,Kepulauan Riau,Sumatera,2024,TB Paru (TBC),Penyakit Menular (PM),3.48,Per 1.000 Penduduk
+ID-KR,Kepulauan Riau,Sumatera,2024,DBD (Dengue),Penyakit Menular (PM),5.16,Per 10.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2019,Hipertensi,Penyakit Tidak Menular (PTM),40.1,% Dewasa ≥18 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2019,ISPA,Penyakit Menular (PM),8.23,% Period Prevalence
+ID-JK,DKI Jakarta,Jawa & Bali,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.06,% Dewasa ≥15 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2019,Diare Balita,Penyakit Menular (PM),5.46,% Balita
+ID-JK,DKI Jakarta,Jawa & Bali,2019,TB Paru (TBC),Penyakit Menular (PM),3.3,Per 1.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2019,DBD (Dengue),Penyakit Menular (PM),5.26,Per 10.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2020,Hipertensi,Penyakit Tidak Menular (PTM),38.23,% Dewasa ≥18 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2020,ISPA,Penyakit Menular (PM),9.62,% Period Prevalence
+ID-JK,DKI Jakarta,Jawa & Bali,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.43,% Dewasa ≥15 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2020,Diare Balita,Penyakit Menular (PM),5.71,% Balita
+ID-JK,DKI Jakarta,Jawa & Bali,2020,TB Paru (TBC),Penyakit Menular (PM),3.13,Per 1.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2020,DBD (Dengue),Penyakit Menular (PM),3.9,Per 10.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2021,Hipertensi,Penyakit Tidak Menular (PTM),38.45,% Dewasa ≥18 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2021,ISPA,Penyakit Menular (PM),9.45,% Period Prevalence
+ID-JK,DKI Jakarta,Jawa & Bali,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),15.27,% Dewasa ≥15 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2021,Diare Balita,Penyakit Menular (PM),4.99,% Balita
+ID-JK,DKI Jakarta,Jawa & Bali,2021,TB Paru (TBC),Penyakit Menular (PM),3.44,Per 1.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2021,DBD (Dengue),Penyakit Menular (PM),3.28,Per 10.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2022,Hipertensi,Penyakit Tidak Menular (PTM),38.88,% Dewasa ≥18 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2022,ISPA,Penyakit Menular (PM),7.82,% Period Prevalence
+ID-JK,DKI Jakarta,Jawa & Bali,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),15.65,% Dewasa ≥15 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2022,Diare Balita,Penyakit Menular (PM),4.52,% Balita
+ID-JK,DKI Jakarta,Jawa & Bali,2022,TB Paru (TBC),Penyakit Menular (PM),3.41,Per 1.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2022,DBD (Dengue),Penyakit Menular (PM),5.27,Per 10.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2023,Hipertensi,Penyakit Tidak Menular (PTM),38.38,% Dewasa ≥18 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2023,ISPA,Penyakit Menular (PM),7.39,% Period Prevalence
+ID-JK,DKI Jakarta,Jawa & Bali,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),15.88,% Dewasa ≥15 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2023,Diare Balita,Penyakit Menular (PM),4.41,% Balita
+ID-JK,DKI Jakarta,Jawa & Bali,2023,TB Paru (TBC),Penyakit Menular (PM),3.58,Per 1.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2023,DBD (Dengue),Penyakit Menular (PM),4.25,Per 10.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2024,Hipertensi,Penyakit Tidak Menular (PTM),39.97,% Dewasa ≥18 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2024,ISPA,Penyakit Menular (PM),7.15,% Period Prevalence
+ID-JK,DKI Jakarta,Jawa & Bali,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),17.03,% Dewasa ≥15 thn
+ID-JK,DKI Jakarta,Jawa & Bali,2024,Diare Balita,Penyakit Menular (PM),4.71,% Balita
+ID-JK,DKI Jakarta,Jawa & Bali,2024,TB Paru (TBC),Penyakit Menular (PM),3.29,Per 1.000 Penduduk
+ID-JK,DKI Jakarta,Jawa & Bali,2024,DBD (Dengue),Penyakit Menular (PM),5.43,Per 10.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2019,Hipertensi,Penyakit Tidak Menular (PTM),33.06,% Dewasa ≥18 thn
+ID-JB,Jawa Barat,Jawa & Bali,2019,ISPA,Penyakit Menular (PM),9.76,% Period Prevalence
+ID-JB,Jawa Barat,Jawa & Bali,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.86,% Dewasa ≥15 thn
+ID-JB,Jawa Barat,Jawa & Bali,2019,Diare Balita,Penyakit Menular (PM),6.99,% Balita
+ID-JB,Jawa Barat,Jawa & Bali,2019,TB Paru (TBC),Penyakit Menular (PM),3.97,Per 1.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2019,DBD (Dengue),Penyakit Menular (PM),6.06,Per 10.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2020,Hipertensi,Penyakit Tidak Menular (PTM),34.71,% Dewasa ≥18 thn
+ID-JB,Jawa Barat,Jawa & Bali,2020,ISPA,Penyakit Menular (PM),11.48,% Period Prevalence
+ID-JB,Jawa Barat,Jawa & Bali,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.14,% Dewasa ≥15 thn
+ID-JB,Jawa Barat,Jawa & Bali,2020,Diare Balita,Penyakit Menular (PM),5.83,% Balita
+ID-JB,Jawa Barat,Jawa & Bali,2020,TB Paru (TBC),Penyakit Menular (PM),3.96,Per 1.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2020,DBD (Dengue),Penyakit Menular (PM),4.59,Per 10.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2021,Hipertensi,Penyakit Tidak Menular (PTM),32.08,% Dewasa ≥18 thn
+ID-JB,Jawa Barat,Jawa & Bali,2021,ISPA,Penyakit Menular (PM),11.2,% Period Prevalence
+ID-JB,Jawa Barat,Jawa & Bali,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.47,% Dewasa ≥15 thn
+ID-JB,Jawa Barat,Jawa & Bali,2021,Diare Balita,Penyakit Menular (PM),6.32,% Balita
+ID-JB,Jawa Barat,Jawa & Bali,2021,TB Paru (TBC),Penyakit Menular (PM),4.09,Per 1.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2021,DBD (Dengue),Penyakit Menular (PM),4.02,Per 10.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2022,Hipertensi,Penyakit Tidak Menular (PTM),30.17,% Dewasa ≥18 thn
+ID-JB,Jawa Barat,Jawa & Bali,2022,ISPA,Penyakit Menular (PM),10.29,% Period Prevalence
+ID-JB,Jawa Barat,Jawa & Bali,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.51,% Dewasa ≥15 thn
+ID-JB,Jawa Barat,Jawa & Bali,2022,Diare Balita,Penyakit Menular (PM),5.51,% Balita
+ID-JB,Jawa Barat,Jawa & Bali,2022,TB Paru (TBC),Penyakit Menular (PM),4.56,Per 1.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2022,DBD (Dengue),Penyakit Menular (PM),6.13,Per 10.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2023,Hipertensi,Penyakit Tidak Menular (PTM),33.67,% Dewasa ≥18 thn
+ID-JB,Jawa Barat,Jawa & Bali,2023,ISPA,Penyakit Menular (PM),9.07,% Period Prevalence
+ID-JB,Jawa Barat,Jawa & Bali,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.36,% Dewasa ≥15 thn
+ID-JB,Jawa Barat,Jawa & Bali,2023,Diare Balita,Penyakit Menular (PM),5.21,% Balita
+ID-JB,Jawa Barat,Jawa & Bali,2023,TB Paru (TBC),Penyakit Menular (PM),4.31,Per 1.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2023,DBD (Dengue),Penyakit Menular (PM),5.05,Per 10.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2024,Hipertensi,Penyakit Tidak Menular (PTM),32.69,% Dewasa ≥18 thn
+ID-JB,Jawa Barat,Jawa & Bali,2024,ISPA,Penyakit Menular (PM),9.67,% Period Prevalence
+ID-JB,Jawa Barat,Jawa & Bali,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.85,% Dewasa ≥15 thn
+ID-JB,Jawa Barat,Jawa & Bali,2024,Diare Balita,Penyakit Menular (PM),5.06,% Balita
+ID-JB,Jawa Barat,Jawa & Bali,2024,TB Paru (TBC),Penyakit Menular (PM),4.16,Per 1.000 Penduduk
+ID-JB,Jawa Barat,Jawa & Bali,2024,DBD (Dengue),Penyakit Menular (PM),6.53,Per 10.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2019,Hipertensi,Penyakit Tidak Menular (PTM),35.28,% Dewasa ≥18 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2019,ISPA,Penyakit Menular (PM),9.24,% Period Prevalence
+ID-JT,Jawa Tengah,Jawa & Bali,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.38,% Dewasa ≥15 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2019,Diare Balita,Penyakit Menular (PM),6.51,% Balita
+ID-JT,Jawa Tengah,Jawa & Bali,2019,TB Paru (TBC),Penyakit Menular (PM),3.71,Per 1.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2019,DBD (Dengue),Penyakit Menular (PM),6.02,Per 10.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2020,Hipertensi,Penyakit Tidak Menular (PTM),32.36,% Dewasa ≥18 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2020,ISPA,Penyakit Menular (PM),10.94,% Period Prevalence
+ID-JT,Jawa Tengah,Jawa & Bali,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.35,% Dewasa ≥15 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2020,Diare Balita,Penyakit Menular (PM),6.41,% Balita
+ID-JT,Jawa Tengah,Jawa & Bali,2020,TB Paru (TBC),Penyakit Menular (PM),3.93,Per 1.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2020,DBD (Dengue),Penyakit Menular (PM),4.54,Per 10.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2021,Hipertensi,Penyakit Tidak Menular (PTM),34.58,% Dewasa ≥18 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2021,ISPA,Penyakit Menular (PM),11.74,% Period Prevalence
+ID-JT,Jawa Tengah,Jawa & Bali,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.63,% Dewasa ≥15 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2021,Diare Balita,Penyakit Menular (PM),6.52,% Balita
+ID-JT,Jawa Tengah,Jawa & Bali,2021,TB Paru (TBC),Penyakit Menular (PM),4.02,Per 1.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2021,DBD (Dengue),Penyakit Menular (PM),3.79,Per 10.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2022,Hipertensi,Penyakit Tidak Menular (PTM),31.99,% Dewasa ≥18 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2022,ISPA,Penyakit Menular (PM),9.47,% Period Prevalence
+ID-JT,Jawa Tengah,Jawa & Bali,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.03,% Dewasa ≥15 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2022,Diare Balita,Penyakit Menular (PM),5.94,% Balita
+ID-JT,Jawa Tengah,Jawa & Bali,2022,TB Paru (TBC),Penyakit Menular (PM),4.53,Per 1.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2022,DBD (Dengue),Penyakit Menular (PM),5.88,Per 10.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2023,Hipertensi,Penyakit Tidak Menular (PTM),31.33,% Dewasa ≥18 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2023,ISPA,Penyakit Menular (PM),9.76,% Period Prevalence
+ID-JT,Jawa Tengah,Jawa & Bali,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.21,% Dewasa ≥15 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2023,Diare Balita,Penyakit Menular (PM),5.76,% Balita
+ID-JT,Jawa Tengah,Jawa & Bali,2023,TB Paru (TBC),Penyakit Menular (PM),4.16,Per 1.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2023,DBD (Dengue),Penyakit Menular (PM),5.38,Per 10.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2024,Hipertensi,Penyakit Tidak Menular (PTM),30.36,% Dewasa ≥18 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2024,ISPA,Penyakit Menular (PM),8.84,% Period Prevalence
+ID-JT,Jawa Tengah,Jawa & Bali,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.79,% Dewasa ≥15 thn
+ID-JT,Jawa Tengah,Jawa & Bali,2024,Diare Balita,Penyakit Menular (PM),5.76,% Balita
+ID-JT,Jawa Tengah,Jawa & Bali,2024,TB Paru (TBC),Penyakit Menular (PM),4.03,Per 1.000 Penduduk
+ID-JT,Jawa Tengah,Jawa & Bali,2024,DBD (Dengue),Penyakit Menular (PM),6.56,Per 10.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2019,Hipertensi,Penyakit Tidak Menular (PTM),38.41,% Dewasa ≥18 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2019,ISPA,Penyakit Menular (PM),8.35,% Period Prevalence
+ID-YO,DI Yogyakarta,Jawa & Bali,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.81,% Dewasa ≥15 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2019,Diare Balita,Penyakit Menular (PM),5.75,% Balita
+ID-YO,DI Yogyakarta,Jawa & Bali,2019,TB Paru (TBC),Penyakit Menular (PM),3.67,Per 1.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2019,DBD (Dengue),Penyakit Menular (PM),5.42,Per 10.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2020,Hipertensi,Penyakit Tidak Menular (PTM),37.54,% Dewasa ≥18 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2020,ISPA,Penyakit Menular (PM),9.85,% Period Prevalence
+ID-YO,DI Yogyakarta,Jawa & Bali,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.79,% Dewasa ≥15 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2020,Diare Balita,Penyakit Menular (PM),5.85,% Balita
+ID-YO,DI Yogyakarta,Jawa & Bali,2020,TB Paru (TBC),Penyakit Menular (PM),3.33,Per 1.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2020,DBD (Dengue),Penyakit Menular (PM),4.26,Per 10.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2021,Hipertensi,Penyakit Tidak Menular (PTM),36.02,% Dewasa ≥18 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2021,ISPA,Penyakit Menular (PM),10.45,% Period Prevalence
+ID-YO,DI Yogyakarta,Jawa & Bali,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.06,% Dewasa ≥15 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2021,Diare Balita,Penyakit Menular (PM),5.58,% Balita
+ID-YO,DI Yogyakarta,Jawa & Bali,2021,TB Paru (TBC),Penyakit Menular (PM),3.62,Per 1.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2021,DBD (Dengue),Penyakit Menular (PM),3.71,Per 10.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2022,Hipertensi,Penyakit Tidak Menular (PTM),36.28,% Dewasa ≥18 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2022,ISPA,Penyakit Menular (PM),8.92,% Period Prevalence
+ID-YO,DI Yogyakarta,Jawa & Bali,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.61,% Dewasa ≥15 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2022,Diare Balita,Penyakit Menular (PM),5.04,% Balita
+ID-YO,DI Yogyakarta,Jawa & Bali,2022,TB Paru (TBC),Penyakit Menular (PM),4.0,Per 1.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2022,DBD (Dengue),Penyakit Menular (PM),5.19,Per 10.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2023,Hipertensi,Penyakit Tidak Menular (PTM),35.87,% Dewasa ≥18 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2023,ISPA,Penyakit Menular (PM),7.77,% Period Prevalence
+ID-YO,DI Yogyakarta,Jawa & Bali,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.37,% Dewasa ≥15 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2023,Diare Balita,Penyakit Menular (PM),4.44,% Balita
+ID-YO,DI Yogyakarta,Jawa & Bali,2023,TB Paru (TBC),Penyakit Menular (PM),3.55,Per 1.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2023,DBD (Dengue),Penyakit Menular (PM),4.68,Per 10.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2024,Hipertensi,Penyakit Tidak Menular (PTM),34.35,% Dewasa ≥18 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2024,ISPA,Penyakit Menular (PM),7.15,% Period Prevalence
+ID-YO,DI Yogyakarta,Jawa & Bali,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),15.13,% Dewasa ≥15 thn
+ID-YO,DI Yogyakarta,Jawa & Bali,2024,Diare Balita,Penyakit Menular (PM),4.78,% Balita
+ID-YO,DI Yogyakarta,Jawa & Bali,2024,TB Paru (TBC),Penyakit Menular (PM),3.48,Per 1.000 Penduduk
+ID-YO,DI Yogyakarta,Jawa & Bali,2024,DBD (Dengue),Penyakit Menular (PM),5.46,Per 10.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2019,Hipertensi,Penyakit Tidak Menular (PTM),37.58,% Dewasa ≥18 thn
+ID-JI,Jawa Timur,Jawa & Bali,2019,ISPA,Penyakit Menular (PM),10.17,% Period Prevalence
+ID-JI,Jawa Timur,Jawa & Bali,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.11,% Dewasa ≥15 thn
+ID-JI,Jawa Timur,Jawa & Bali,2019,Diare Balita,Penyakit Menular (PM),7.04,% Balita
+ID-JI,Jawa Timur,Jawa & Bali,2019,TB Paru (TBC),Penyakit Menular (PM),3.58,Per 1.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2019,DBD (Dengue),Penyakit Menular (PM),5.97,Per 10.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2020,Hipertensi,Penyakit Tidak Menular (PTM),34.71,% Dewasa ≥18 thn
+ID-JI,Jawa Timur,Jawa & Bali,2020,ISPA,Penyakit Menular (PM),11.45,% Period Prevalence
+ID-JI,Jawa Timur,Jawa & Bali,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.94,% Dewasa ≥15 thn
+ID-JI,Jawa Timur,Jawa & Bali,2020,Diare Balita,Penyakit Menular (PM),6.54,% Balita
+ID-JI,Jawa Timur,Jawa & Bali,2020,TB Paru (TBC),Penyakit Menular (PM),3.66,Per 1.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2020,DBD (Dengue),Penyakit Menular (PM),4.54,Per 10.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2021,Hipertensi,Penyakit Tidak Menular (PTM),32.75,% Dewasa ≥18 thn
+ID-JI,Jawa Timur,Jawa & Bali,2021,ISPA,Penyakit Menular (PM),11.78,% Period Prevalence
+ID-JI,Jawa Timur,Jawa & Bali,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.11,% Dewasa ≥15 thn
+ID-JI,Jawa Timur,Jawa & Bali,2021,Diare Balita,Penyakit Menular (PM),5.94,% Balita
+ID-JI,Jawa Timur,Jawa & Bali,2021,TB Paru (TBC),Penyakit Menular (PM),4.38,Per 1.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2021,DBD (Dengue),Penyakit Menular (PM),3.71,Per 10.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2022,Hipertensi,Penyakit Tidak Menular (PTM),31.98,% Dewasa ≥18 thn
+ID-JI,Jawa Timur,Jawa & Bali,2022,ISPA,Penyakit Menular (PM),9.29,% Period Prevalence
+ID-JI,Jawa Timur,Jawa & Bali,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.16,% Dewasa ≥15 thn
+ID-JI,Jawa Timur,Jawa & Bali,2022,Diare Balita,Penyakit Menular (PM),5.7,% Balita
+ID-JI,Jawa Timur,Jawa & Bali,2022,TB Paru (TBC),Penyakit Menular (PM),4.38,Per 1.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2022,DBD (Dengue),Penyakit Menular (PM),6.03,Per 10.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2023,Hipertensi,Penyakit Tidak Menular (PTM),33.35,% Dewasa ≥18 thn
+ID-JI,Jawa Timur,Jawa & Bali,2023,ISPA,Penyakit Menular (PM),9.13,% Period Prevalence
+ID-JI,Jawa Timur,Jawa & Bali,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.48,% Dewasa ≥15 thn
+ID-JI,Jawa Timur,Jawa & Bali,2023,Diare Balita,Penyakit Menular (PM),5.45,% Balita
+ID-JI,Jawa Timur,Jawa & Bali,2023,TB Paru (TBC),Penyakit Menular (PM),4.14,Per 1.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2023,DBD (Dengue),Penyakit Menular (PM),5.35,Per 10.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2024,Hipertensi,Penyakit Tidak Menular (PTM),31.07,% Dewasa ≥18 thn
+ID-JI,Jawa Timur,Jawa & Bali,2024,ISPA,Penyakit Menular (PM),8.7,% Period Prevalence
+ID-JI,Jawa Timur,Jawa & Bali,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.21,% Dewasa ≥15 thn
+ID-JI,Jawa Timur,Jawa & Bali,2024,Diare Balita,Penyakit Menular (PM),5.29,% Balita
+ID-JI,Jawa Timur,Jawa & Bali,2024,TB Paru (TBC),Penyakit Menular (PM),4.2,Per 1.000 Penduduk
+ID-JI,Jawa Timur,Jawa & Bali,2024,DBD (Dengue),Penyakit Menular (PM),6.48,Per 10.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2019,Hipertensi,Penyakit Tidak Menular (PTM),32.39,% Dewasa ≥18 thn
+ID-BT,Banten,Jawa & Bali,2019,ISPA,Penyakit Menular (PM),10.04,% Period Prevalence
+ID-BT,Banten,Jawa & Bali,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.28,% Dewasa ≥15 thn
+ID-BT,Banten,Jawa & Bali,2019,Diare Balita,Penyakit Menular (PM),6.82,% Balita
+ID-BT,Banten,Jawa & Bali,2019,TB Paru (TBC),Penyakit Menular (PM),4.11,Per 1.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2019,DBD (Dengue),Penyakit Menular (PM),6.1,Per 10.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2020,Hipertensi,Penyakit Tidak Menular (PTM),33.92,% Dewasa ≥18 thn
+ID-BT,Banten,Jawa & Bali,2020,ISPA,Penyakit Menular (PM),11.52,% Period Prevalence
+ID-BT,Banten,Jawa & Bali,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.83,% Dewasa ≥15 thn
+ID-BT,Banten,Jawa & Bali,2020,Diare Balita,Penyakit Menular (PM),6.3,% Balita
+ID-BT,Banten,Jawa & Bali,2020,TB Paru (TBC),Penyakit Menular (PM),3.56,Per 1.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2020,DBD (Dengue),Penyakit Menular (PM),4.4,Per 10.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2021,Hipertensi,Penyakit Tidak Menular (PTM),34.83,% Dewasa ≥18 thn
+ID-BT,Banten,Jawa & Bali,2021,ISPA,Penyakit Menular (PM),12.06,% Period Prevalence
+ID-BT,Banten,Jawa & Bali,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.96,% Dewasa ≥15 thn
+ID-BT,Banten,Jawa & Bali,2021,Diare Balita,Penyakit Menular (PM),6.77,% Balita
+ID-BT,Banten,Jawa & Bali,2021,TB Paru (TBC),Penyakit Menular (PM),4.42,Per 1.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2021,DBD (Dengue),Penyakit Menular (PM),3.55,Per 10.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2022,Hipertensi,Penyakit Tidak Menular (PTM),32.45,% Dewasa ≥18 thn
+ID-BT,Banten,Jawa & Bali,2022,ISPA,Penyakit Menular (PM),9.98,% Period Prevalence
+ID-BT,Banten,Jawa & Bali,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.11,% Dewasa ≥15 thn
+ID-BT,Banten,Jawa & Bali,2022,Diare Balita,Penyakit Menular (PM),6.23,% Balita
+ID-BT,Banten,Jawa & Bali,2022,TB Paru (TBC),Penyakit Menular (PM),4.4,Per 1.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2022,DBD (Dengue),Penyakit Menular (PM),6.04,Per 10.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2023,Hipertensi,Penyakit Tidak Menular (PTM),31.19,% Dewasa ≥18 thn
+ID-BT,Banten,Jawa & Bali,2023,ISPA,Penyakit Menular (PM),8.85,% Period Prevalence
+ID-BT,Banten,Jawa & Bali,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.39,% Dewasa ≥15 thn
+ID-BT,Banten,Jawa & Bali,2023,Diare Balita,Penyakit Menular (PM),5.47,% Balita
+ID-BT,Banten,Jawa & Bali,2023,TB Paru (TBC),Penyakit Menular (PM),4.47,Per 1.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2023,DBD (Dengue),Penyakit Menular (PM),5.48,Per 10.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2024,Hipertensi,Penyakit Tidak Menular (PTM),33.48,% Dewasa ≥18 thn
+ID-BT,Banten,Jawa & Bali,2024,ISPA,Penyakit Menular (PM),8.84,% Period Prevalence
+ID-BT,Banten,Jawa & Bali,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.88,% Dewasa ≥15 thn
+ID-BT,Banten,Jawa & Bali,2024,Diare Balita,Penyakit Menular (PM),5.79,% Balita
+ID-BT,Banten,Jawa & Bali,2024,TB Paru (TBC),Penyakit Menular (PM),3.93,Per 1.000 Penduduk
+ID-BT,Banten,Jawa & Bali,2024,DBD (Dengue),Penyakit Menular (PM),6.02,Per 10.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2019,Hipertensi,Penyakit Tidak Menular (PTM),35.74,% Dewasa ≥18 thn
+ID-BA,Bali,Jawa & Bali,2019,ISPA,Penyakit Menular (PM),9.02,% Period Prevalence
+ID-BA,Bali,Jawa & Bali,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.93,% Dewasa ≥15 thn
+ID-BA,Bali,Jawa & Bali,2019,Diare Balita,Penyakit Menular (PM),6.6,% Balita
+ID-BA,Bali,Jawa & Bali,2019,TB Paru (TBC),Penyakit Menular (PM),3.82,Per 1.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2019,DBD (Dengue),Penyakit Menular (PM),5.68,Per 10.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2020,Hipertensi,Penyakit Tidak Menular (PTM),35.49,% Dewasa ≥18 thn
+ID-BA,Bali,Jawa & Bali,2020,ISPA,Penyakit Menular (PM),10.67,% Period Prevalence
+ID-BA,Bali,Jawa & Bali,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.18,% Dewasa ≥15 thn
+ID-BA,Bali,Jawa & Bali,2020,Diare Balita,Penyakit Menular (PM),5.78,% Balita
+ID-BA,Bali,Jawa & Bali,2020,TB Paru (TBC),Penyakit Menular (PM),3.55,Per 1.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2020,DBD (Dengue),Penyakit Menular (PM),4.19,Per 10.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2021,Hipertensi,Penyakit Tidak Menular (PTM),38.6,% Dewasa ≥18 thn
+ID-BA,Bali,Jawa & Bali,2021,ISPA,Penyakit Menular (PM),10.77,% Period Prevalence
+ID-BA,Bali,Jawa & Bali,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.72,% Dewasa ≥15 thn
+ID-BA,Bali,Jawa & Bali,2021,Diare Balita,Penyakit Menular (PM),5.51,% Balita
+ID-BA,Bali,Jawa & Bali,2021,TB Paru (TBC),Penyakit Menular (PM),3.79,Per 1.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2021,DBD (Dengue),Penyakit Menular (PM),3.44,Per 10.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2022,Hipertensi,Penyakit Tidak Menular (PTM),37.0,% Dewasa ≥18 thn
+ID-BA,Bali,Jawa & Bali,2022,ISPA,Penyakit Menular (PM),8.92,% Period Prevalence
+ID-BA,Bali,Jawa & Bali,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.39,% Dewasa ≥15 thn
+ID-BA,Bali,Jawa & Bali,2022,Diare Balita,Penyakit Menular (PM),5.02,% Balita
+ID-BA,Bali,Jawa & Bali,2022,TB Paru (TBC),Penyakit Menular (PM),3.94,Per 1.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2022,DBD (Dengue),Penyakit Menular (PM),5.5,Per 10.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2023,Hipertensi,Penyakit Tidak Menular (PTM),34.7,% Dewasa ≥18 thn
+ID-BA,Bali,Jawa & Bali,2023,ISPA,Penyakit Menular (PM),8.07,% Period Prevalence
+ID-BA,Bali,Jawa & Bali,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),14.52,% Dewasa ≥15 thn
+ID-BA,Bali,Jawa & Bali,2023,Diare Balita,Penyakit Menular (PM),4.99,% Balita
+ID-BA,Bali,Jawa & Bali,2023,TB Paru (TBC),Penyakit Menular (PM),3.66,Per 1.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2023,DBD (Dengue),Penyakit Menular (PM),4.8,Per 10.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2024,Hipertensi,Penyakit Tidak Menular (PTM),34.18,% Dewasa ≥18 thn
+ID-BA,Bali,Jawa & Bali,2024,ISPA,Penyakit Menular (PM),8.4,% Period Prevalence
+ID-BA,Bali,Jawa & Bali,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),15.41,% Dewasa ≥15 thn
+ID-BA,Bali,Jawa & Bali,2024,Diare Balita,Penyakit Menular (PM),4.69,% Balita
+ID-BA,Bali,Jawa & Bali,2024,TB Paru (TBC),Penyakit Menular (PM),3.81,Per 1.000 Penduduk
+ID-BA,Bali,Jawa & Bali,2024,DBD (Dengue),Penyakit Menular (PM),5.86,Per 10.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2019,Hipertensi,Penyakit Tidak Menular (PTM),27.51,% Dewasa ≥18 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2019,ISPA,Penyakit Menular (PM),10.66,% Period Prevalence
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.57,% Dewasa ≥15 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2019,Diare Balita,Penyakit Menular (PM),9.7,% Balita
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2019,TB Paru (TBC),Penyakit Menular (PM),4.54,Per 1.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2019,DBD (Dengue),Penyakit Menular (PM),4.51,Per 10.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2020,Hipertensi,Penyakit Tidak Menular (PTM),25.17,% Dewasa ≥18 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2020,ISPA,Penyakit Menular (PM),13.49,% Period Prevalence
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.8,% Dewasa ≥15 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2020,Diare Balita,Penyakit Menular (PM),9.35,% Balita
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2020,TB Paru (TBC),Penyakit Menular (PM),4.38,Per 1.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2020,DBD (Dengue),Penyakit Menular (PM),3.3,Per 10.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2021,Hipertensi,Penyakit Tidak Menular (PTM),24.8,% Dewasa ≥18 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2021,ISPA,Penyakit Menular (PM),13.53,% Period Prevalence
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.53,% Dewasa ≥15 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2021,Diare Balita,Penyakit Menular (PM),9.19,% Balita
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2021,TB Paru (TBC),Penyakit Menular (PM),4.62,Per 1.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2021,DBD (Dengue),Penyakit Menular (PM),3.03,Per 10.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2022,Hipertensi,Penyakit Tidak Menular (PTM),24.18,% Dewasa ≥18 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2022,ISPA,Penyakit Menular (PM),11.62,% Period Prevalence
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.54,% Dewasa ≥15 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2022,Diare Balita,Penyakit Menular (PM),8.09,% Balita
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2022,TB Paru (TBC),Penyakit Menular (PM),4.63,Per 1.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2022,DBD (Dengue),Penyakit Menular (PM),4.86,Per 10.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2023,Hipertensi,Penyakit Tidak Menular (PTM),25.51,% Dewasa ≥18 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2023,ISPA,Penyakit Menular (PM),11.56,% Period Prevalence
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.56,% Dewasa ≥15 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2023,Diare Balita,Penyakit Menular (PM),7.89,% Balita
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2023,TB Paru (TBC),Penyakit Menular (PM),4.83,Per 1.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2023,DBD (Dengue),Penyakit Menular (PM),4.15,Per 10.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2024,Hipertensi,Penyakit Tidak Menular (PTM),28.37,% Dewasa ≥18 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2024,ISPA,Penyakit Menular (PM),10.05,% Period Prevalence
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.4,% Dewasa ≥15 thn
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2024,Diare Balita,Penyakit Menular (PM),7.35,% Balita
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2024,TB Paru (TBC),Penyakit Menular (PM),4.59,Per 1.000 Penduduk
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2024,DBD (Dengue),Penyakit Menular (PM),4.8,Per 10.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2019,Hipertensi,Penyakit Tidak Menular (PTM),25.3,% Dewasa ≥18 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2019,ISPA,Penyakit Menular (PM),11.2,% Period Prevalence
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),6.81,% Dewasa ≥15 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2019,Diare Balita,Penyakit Menular (PM),9.48,% Balita
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2019,TB Paru (TBC),Penyakit Menular (PM),4.35,Per 1.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2019,DBD (Dengue),Penyakit Menular (PM),4.84,Per 10.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2020,Hipertensi,Penyakit Tidak Menular (PTM),24.48,% Dewasa ≥18 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2020,ISPA,Penyakit Menular (PM),13.3,% Period Prevalence
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.63,% Dewasa ≥15 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2020,Diare Balita,Penyakit Menular (PM),9.71,% Balita
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2020,TB Paru (TBC),Penyakit Menular (PM),4.16,Per 1.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2020,DBD (Dengue),Penyakit Menular (PM),4.11,Per 10.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2021,Hipertensi,Penyakit Tidak Menular (PTM),26.53,% Dewasa ≥18 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2021,ISPA,Penyakit Menular (PM),15.0,% Period Prevalence
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.11,% Dewasa ≥15 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2021,Diare Balita,Penyakit Menular (PM),8.95,% Balita
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2021,TB Paru (TBC),Penyakit Menular (PM),4.59,Per 1.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2021,DBD (Dengue),Penyakit Menular (PM),3.2,Per 10.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2022,Hipertensi,Penyakit Tidak Menular (PTM),24.29,% Dewasa ≥18 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2022,ISPA,Penyakit Menular (PM),12.32,% Period Prevalence
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.25,% Dewasa ≥15 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2022,Diare Balita,Penyakit Menular (PM),8.86,% Balita
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2022,TB Paru (TBC),Penyakit Menular (PM),4.55,Per 1.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2022,DBD (Dengue),Penyakit Menular (PM),4.89,Per 10.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2023,Hipertensi,Penyakit Tidak Menular (PTM),24.92,% Dewasa ≥18 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2023,ISPA,Penyakit Menular (PM),11.11,% Period Prevalence
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.36,% Dewasa ≥15 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2023,Diare Balita,Penyakit Menular (PM),7.97,% Balita
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2023,TB Paru (TBC),Penyakit Menular (PM),4.92,Per 1.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2023,DBD (Dengue),Penyakit Menular (PM),4.36,Per 10.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2024,Hipertensi,Penyakit Tidak Menular (PTM),23.86,% Dewasa ≥18 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2024,ISPA,Penyakit Menular (PM),10.67,% Period Prevalence
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.34,% Dewasa ≥15 thn
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2024,Diare Balita,Penyakit Menular (PM),7.67,% Balita
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2024,TB Paru (TBC),Penyakit Menular (PM),4.93,Per 1.000 Penduduk
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2024,DBD (Dengue),Penyakit Menular (PM),4.91,Per 10.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2019,Hipertensi,Penyakit Tidak Menular (PTM),34.86,% Dewasa ≥18 thn
+ID-KB,Kalimantan Barat,Kalimantan,2019,ISPA,Penyakit Menular (PM),9.36,% Period Prevalence
+ID-KB,Kalimantan Barat,Kalimantan,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.83,% Dewasa ≥15 thn
+ID-KB,Kalimantan Barat,Kalimantan,2019,Diare Balita,Penyakit Menular (PM),7.83,% Balita
+ID-KB,Kalimantan Barat,Kalimantan,2019,TB Paru (TBC),Penyakit Menular (PM),3.47,Per 1.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2019,DBD (Dengue),Penyakit Menular (PM),6.3,Per 10.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2020,Hipertensi,Penyakit Tidak Menular (PTM),33.3,% Dewasa ≥18 thn
+ID-KB,Kalimantan Barat,Kalimantan,2020,ISPA,Penyakit Menular (PM),12.74,% Period Prevalence
+ID-KB,Kalimantan Barat,Kalimantan,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.63,% Dewasa ≥15 thn
+ID-KB,Kalimantan Barat,Kalimantan,2020,Diare Balita,Penyakit Menular (PM),7.41,% Balita
+ID-KB,Kalimantan Barat,Kalimantan,2020,TB Paru (TBC),Penyakit Menular (PM),3.21,Per 1.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2020,DBD (Dengue),Penyakit Menular (PM),5.07,Per 10.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2021,Hipertensi,Penyakit Tidak Menular (PTM),35.23,% Dewasa ≥18 thn
+ID-KB,Kalimantan Barat,Kalimantan,2021,ISPA,Penyakit Menular (PM),12.29,% Period Prevalence
+ID-KB,Kalimantan Barat,Kalimantan,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.84,% Dewasa ≥15 thn
+ID-KB,Kalimantan Barat,Kalimantan,2021,Diare Balita,Penyakit Menular (PM),7.27,% Balita
+ID-KB,Kalimantan Barat,Kalimantan,2021,TB Paru (TBC),Penyakit Menular (PM),3.95,Per 1.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2021,DBD (Dengue),Penyakit Menular (PM),4.26,Per 10.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2022,Hipertensi,Penyakit Tidak Menular (PTM),33.07,% Dewasa ≥18 thn
+ID-KB,Kalimantan Barat,Kalimantan,2022,ISPA,Penyakit Menular (PM),10.74,% Period Prevalence
+ID-KB,Kalimantan Barat,Kalimantan,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.38,% Dewasa ≥15 thn
+ID-KB,Kalimantan Barat,Kalimantan,2022,Diare Balita,Penyakit Menular (PM),6.81,% Balita
+ID-KB,Kalimantan Barat,Kalimantan,2022,TB Paru (TBC),Penyakit Menular (PM),4.14,Per 1.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2022,DBD (Dengue),Penyakit Menular (PM),6.15,Per 10.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2023,Hipertensi,Penyakit Tidak Menular (PTM),34.06,% Dewasa ≥18 thn
+ID-KB,Kalimantan Barat,Kalimantan,2023,ISPA,Penyakit Menular (PM),9.87,% Period Prevalence
+ID-KB,Kalimantan Barat,Kalimantan,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.72,% Dewasa ≥15 thn
+ID-KB,Kalimantan Barat,Kalimantan,2023,Diare Balita,Penyakit Menular (PM),6.52,% Balita
+ID-KB,Kalimantan Barat,Kalimantan,2023,TB Paru (TBC),Penyakit Menular (PM),4.1,Per 1.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2023,DBD (Dengue),Penyakit Menular (PM),5.95,Per 10.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2024,Hipertensi,Penyakit Tidak Menular (PTM),33.13,% Dewasa ≥18 thn
+ID-KB,Kalimantan Barat,Kalimantan,2024,ISPA,Penyakit Menular (PM),9.1,% Period Prevalence
+ID-KB,Kalimantan Barat,Kalimantan,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.3,% Dewasa ≥15 thn
+ID-KB,Kalimantan Barat,Kalimantan,2024,Diare Balita,Penyakit Menular (PM),5.88,% Balita
+ID-KB,Kalimantan Barat,Kalimantan,2024,TB Paru (TBC),Penyakit Menular (PM),3.59,Per 1.000 Penduduk
+ID-KB,Kalimantan Barat,Kalimantan,2024,DBD (Dengue),Penyakit Menular (PM),6.81,Per 10.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2019,Hipertensi,Penyakit Tidak Menular (PTM),38.26,% Dewasa ≥18 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2019,ISPA,Penyakit Menular (PM),9.95,% Period Prevalence
+ID-KT,Kalimantan Tengah,Kalimantan,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.68,% Dewasa ≥15 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2019,Diare Balita,Penyakit Menular (PM),7.53,% Balita
+ID-KT,Kalimantan Tengah,Kalimantan,2019,TB Paru (TBC),Penyakit Menular (PM),3.34,Per 1.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2019,DBD (Dengue),Penyakit Menular (PM),6.23,Per 10.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2020,Hipertensi,Penyakit Tidak Menular (PTM),33.41,% Dewasa ≥18 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2020,ISPA,Penyakit Menular (PM),11.7,% Period Prevalence
+ID-KT,Kalimantan Tengah,Kalimantan,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.72,% Dewasa ≥15 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2020,Diare Balita,Penyakit Menular (PM),7.42,% Balita
+ID-KT,Kalimantan Tengah,Kalimantan,2020,TB Paru (TBC),Penyakit Menular (PM),3.56,Per 1.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2020,DBD (Dengue),Penyakit Menular (PM),4.72,Per 10.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2021,Hipertensi,Penyakit Tidak Menular (PTM),33.85,% Dewasa ≥18 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2021,ISPA,Penyakit Menular (PM),12.45,% Period Prevalence
+ID-KT,Kalimantan Tengah,Kalimantan,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.2,% Dewasa ≥15 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2021,Diare Balita,Penyakit Menular (PM),6.35,% Balita
+ID-KT,Kalimantan Tengah,Kalimantan,2021,TB Paru (TBC),Penyakit Menular (PM),3.96,Per 1.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2021,DBD (Dengue),Penyakit Menular (PM),4.58,Per 10.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2022,Hipertensi,Penyakit Tidak Menular (PTM),34.72,% Dewasa ≥18 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2022,ISPA,Penyakit Menular (PM),9.83,% Period Prevalence
+ID-KT,Kalimantan Tengah,Kalimantan,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.79,% Dewasa ≥15 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2022,Diare Balita,Penyakit Menular (PM),5.95,% Balita
+ID-KT,Kalimantan Tengah,Kalimantan,2022,TB Paru (TBC),Penyakit Menular (PM),3.83,Per 1.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2022,DBD (Dengue),Penyakit Menular (PM),6.47,Per 10.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2023,Hipertensi,Penyakit Tidak Menular (PTM),33.54,% Dewasa ≥18 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2023,ISPA,Penyakit Menular (PM),9.71,% Period Prevalence
+ID-KT,Kalimantan Tengah,Kalimantan,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.11,% Dewasa ≥15 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2023,Diare Balita,Penyakit Menular (PM),6.42,% Balita
+ID-KT,Kalimantan Tengah,Kalimantan,2023,TB Paru (TBC),Penyakit Menular (PM),3.91,Per 1.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2023,DBD (Dengue),Penyakit Menular (PM),5.54,Per 10.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2024,Hipertensi,Penyakit Tidak Menular (PTM),34.46,% Dewasa ≥18 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2024,ISPA,Penyakit Menular (PM),9.78,% Period Prevalence
+ID-KT,Kalimantan Tengah,Kalimantan,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.89,% Dewasa ≥15 thn
+ID-KT,Kalimantan Tengah,Kalimantan,2024,Diare Balita,Penyakit Menular (PM),5.94,% Balita
+ID-KT,Kalimantan Tengah,Kalimantan,2024,TB Paru (TBC),Penyakit Menular (PM),3.43,Per 1.000 Penduduk
+ID-KT,Kalimantan Tengah,Kalimantan,2024,DBD (Dengue),Penyakit Menular (PM),6.58,Per 10.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2019,Hipertensi,Penyakit Tidak Menular (PTM),35.48,% Dewasa ≥18 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2019,ISPA,Penyakit Menular (PM),9.94,% Period Prevalence
+ID-KS,Kalimantan Selatan,Kalimantan,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.94,% Dewasa ≥15 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2019,Diare Balita,Penyakit Menular (PM),7.23,% Balita
+ID-KS,Kalimantan Selatan,Kalimantan,2019,TB Paru (TBC),Penyakit Menular (PM),3.67,Per 1.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2019,DBD (Dengue),Penyakit Menular (PM),6.54,Per 10.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2020,Hipertensi,Penyakit Tidak Menular (PTM),35.77,% Dewasa ≥18 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2020,ISPA,Penyakit Menular (PM),11.33,% Period Prevalence
+ID-KS,Kalimantan Selatan,Kalimantan,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.21,% Dewasa ≥15 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2020,Diare Balita,Penyakit Menular (PM),7.02,% Balita
+ID-KS,Kalimantan Selatan,Kalimantan,2020,TB Paru (TBC),Penyakit Menular (PM),3.35,Per 1.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2020,DBD (Dengue),Penyakit Menular (PM),4.73,Per 10.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2021,Hipertensi,Penyakit Tidak Menular (PTM),32.57,% Dewasa ≥18 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2021,ISPA,Penyakit Menular (PM),12.08,% Period Prevalence
+ID-KS,Kalimantan Selatan,Kalimantan,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.89,% Dewasa ≥15 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2021,Diare Balita,Penyakit Menular (PM),6.45,% Balita
+ID-KS,Kalimantan Selatan,Kalimantan,2021,TB Paru (TBC),Penyakit Menular (PM),3.53,Per 1.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2021,DBD (Dengue),Penyakit Menular (PM),4.22,Per 10.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2022,Hipertensi,Penyakit Tidak Menular (PTM),33.48,% Dewasa ≥18 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2022,ISPA,Penyakit Menular (PM),10.66,% Period Prevalence
+ID-KS,Kalimantan Selatan,Kalimantan,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.0,% Dewasa ≥15 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2022,Diare Balita,Penyakit Menular (PM),6.18,% Balita
+ID-KS,Kalimantan Selatan,Kalimantan,2022,TB Paru (TBC),Penyakit Menular (PM),3.82,Per 1.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2022,DBD (Dengue),Penyakit Menular (PM),5.64,Per 10.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2023,Hipertensi,Penyakit Tidak Menular (PTM),34.52,% Dewasa ≥18 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2023,ISPA,Penyakit Menular (PM),9.38,% Period Prevalence
+ID-KS,Kalimantan Selatan,Kalimantan,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.91,% Dewasa ≥15 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2023,Diare Balita,Penyakit Menular (PM),6.16,% Balita
+ID-KS,Kalimantan Selatan,Kalimantan,2023,TB Paru (TBC),Penyakit Menular (PM),3.83,Per 1.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2023,DBD (Dengue),Penyakit Menular (PM),5.33,Per 10.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2024,Hipertensi,Penyakit Tidak Menular (PTM),32.67,% Dewasa ≥18 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2024,ISPA,Penyakit Menular (PM),9.38,% Period Prevalence
+ID-KS,Kalimantan Selatan,Kalimantan,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.32,% Dewasa ≥15 thn
+ID-KS,Kalimantan Selatan,Kalimantan,2024,Diare Balita,Penyakit Menular (PM),6.17,% Balita
+ID-KS,Kalimantan Selatan,Kalimantan,2024,TB Paru (TBC),Penyakit Menular (PM),3.78,Per 1.000 Penduduk
+ID-KS,Kalimantan Selatan,Kalimantan,2024,DBD (Dengue),Penyakit Menular (PM),6.55,Per 10.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2019,Hipertensi,Penyakit Tidak Menular (PTM),35.85,% Dewasa ≥18 thn
+ID-KI,Kalimantan Timur,Kalimantan,2019,ISPA,Penyakit Menular (PM),9.99,% Period Prevalence
+ID-KI,Kalimantan Timur,Kalimantan,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.49,% Dewasa ≥15 thn
+ID-KI,Kalimantan Timur,Kalimantan,2019,Diare Balita,Penyakit Menular (PM),7.25,% Balita
+ID-KI,Kalimantan Timur,Kalimantan,2019,TB Paru (TBC),Penyakit Menular (PM),3.53,Per 1.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2019,DBD (Dengue),Penyakit Menular (PM),6.02,Per 10.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2020,Hipertensi,Penyakit Tidak Menular (PTM),37.67,% Dewasa ≥18 thn
+ID-KI,Kalimantan Timur,Kalimantan,2020,ISPA,Penyakit Menular (PM),11.07,% Period Prevalence
+ID-KI,Kalimantan Timur,Kalimantan,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.83,% Dewasa ≥15 thn
+ID-KI,Kalimantan Timur,Kalimantan,2020,Diare Balita,Penyakit Menular (PM),6.82,% Balita
+ID-KI,Kalimantan Timur,Kalimantan,2020,TB Paru (TBC),Penyakit Menular (PM),3.0,Per 1.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2020,DBD (Dengue),Penyakit Menular (PM),4.27,Per 10.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2021,Hipertensi,Penyakit Tidak Menular (PTM),36.96,% Dewasa ≥18 thn
+ID-KI,Kalimantan Timur,Kalimantan,2021,ISPA,Penyakit Menular (PM),12.26,% Period Prevalence
+ID-KI,Kalimantan Timur,Kalimantan,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.65,% Dewasa ≥15 thn
+ID-KI,Kalimantan Timur,Kalimantan,2021,Diare Balita,Penyakit Menular (PM),6.03,% Balita
+ID-KI,Kalimantan Timur,Kalimantan,2021,TB Paru (TBC),Penyakit Menular (PM),3.49,Per 1.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2021,DBD (Dengue),Penyakit Menular (PM),3.79,Per 10.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2022,Hipertensi,Penyakit Tidak Menular (PTM),36.37,% Dewasa ≥18 thn
+ID-KI,Kalimantan Timur,Kalimantan,2022,ISPA,Penyakit Menular (PM),10.15,% Period Prevalence
+ID-KI,Kalimantan Timur,Kalimantan,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.5,% Dewasa ≥15 thn
+ID-KI,Kalimantan Timur,Kalimantan,2022,Diare Balita,Penyakit Menular (PM),6.5,% Balita
+ID-KI,Kalimantan Timur,Kalimantan,2022,TB Paru (TBC),Penyakit Menular (PM),3.31,Per 1.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2022,DBD (Dengue),Penyakit Menular (PM),5.96,Per 10.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2023,Hipertensi,Penyakit Tidak Menular (PTM),36.03,% Dewasa ≥18 thn
+ID-KI,Kalimantan Timur,Kalimantan,2023,ISPA,Penyakit Menular (PM),9.76,% Period Prevalence
+ID-KI,Kalimantan Timur,Kalimantan,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.27,% Dewasa ≥15 thn
+ID-KI,Kalimantan Timur,Kalimantan,2023,Diare Balita,Penyakit Menular (PM),5.9,% Balita
+ID-KI,Kalimantan Timur,Kalimantan,2023,TB Paru (TBC),Penyakit Menular (PM),3.48,Per 1.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2023,DBD (Dengue),Penyakit Menular (PM),4.98,Per 10.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2024,Hipertensi,Penyakit Tidak Menular (PTM),34.69,% Dewasa ≥18 thn
+ID-KI,Kalimantan Timur,Kalimantan,2024,ISPA,Penyakit Menular (PM),8.9,% Period Prevalence
+ID-KI,Kalimantan Timur,Kalimantan,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),13.06,% Dewasa ≥15 thn
+ID-KI,Kalimantan Timur,Kalimantan,2024,Diare Balita,Penyakit Menular (PM),5.61,% Balita
+ID-KI,Kalimantan Timur,Kalimantan,2024,TB Paru (TBC),Penyakit Menular (PM),3.71,Per 1.000 Penduduk
+ID-KI,Kalimantan Timur,Kalimantan,2024,DBD (Dengue),Penyakit Menular (PM),6.24,Per 10.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2019,Hipertensi,Penyakit Tidak Menular (PTM),36.46,% Dewasa ≥18 thn
+ID-KU,Kalimantan Utara,Kalimantan,2019,ISPA,Penyakit Menular (PM),10.4,% Period Prevalence
+ID-KU,Kalimantan Utara,Kalimantan,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.61,% Dewasa ≥15 thn
+ID-KU,Kalimantan Utara,Kalimantan,2019,Diare Balita,Penyakit Menular (PM),7.35,% Balita
+ID-KU,Kalimantan Utara,Kalimantan,2019,TB Paru (TBC),Penyakit Menular (PM),3.35,Per 1.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2019,DBD (Dengue),Penyakit Menular (PM),6.1,Per 10.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2020,Hipertensi,Penyakit Tidak Menular (PTM),39.15,% Dewasa ≥18 thn
+ID-KU,Kalimantan Utara,Kalimantan,2020,ISPA,Penyakit Menular (PM),11.14,% Period Prevalence
+ID-KU,Kalimantan Utara,Kalimantan,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.83,% Dewasa ≥15 thn
+ID-KU,Kalimantan Utara,Kalimantan,2020,Diare Balita,Penyakit Menular (PM),7.17,% Balita
+ID-KU,Kalimantan Utara,Kalimantan,2020,TB Paru (TBC),Penyakit Menular (PM),3.04,Per 1.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2020,DBD (Dengue),Penyakit Menular (PM),4.41,Per 10.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2021,Hipertensi,Penyakit Tidak Menular (PTM),34.69,% Dewasa ≥18 thn
+ID-KU,Kalimantan Utara,Kalimantan,2021,ISPA,Penyakit Menular (PM),11.05,% Period Prevalence
+ID-KU,Kalimantan Utara,Kalimantan,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.12,% Dewasa ≥15 thn
+ID-KU,Kalimantan Utara,Kalimantan,2021,Diare Balita,Penyakit Menular (PM),7.04,% Balita
+ID-KU,Kalimantan Utara,Kalimantan,2021,TB Paru (TBC),Penyakit Menular (PM),3.68,Per 1.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2021,DBD (Dengue),Penyakit Menular (PM),4.0,Per 10.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2022,Hipertensi,Penyakit Tidak Menular (PTM),34.84,% Dewasa ≥18 thn
+ID-KU,Kalimantan Utara,Kalimantan,2022,ISPA,Penyakit Menular (PM),9.87,% Period Prevalence
+ID-KU,Kalimantan Utara,Kalimantan,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.98,% Dewasa ≥15 thn
+ID-KU,Kalimantan Utara,Kalimantan,2022,Diare Balita,Penyakit Menular (PM),6.08,% Balita
+ID-KU,Kalimantan Utara,Kalimantan,2022,TB Paru (TBC),Penyakit Menular (PM),3.81,Per 1.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2022,DBD (Dengue),Penyakit Menular (PM),5.91,Per 10.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2023,Hipertensi,Penyakit Tidak Menular (PTM),34.55,% Dewasa ≥18 thn
+ID-KU,Kalimantan Utara,Kalimantan,2023,ISPA,Penyakit Menular (PM),9.73,% Period Prevalence
+ID-KU,Kalimantan Utara,Kalimantan,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.55,% Dewasa ≥15 thn
+ID-KU,Kalimantan Utara,Kalimantan,2023,Diare Balita,Penyakit Menular (PM),6.0,% Balita
+ID-KU,Kalimantan Utara,Kalimantan,2023,TB Paru (TBC),Penyakit Menular (PM),3.53,Per 1.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2023,DBD (Dengue),Penyakit Menular (PM),5.38,Per 10.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2024,Hipertensi,Penyakit Tidak Menular (PTM),35.72,% Dewasa ≥18 thn
+ID-KU,Kalimantan Utara,Kalimantan,2024,ISPA,Penyakit Menular (PM),8.5,% Period Prevalence
+ID-KU,Kalimantan Utara,Kalimantan,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.81,% Dewasa ≥15 thn
+ID-KU,Kalimantan Utara,Kalimantan,2024,Diare Balita,Penyakit Menular (PM),5.4,% Balita
+ID-KU,Kalimantan Utara,Kalimantan,2024,TB Paru (TBC),Penyakit Menular (PM),3.58,Per 1.000 Penduduk
+ID-KU,Kalimantan Utara,Kalimantan,2024,DBD (Dengue),Penyakit Menular (PM),6.24,Per 10.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2019,Hipertensi,Penyakit Tidak Menular (PTM),32.07,% Dewasa ≥18 thn
+ID-SA,Sulawesi Utara,Sulawesi,2019,ISPA,Penyakit Menular (PM),8.1,% Period Prevalence
+ID-SA,Sulawesi Utara,Sulawesi,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.17,% Dewasa ≥15 thn
+ID-SA,Sulawesi Utara,Sulawesi,2019,Diare Balita,Penyakit Menular (PM),8.07,% Balita
+ID-SA,Sulawesi Utara,Sulawesi,2019,TB Paru (TBC),Penyakit Menular (PM),3.48,Per 1.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2019,DBD (Dengue),Penyakit Menular (PM),4.73,Per 10.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2020,Hipertensi,Penyakit Tidak Menular (PTM),30.94,% Dewasa ≥18 thn
+ID-SA,Sulawesi Utara,Sulawesi,2020,ISPA,Penyakit Menular (PM),10.19,% Period Prevalence
+ID-SA,Sulawesi Utara,Sulawesi,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.56,% Dewasa ≥15 thn
+ID-SA,Sulawesi Utara,Sulawesi,2020,Diare Balita,Penyakit Menular (PM),7.58,% Balita
+ID-SA,Sulawesi Utara,Sulawesi,2020,TB Paru (TBC),Penyakit Menular (PM),3.54,Per 1.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2020,DBD (Dengue),Penyakit Menular (PM),3.37,Per 10.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2021,Hipertensi,Penyakit Tidak Menular (PTM),31.59,% Dewasa ≥18 thn
+ID-SA,Sulawesi Utara,Sulawesi,2021,ISPA,Penyakit Menular (PM),10.46,% Period Prevalence
+ID-SA,Sulawesi Utara,Sulawesi,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.83,% Dewasa ≥15 thn
+ID-SA,Sulawesi Utara,Sulawesi,2021,Diare Balita,Penyakit Menular (PM),6.91,% Balita
+ID-SA,Sulawesi Utara,Sulawesi,2021,TB Paru (TBC),Penyakit Menular (PM),3.84,Per 1.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2021,DBD (Dengue),Penyakit Menular (PM),2.89,Per 10.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2022,Hipertensi,Penyakit Tidak Menular (PTM),30.27,% Dewasa ≥18 thn
+ID-SA,Sulawesi Utara,Sulawesi,2022,ISPA,Penyakit Menular (PM),9.33,% Period Prevalence
+ID-SA,Sulawesi Utara,Sulawesi,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.39,% Dewasa ≥15 thn
+ID-SA,Sulawesi Utara,Sulawesi,2022,Diare Balita,Penyakit Menular (PM),6.59,% Balita
+ID-SA,Sulawesi Utara,Sulawesi,2022,TB Paru (TBC),Penyakit Menular (PM),4.12,Per 1.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2022,DBD (Dengue),Penyakit Menular (PM),4.69,Per 10.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2023,Hipertensi,Penyakit Tidak Menular (PTM),30.29,% Dewasa ≥18 thn
+ID-SA,Sulawesi Utara,Sulawesi,2023,ISPA,Penyakit Menular (PM),8.62,% Period Prevalence
+ID-SA,Sulawesi Utara,Sulawesi,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),12.48,% Dewasa ≥15 thn
+ID-SA,Sulawesi Utara,Sulawesi,2023,Diare Balita,Penyakit Menular (PM),6.26,% Balita
+ID-SA,Sulawesi Utara,Sulawesi,2023,TB Paru (TBC),Penyakit Menular (PM),3.72,Per 1.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2023,DBD (Dengue),Penyakit Menular (PM),4.06,Per 10.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2024,Hipertensi,Penyakit Tidak Menular (PTM),30.66,% Dewasa ≥18 thn
+ID-SA,Sulawesi Utara,Sulawesi,2024,ISPA,Penyakit Menular (PM),7.67,% Period Prevalence
+ID-SA,Sulawesi Utara,Sulawesi,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.27,% Dewasa ≥15 thn
+ID-SA,Sulawesi Utara,Sulawesi,2024,Diare Balita,Penyakit Menular (PM),6.13,% Balita
+ID-SA,Sulawesi Utara,Sulawesi,2024,TB Paru (TBC),Penyakit Menular (PM),3.66,Per 1.000 Penduduk
+ID-SA,Sulawesi Utara,Sulawesi,2024,DBD (Dengue),Penyakit Menular (PM),4.87,Per 10.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2019,Hipertensi,Penyakit Tidak Menular (PTM),31.43,% Dewasa ≥18 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2019,ISPA,Penyakit Menular (PM),8.63,% Period Prevalence
+ID-ST,Sulawesi Tengah,Sulawesi,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.44,% Dewasa ≥15 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2019,Diare Balita,Penyakit Menular (PM),8.66,% Balita
+ID-ST,Sulawesi Tengah,Sulawesi,2019,TB Paru (TBC),Penyakit Menular (PM),3.95,Per 1.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2019,DBD (Dengue),Penyakit Menular (PM),4.88,Per 10.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2020,Hipertensi,Penyakit Tidak Menular (PTM),32.0,% Dewasa ≥18 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2020,ISPA,Penyakit Menular (PM),9.98,% Period Prevalence
+ID-ST,Sulawesi Tengah,Sulawesi,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.18,% Dewasa ≥15 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2020,Diare Balita,Penyakit Menular (PM),8.18,% Balita
+ID-ST,Sulawesi Tengah,Sulawesi,2020,TB Paru (TBC),Penyakit Menular (PM),3.49,Per 1.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2020,DBD (Dengue),Penyakit Menular (PM),3.61,Per 10.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2021,Hipertensi,Penyakit Tidak Menular (PTM),28.38,% Dewasa ≥18 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2021,ISPA,Penyakit Menular (PM),10.71,% Period Prevalence
+ID-ST,Sulawesi Tengah,Sulawesi,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.15,% Dewasa ≥15 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2021,Diare Balita,Penyakit Menular (PM),7.96,% Balita
+ID-ST,Sulawesi Tengah,Sulawesi,2021,TB Paru (TBC),Penyakit Menular (PM),4.07,Per 1.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2021,DBD (Dengue),Penyakit Menular (PM),3.45,Per 10.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2022,Hipertensi,Penyakit Tidak Menular (PTM),28.53,% Dewasa ≥18 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2022,ISPA,Penyakit Menular (PM),9.31,% Period Prevalence
+ID-ST,Sulawesi Tengah,Sulawesi,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.81,% Dewasa ≥15 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2022,Diare Balita,Penyakit Menular (PM),7.21,% Balita
+ID-ST,Sulawesi Tengah,Sulawesi,2022,TB Paru (TBC),Penyakit Menular (PM),4.1,Per 1.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2022,DBD (Dengue),Penyakit Menular (PM),5.11,Per 10.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2023,Hipertensi,Penyakit Tidak Menular (PTM),30.73,% Dewasa ≥18 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2023,ISPA,Penyakit Menular (PM),7.56,% Period Prevalence
+ID-ST,Sulawesi Tengah,Sulawesi,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.4,% Dewasa ≥15 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2023,Diare Balita,Penyakit Menular (PM),6.86,% Balita
+ID-ST,Sulawesi Tengah,Sulawesi,2023,TB Paru (TBC),Penyakit Menular (PM),4.44,Per 1.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2023,DBD (Dengue),Penyakit Menular (PM),4.1,Per 10.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2024,Hipertensi,Penyakit Tidak Menular (PTM),29.03,% Dewasa ≥18 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2024,ISPA,Penyakit Menular (PM),7.89,% Period Prevalence
+ID-ST,Sulawesi Tengah,Sulawesi,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.66,% Dewasa ≥15 thn
+ID-ST,Sulawesi Tengah,Sulawesi,2024,Diare Balita,Penyakit Menular (PM),6.7,% Balita
+ID-ST,Sulawesi Tengah,Sulawesi,2024,TB Paru (TBC),Penyakit Menular (PM),3.97,Per 1.000 Penduduk
+ID-ST,Sulawesi Tengah,Sulawesi,2024,DBD (Dengue),Penyakit Menular (PM),5.22,Per 10.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2019,Hipertensi,Penyakit Tidak Menular (PTM),31.02,% Dewasa ≥18 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2019,ISPA,Penyakit Menular (PM),9.14,% Period Prevalence
+ID-SN,Sulawesi Selatan,Sulawesi,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.13,% Dewasa ≥15 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2019,Diare Balita,Penyakit Menular (PM),8.23,% Balita
+ID-SN,Sulawesi Selatan,Sulawesi,2019,TB Paru (TBC),Penyakit Menular (PM),3.65,Per 1.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2019,DBD (Dengue),Penyakit Menular (PM),5.0,Per 10.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2020,Hipertensi,Penyakit Tidak Menular (PTM),31.59,% Dewasa ≥18 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2020,ISPA,Penyakit Menular (PM),10.64,% Period Prevalence
+ID-SN,Sulawesi Selatan,Sulawesi,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.67,% Dewasa ≥15 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2020,Diare Balita,Penyakit Menular (PM),7.64,% Balita
+ID-SN,Sulawesi Selatan,Sulawesi,2020,TB Paru (TBC),Penyakit Menular (PM),3.58,Per 1.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2020,DBD (Dengue),Penyakit Menular (PM),3.84,Per 10.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2021,Hipertensi,Penyakit Tidak Menular (PTM),30.02,% Dewasa ≥18 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2021,ISPA,Penyakit Menular (PM),10.67,% Period Prevalence
+ID-SN,Sulawesi Selatan,Sulawesi,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.51,% Dewasa ≥15 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2021,Diare Balita,Penyakit Menular (PM),7.51,% Balita
+ID-SN,Sulawesi Selatan,Sulawesi,2021,TB Paru (TBC),Penyakit Menular (PM),3.81,Per 1.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2021,DBD (Dengue),Penyakit Menular (PM),3.38,Per 10.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2022,Hipertensi,Penyakit Tidak Menular (PTM),27.71,% Dewasa ≥18 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2022,ISPA,Penyakit Menular (PM),10.01,% Period Prevalence
+ID-SN,Sulawesi Selatan,Sulawesi,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.84,% Dewasa ≥15 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2022,Diare Balita,Penyakit Menular (PM),7.01,% Balita
+ID-SN,Sulawesi Selatan,Sulawesi,2022,TB Paru (TBC),Penyakit Menular (PM),4.32,Per 1.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2022,DBD (Dengue),Penyakit Menular (PM),4.89,Per 10.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2023,Hipertensi,Penyakit Tidak Menular (PTM),27.51,% Dewasa ≥18 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2023,ISPA,Penyakit Menular (PM),8.05,% Period Prevalence
+ID-SN,Sulawesi Selatan,Sulawesi,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.28,% Dewasa ≥15 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2023,Diare Balita,Penyakit Menular (PM),6.49,% Balita
+ID-SN,Sulawesi Selatan,Sulawesi,2023,TB Paru (TBC),Penyakit Menular (PM),4.0,Per 1.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2023,DBD (Dengue),Penyakit Menular (PM),4.28,Per 10.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2024,Hipertensi,Penyakit Tidak Menular (PTM),30.14,% Dewasa ≥18 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2024,ISPA,Penyakit Menular (PM),8.23,% Period Prevalence
+ID-SN,Sulawesi Selatan,Sulawesi,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.8,% Dewasa ≥15 thn
+ID-SN,Sulawesi Selatan,Sulawesi,2024,Diare Balita,Penyakit Menular (PM),6.55,% Balita
+ID-SN,Sulawesi Selatan,Sulawesi,2024,TB Paru (TBC),Penyakit Menular (PM),3.77,Per 1.000 Penduduk
+ID-SN,Sulawesi Selatan,Sulawesi,2024,DBD (Dengue),Penyakit Menular (PM),4.82,Per 10.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2019,Hipertensi,Penyakit Tidak Menular (PTM),29.21,% Dewasa ≥18 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2019,ISPA,Penyakit Menular (PM),8.94,% Period Prevalence
+ID-SG,Sulawesi Tenggara,Sulawesi,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.39,% Dewasa ≥15 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2019,Diare Balita,Penyakit Menular (PM),8.65,% Balita
+ID-SG,Sulawesi Tenggara,Sulawesi,2019,TB Paru (TBC),Penyakit Menular (PM),3.98,Per 1.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2019,DBD (Dengue),Penyakit Menular (PM),5.08,Per 10.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2020,Hipertensi,Penyakit Tidak Menular (PTM),29.25,% Dewasa ≥18 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2020,ISPA,Penyakit Menular (PM),10.56,% Period Prevalence
+ID-SG,Sulawesi Tenggara,Sulawesi,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.47,% Dewasa ≥15 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2020,Diare Balita,Penyakit Menular (PM),8.24,% Balita
+ID-SG,Sulawesi Tenggara,Sulawesi,2020,TB Paru (TBC),Penyakit Menular (PM),3.65,Per 1.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2020,DBD (Dengue),Penyakit Menular (PM),4.17,Per 10.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2021,Hipertensi,Penyakit Tidak Menular (PTM),30.85,% Dewasa ≥18 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2021,ISPA,Penyakit Menular (PM),11.52,% Period Prevalence
+ID-SG,Sulawesi Tenggara,Sulawesi,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.73,% Dewasa ≥15 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2021,Diare Balita,Penyakit Menular (PM),8.11,% Balita
+ID-SG,Sulawesi Tenggara,Sulawesi,2021,TB Paru (TBC),Penyakit Menular (PM),3.99,Per 1.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2021,DBD (Dengue),Penyakit Menular (PM),3.34,Per 10.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2022,Hipertensi,Penyakit Tidak Menular (PTM),29.82,% Dewasa ≥18 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2022,ISPA,Penyakit Menular (PM),9.82,% Period Prevalence
+ID-SG,Sulawesi Tenggara,Sulawesi,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.14,% Dewasa ≥15 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2022,Diare Balita,Penyakit Menular (PM),7.21,% Balita
+ID-SG,Sulawesi Tenggara,Sulawesi,2022,TB Paru (TBC),Penyakit Menular (PM),4.07,Per 1.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2022,DBD (Dengue),Penyakit Menular (PM),4.91,Per 10.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2023,Hipertensi,Penyakit Tidak Menular (PTM),28.45,% Dewasa ≥18 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2023,ISPA,Penyakit Menular (PM),8.71,% Period Prevalence
+ID-SG,Sulawesi Tenggara,Sulawesi,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.96,% Dewasa ≥15 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2023,Diare Balita,Penyakit Menular (PM),6.55,% Balita
+ID-SG,Sulawesi Tenggara,Sulawesi,2023,TB Paru (TBC),Penyakit Menular (PM),4.29,Per 1.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2023,DBD (Dengue),Penyakit Menular (PM),4.08,Per 10.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2024,Hipertensi,Penyakit Tidak Menular (PTM),28.63,% Dewasa ≥18 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2024,ISPA,Penyakit Menular (PM),8.38,% Period Prevalence
+ID-SG,Sulawesi Tenggara,Sulawesi,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),11.16,% Dewasa ≥15 thn
+ID-SG,Sulawesi Tenggara,Sulawesi,2024,Diare Balita,Penyakit Menular (PM),6.92,% Balita
+ID-SG,Sulawesi Tenggara,Sulawesi,2024,TB Paru (TBC),Penyakit Menular (PM),4.04,Per 1.000 Penduduk
+ID-SG,Sulawesi Tenggara,Sulawesi,2024,DBD (Dengue),Penyakit Menular (PM),5.36,Per 10.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2019,Hipertensi,Penyakit Tidak Menular (PTM),32.32,% Dewasa ≥18 thn
+ID-GO,Gorontalo,Sulawesi,2019,ISPA,Penyakit Menular (PM),9.04,% Period Prevalence
+ID-GO,Gorontalo,Sulawesi,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.26,% Dewasa ≥15 thn
+ID-GO,Gorontalo,Sulawesi,2019,Diare Balita,Penyakit Menular (PM),9.09,% Balita
+ID-GO,Gorontalo,Sulawesi,2019,TB Paru (TBC),Penyakit Menular (PM),4.41,Per 1.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2019,DBD (Dengue),Penyakit Menular (PM),5.32,Per 10.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2020,Hipertensi,Penyakit Tidak Menular (PTM),31.15,% Dewasa ≥18 thn
+ID-GO,Gorontalo,Sulawesi,2020,ISPA,Penyakit Menular (PM),11.27,% Period Prevalence
+ID-GO,Gorontalo,Sulawesi,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.82,% Dewasa ≥15 thn
+ID-GO,Gorontalo,Sulawesi,2020,Diare Balita,Penyakit Menular (PM),8.35,% Balita
+ID-GO,Gorontalo,Sulawesi,2020,TB Paru (TBC),Penyakit Menular (PM),3.64,Per 1.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2020,DBD (Dengue),Penyakit Menular (PM),3.82,Per 10.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2021,Hipertensi,Penyakit Tidak Menular (PTM),30.5,% Dewasa ≥18 thn
+ID-GO,Gorontalo,Sulawesi,2021,ISPA,Penyakit Menular (PM),10.55,% Period Prevalence
+ID-GO,Gorontalo,Sulawesi,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.46,% Dewasa ≥15 thn
+ID-GO,Gorontalo,Sulawesi,2021,Diare Balita,Penyakit Menular (PM),7.69,% Balita
+ID-GO,Gorontalo,Sulawesi,2021,TB Paru (TBC),Penyakit Menular (PM),3.88,Per 1.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2021,DBD (Dengue),Penyakit Menular (PM),3.26,Per 10.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2022,Hipertensi,Penyakit Tidak Menular (PTM),29.21,% Dewasa ≥18 thn
+ID-GO,Gorontalo,Sulawesi,2022,ISPA,Penyakit Menular (PM),9.37,% Period Prevalence
+ID-GO,Gorontalo,Sulawesi,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.9,% Dewasa ≥15 thn
+ID-GO,Gorontalo,Sulawesi,2022,Diare Balita,Penyakit Menular (PM),7.06,% Balita
+ID-GO,Gorontalo,Sulawesi,2022,TB Paru (TBC),Penyakit Menular (PM),4.05,Per 1.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2022,DBD (Dengue),Penyakit Menular (PM),5.24,Per 10.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2023,Hipertensi,Penyakit Tidak Menular (PTM),30.18,% Dewasa ≥18 thn
+ID-GO,Gorontalo,Sulawesi,2023,ISPA,Penyakit Menular (PM),8.65,% Period Prevalence
+ID-GO,Gorontalo,Sulawesi,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.35,% Dewasa ≥15 thn
+ID-GO,Gorontalo,Sulawesi,2023,Diare Balita,Penyakit Menular (PM),6.82,% Balita
+ID-GO,Gorontalo,Sulawesi,2023,TB Paru (TBC),Penyakit Menular (PM),3.99,Per 1.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2023,DBD (Dengue),Penyakit Menular (PM),4.25,Per 10.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2024,Hipertensi,Penyakit Tidak Menular (PTM),28.73,% Dewasa ≥18 thn
+ID-GO,Gorontalo,Sulawesi,2024,ISPA,Penyakit Menular (PM),7.73,% Period Prevalence
+ID-GO,Gorontalo,Sulawesi,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.81,% Dewasa ≥15 thn
+ID-GO,Gorontalo,Sulawesi,2024,Diare Balita,Penyakit Menular (PM),6.46,% Balita
+ID-GO,Gorontalo,Sulawesi,2024,TB Paru (TBC),Penyakit Menular (PM),3.66,Per 1.000 Penduduk
+ID-GO,Gorontalo,Sulawesi,2024,DBD (Dengue),Penyakit Menular (PM),5.33,Per 10.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2019,Hipertensi,Penyakit Tidak Menular (PTM),28.68,% Dewasa ≥18 thn
+ID-SR,Sulawesi Barat,Sulawesi,2019,ISPA,Penyakit Menular (PM),9.09,% Period Prevalence
+ID-SR,Sulawesi Barat,Sulawesi,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.27,% Dewasa ≥15 thn
+ID-SR,Sulawesi Barat,Sulawesi,2019,Diare Balita,Penyakit Menular (PM),8.47,% Balita
+ID-SR,Sulawesi Barat,Sulawesi,2019,TB Paru (TBC),Penyakit Menular (PM),3.97,Per 1.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2019,DBD (Dengue),Penyakit Menular (PM),4.93,Per 10.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2020,Hipertensi,Penyakit Tidak Menular (PTM),27.45,% Dewasa ≥18 thn
+ID-SR,Sulawesi Barat,Sulawesi,2020,ISPA,Penyakit Menular (PM),10.74,% Period Prevalence
+ID-SR,Sulawesi Barat,Sulawesi,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.12,% Dewasa ≥15 thn
+ID-SR,Sulawesi Barat,Sulawesi,2020,Diare Balita,Penyakit Menular (PM),8.05,% Balita
+ID-SR,Sulawesi Barat,Sulawesi,2020,TB Paru (TBC),Penyakit Menular (PM),3.77,Per 1.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2020,DBD (Dengue),Penyakit Menular (PM),3.96,Per 10.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2021,Hipertensi,Penyakit Tidak Menular (PTM),26.54,% Dewasa ≥18 thn
+ID-SR,Sulawesi Barat,Sulawesi,2021,ISPA,Penyakit Menular (PM),11.32,% Period Prevalence
+ID-SR,Sulawesi Barat,Sulawesi,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.96,% Dewasa ≥15 thn
+ID-SR,Sulawesi Barat,Sulawesi,2021,Diare Balita,Penyakit Menular (PM),7.73,% Balita
+ID-SR,Sulawesi Barat,Sulawesi,2021,TB Paru (TBC),Penyakit Menular (PM),4.14,Per 1.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2021,DBD (Dengue),Penyakit Menular (PM),3.38,Per 10.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2022,Hipertensi,Penyakit Tidak Menular (PTM),26.08,% Dewasa ≥18 thn
+ID-SR,Sulawesi Barat,Sulawesi,2022,ISPA,Penyakit Menular (PM),9.52,% Period Prevalence
+ID-SR,Sulawesi Barat,Sulawesi,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.81,% Dewasa ≥15 thn
+ID-SR,Sulawesi Barat,Sulawesi,2022,Diare Balita,Penyakit Menular (PM),6.89,% Balita
+ID-SR,Sulawesi Barat,Sulawesi,2022,TB Paru (TBC),Penyakit Menular (PM),4.09,Per 1.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2022,DBD (Dengue),Penyakit Menular (PM),5.26,Per 10.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2023,Hipertensi,Penyakit Tidak Menular (PTM),27.2,% Dewasa ≥18 thn
+ID-SR,Sulawesi Barat,Sulawesi,2023,ISPA,Penyakit Menular (PM),8.9,% Period Prevalence
+ID-SR,Sulawesi Barat,Sulawesi,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.36,% Dewasa ≥15 thn
+ID-SR,Sulawesi Barat,Sulawesi,2023,Diare Balita,Penyakit Menular (PM),7.26,% Balita
+ID-SR,Sulawesi Barat,Sulawesi,2023,TB Paru (TBC),Penyakit Menular (PM),4.1,Per 1.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2023,DBD (Dengue),Penyakit Menular (PM),4.7,Per 10.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2024,Hipertensi,Penyakit Tidak Menular (PTM),29.06,% Dewasa ≥18 thn
+ID-SR,Sulawesi Barat,Sulawesi,2024,ISPA,Penyakit Menular (PM),8.71,% Period Prevalence
+ID-SR,Sulawesi Barat,Sulawesi,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),10.61,% Dewasa ≥15 thn
+ID-SR,Sulawesi Barat,Sulawesi,2024,Diare Balita,Penyakit Menular (PM),6.62,% Balita
+ID-SR,Sulawesi Barat,Sulawesi,2024,TB Paru (TBC),Penyakit Menular (PM),3.67,Per 1.000 Penduduk
+ID-SR,Sulawesi Barat,Sulawesi,2024,DBD (Dengue),Penyakit Menular (PM),5.16,Per 10.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2019,Hipertensi,Penyakit Tidak Menular (PTM),24.52,% Dewasa ≥18 thn
+ID-MA,Maluku,Maluku & Papua,2019,ISPA,Penyakit Menular (PM),11.9,% Period Prevalence
+ID-MA,Maluku,Maluku & Papua,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.34,% Dewasa ≥15 thn
+ID-MA,Maluku,Maluku & Papua,2019,Diare Balita,Penyakit Menular (PM),10.64,% Balita
+ID-MA,Maluku,Maluku & Papua,2019,TB Paru (TBC),Penyakit Menular (PM),5.41,Per 1.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2019,DBD (Dengue),Penyakit Menular (PM),4.12,Per 10.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2020,Hipertensi,Penyakit Tidak Menular (PTM),22.48,% Dewasa ≥18 thn
+ID-MA,Maluku,Maluku & Papua,2020,ISPA,Penyakit Menular (PM),14.17,% Period Prevalence
+ID-MA,Maluku,Maluku & Papua,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.01,% Dewasa ≥15 thn
+ID-MA,Maluku,Maluku & Papua,2020,Diare Balita,Penyakit Menular (PM),10.18,% Balita
+ID-MA,Maluku,Maluku & Papua,2020,TB Paru (TBC),Penyakit Menular (PM),4.92,Per 1.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2020,DBD (Dengue),Penyakit Menular (PM),3.37,Per 10.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2021,Hipertensi,Penyakit Tidak Menular (PTM),23.14,% Dewasa ≥18 thn
+ID-MA,Maluku,Maluku & Papua,2021,ISPA,Penyakit Menular (PM),14.7,% Period Prevalence
+ID-MA,Maluku,Maluku & Papua,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.07,% Dewasa ≥15 thn
+ID-MA,Maluku,Maluku & Papua,2021,Diare Balita,Penyakit Menular (PM),9.71,% Balita
+ID-MA,Maluku,Maluku & Papua,2021,TB Paru (TBC),Penyakit Menular (PM),5.73,Per 1.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2021,DBD (Dengue),Penyakit Menular (PM),2.58,Per 10.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2022,Hipertensi,Penyakit Tidak Menular (PTM),21.78,% Dewasa ≥18 thn
+ID-MA,Maluku,Maluku & Papua,2022,ISPA,Penyakit Menular (PM),12.82,% Period Prevalence
+ID-MA,Maluku,Maluku & Papua,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.52,% Dewasa ≥15 thn
+ID-MA,Maluku,Maluku & Papua,2022,Diare Balita,Penyakit Menular (PM),8.78,% Balita
+ID-MA,Maluku,Maluku & Papua,2022,TB Paru (TBC),Penyakit Menular (PM),5.93,Per 1.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2022,DBD (Dengue),Penyakit Menular (PM),4.07,Per 10.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2023,Hipertensi,Penyakit Tidak Menular (PTM),24.28,% Dewasa ≥18 thn
+ID-MA,Maluku,Maluku & Papua,2023,ISPA,Penyakit Menular (PM),11.22,% Period Prevalence
+ID-MA,Maluku,Maluku & Papua,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.62,% Dewasa ≥15 thn
+ID-MA,Maluku,Maluku & Papua,2023,Diare Balita,Penyakit Menular (PM),8.4,% Balita
+ID-MA,Maluku,Maluku & Papua,2023,TB Paru (TBC),Penyakit Menular (PM),5.93,Per 1.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2023,DBD (Dengue),Penyakit Menular (PM),3.61,Per 10.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2024,Hipertensi,Penyakit Tidak Menular (PTM),22.21,% Dewasa ≥18 thn
+ID-MA,Maluku,Maluku & Papua,2024,ISPA,Penyakit Menular (PM),11.38,% Period Prevalence
+ID-MA,Maluku,Maluku & Papua,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.41,% Dewasa ≥15 thn
+ID-MA,Maluku,Maluku & Papua,2024,Diare Balita,Penyakit Menular (PM),7.7,% Balita
+ID-MA,Maluku,Maluku & Papua,2024,TB Paru (TBC),Penyakit Menular (PM),5.93,Per 1.000 Penduduk
+ID-MA,Maluku,Maluku & Papua,2024,DBD (Dengue),Penyakit Menular (PM),4.03,Per 10.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2019,Hipertensi,Penyakit Tidak Menular (PTM),24.01,% Dewasa ≥18 thn
+ID-MU,Maluku Utara,Maluku & Papua,2019,ISPA,Penyakit Menular (PM),11.81,% Period Prevalence
+ID-MU,Maluku Utara,Maluku & Papua,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),6.87,% Dewasa ≥15 thn
+ID-MU,Maluku Utara,Maluku & Papua,2019,Diare Balita,Penyakit Menular (PM),10.64,% Balita
+ID-MU,Maluku Utara,Maluku & Papua,2019,TB Paru (TBC),Penyakit Menular (PM),5.47,Per 1.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2019,DBD (Dengue),Penyakit Menular (PM),4.14,Per 10.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2020,Hipertensi,Penyakit Tidak Menular (PTM),22.48,% Dewasa ≥18 thn
+ID-MU,Maluku Utara,Maluku & Papua,2020,ISPA,Penyakit Menular (PM),14.04,% Period Prevalence
+ID-MU,Maluku Utara,Maluku & Papua,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),6.83,% Dewasa ≥15 thn
+ID-MU,Maluku Utara,Maluku & Papua,2020,Diare Balita,Penyakit Menular (PM),9.84,% Balita
+ID-MU,Maluku Utara,Maluku & Papua,2020,TB Paru (TBC),Penyakit Menular (PM),5.29,Per 1.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2020,DBD (Dengue),Penyakit Menular (PM),3.08,Per 10.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2021,Hipertensi,Penyakit Tidak Menular (PTM),22.89,% Dewasa ≥18 thn
+ID-MU,Maluku Utara,Maluku & Papua,2021,ISPA,Penyakit Menular (PM),14.34,% Period Prevalence
+ID-MU,Maluku Utara,Maluku & Papua,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.46,% Dewasa ≥15 thn
+ID-MU,Maluku Utara,Maluku & Papua,2021,Diare Balita,Penyakit Menular (PM),8.8,% Balita
+ID-MU,Maluku Utara,Maluku & Papua,2021,TB Paru (TBC),Penyakit Menular (PM),5.51,Per 1.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2021,DBD (Dengue),Penyakit Menular (PM),2.55,Per 10.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2022,Hipertensi,Penyakit Tidak Menular (PTM),23.29,% Dewasa ≥18 thn
+ID-MU,Maluku Utara,Maluku & Papua,2022,ISPA,Penyakit Menular (PM),12.43,% Period Prevalence
+ID-MU,Maluku Utara,Maluku & Papua,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.62,% Dewasa ≥15 thn
+ID-MU,Maluku Utara,Maluku & Papua,2022,Diare Balita,Penyakit Menular (PM),8.82,% Balita
+ID-MU,Maluku Utara,Maluku & Papua,2022,TB Paru (TBC),Penyakit Menular (PM),5.91,Per 1.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2022,DBD (Dengue),Penyakit Menular (PM),4.06,Per 10.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2023,Hipertensi,Penyakit Tidak Menular (PTM),23.58,% Dewasa ≥18 thn
+ID-MU,Maluku Utara,Maluku & Papua,2023,ISPA,Penyakit Menular (PM),10.97,% Period Prevalence
+ID-MU,Maluku Utara,Maluku & Papua,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.89,% Dewasa ≥15 thn
+ID-MU,Maluku Utara,Maluku & Papua,2023,Diare Balita,Penyakit Menular (PM),8.42,% Balita
+ID-MU,Maluku Utara,Maluku & Papua,2023,TB Paru (TBC),Penyakit Menular (PM),5.61,Per 1.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2023,DBD (Dengue),Penyakit Menular (PM),3.73,Per 10.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2024,Hipertensi,Penyakit Tidak Menular (PTM),21.64,% Dewasa ≥18 thn
+ID-MU,Maluku Utara,Maluku & Papua,2024,ISPA,Penyakit Menular (PM),10.55,% Period Prevalence
+ID-MU,Maluku Utara,Maluku & Papua,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.32,% Dewasa ≥15 thn
+ID-MU,Maluku Utara,Maluku & Papua,2024,Diare Balita,Penyakit Menular (PM),8.2,% Balita
+ID-MU,Maluku Utara,Maluku & Papua,2024,TB Paru (TBC),Penyakit Menular (PM),5.81,Per 1.000 Penduduk
+ID-MU,Maluku Utara,Maluku & Papua,2024,DBD (Dengue),Penyakit Menular (PM),4.32,Per 10.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2019,Hipertensi,Penyakit Tidak Menular (PTM),24.45,% Dewasa ≥18 thn
+ID-PB,Papua Barat,Maluku & Papua,2019,ISPA,Penyakit Menular (PM),11.86,% Period Prevalence
+ID-PB,Papua Barat,Maluku & Papua,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),6.63,% Dewasa ≥15 thn
+ID-PB,Papua Barat,Maluku & Papua,2019,Diare Balita,Penyakit Menular (PM),10.13,% Balita
+ID-PB,Papua Barat,Maluku & Papua,2019,TB Paru (TBC),Penyakit Menular (PM),5.0,Per 1.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2019,DBD (Dengue),Penyakit Menular (PM),4.01,Per 10.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2020,Hipertensi,Penyakit Tidak Menular (PTM),25.12,% Dewasa ≥18 thn
+ID-PB,Papua Barat,Maluku & Papua,2020,ISPA,Penyakit Menular (PM),14.52,% Period Prevalence
+ID-PB,Papua Barat,Maluku & Papua,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.74,% Dewasa ≥15 thn
+ID-PB,Papua Barat,Maluku & Papua,2020,Diare Balita,Penyakit Menular (PM),9.85,% Balita
+ID-PB,Papua Barat,Maluku & Papua,2020,TB Paru (TBC),Penyakit Menular (PM),5.14,Per 1.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2020,DBD (Dengue),Penyakit Menular (PM),3.18,Per 10.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2021,Hipertensi,Penyakit Tidak Menular (PTM),24.59,% Dewasa ≥18 thn
+ID-PB,Papua Barat,Maluku & Papua,2021,ISPA,Penyakit Menular (PM),14.05,% Period Prevalence
+ID-PB,Papua Barat,Maluku & Papua,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.51,% Dewasa ≥15 thn
+ID-PB,Papua Barat,Maluku & Papua,2021,Diare Balita,Penyakit Menular (PM),9.56,% Balita
+ID-PB,Papua Barat,Maluku & Papua,2021,TB Paru (TBC),Penyakit Menular (PM),5.92,Per 1.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2021,DBD (Dengue),Penyakit Menular (PM),2.57,Per 10.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2022,Hipertensi,Penyakit Tidak Menular (PTM),21.33,% Dewasa ≥18 thn
+ID-PB,Papua Barat,Maluku & Papua,2022,ISPA,Penyakit Menular (PM),13.11,% Period Prevalence
+ID-PB,Papua Barat,Maluku & Papua,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.68,% Dewasa ≥15 thn
+ID-PB,Papua Barat,Maluku & Papua,2022,Diare Balita,Penyakit Menular (PM),9.17,% Balita
+ID-PB,Papua Barat,Maluku & Papua,2022,TB Paru (TBC),Penyakit Menular (PM),5.98,Per 1.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2022,DBD (Dengue),Penyakit Menular (PM),3.96,Per 10.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2023,Hipertensi,Penyakit Tidak Menular (PTM),24.32,% Dewasa ≥18 thn
+ID-PB,Papua Barat,Maluku & Papua,2023,ISPA,Penyakit Menular (PM),10.97,% Period Prevalence
+ID-PB,Papua Barat,Maluku & Papua,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.86,% Dewasa ≥15 thn
+ID-PB,Papua Barat,Maluku & Papua,2023,Diare Balita,Penyakit Menular (PM),8.56,% Balita
+ID-PB,Papua Barat,Maluku & Papua,2023,TB Paru (TBC),Penyakit Menular (PM),5.91,Per 1.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2023,DBD (Dengue),Penyakit Menular (PM),3.53,Per 10.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2024,Hipertensi,Penyakit Tidak Menular (PTM),22.62,% Dewasa ≥18 thn
+ID-PB,Papua Barat,Maluku & Papua,2024,ISPA,Penyakit Menular (PM),10.48,% Period Prevalence
+ID-PB,Papua Barat,Maluku & Papua,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),9.17,% Dewasa ≥15 thn
+ID-PB,Papua Barat,Maluku & Papua,2024,Diare Balita,Penyakit Menular (PM),7.28,% Balita
+ID-PB,Papua Barat,Maluku & Papua,2024,TB Paru (TBC),Penyakit Menular (PM),5.45,Per 1.000 Penduduk
+ID-PB,Papua Barat,Maluku & Papua,2024,DBD (Dengue),Penyakit Menular (PM),4.08,Per 10.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2019,Hipertensi,Penyakit Tidak Menular (PTM),25.06,% Dewasa ≥18 thn
+ID-PA,Papua,Maluku & Papua,2019,ISPA,Penyakit Menular (PM),12.21,% Period Prevalence
+ID-PA,Papua,Maluku & Papua,2019,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.52,% Dewasa ≥15 thn
+ID-PA,Papua,Maluku & Papua,2019,Diare Balita,Penyakit Menular (PM),10.73,% Balita
+ID-PA,Papua,Maluku & Papua,2019,TB Paru (TBC),Penyakit Menular (PM),5.51,Per 1.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2019,DBD (Dengue),Penyakit Menular (PM),4.12,Per 10.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2020,Hipertensi,Penyakit Tidak Menular (PTM),23.19,% Dewasa ≥18 thn
+ID-PA,Papua,Maluku & Papua,2020,ISPA,Penyakit Menular (PM),14.47,% Period Prevalence
+ID-PA,Papua,Maluku & Papua,2020,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.26,% Dewasa ≥15 thn
+ID-PA,Papua,Maluku & Papua,2020,Diare Balita,Penyakit Menular (PM),10.4,% Balita
+ID-PA,Papua,Maluku & Papua,2020,TB Paru (TBC),Penyakit Menular (PM),5.21,Per 1.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2020,DBD (Dengue),Penyakit Menular (PM),3.23,Per 10.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2021,Hipertensi,Penyakit Tidak Menular (PTM),23.53,% Dewasa ≥18 thn
+ID-PA,Papua,Maluku & Papua,2021,ISPA,Penyakit Menular (PM),14.99,% Period Prevalence
+ID-PA,Papua,Maluku & Papua,2021,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.54,% Dewasa ≥15 thn
+ID-PA,Papua,Maluku & Papua,2021,Diare Balita,Penyakit Menular (PM),9.75,% Balita
+ID-PA,Papua,Maluku & Papua,2021,TB Paru (TBC),Penyakit Menular (PM),5.6,Per 1.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2021,DBD (Dengue),Penyakit Menular (PM),2.48,Per 10.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2022,Hipertensi,Penyakit Tidak Menular (PTM),24.14,% Dewasa ≥18 thn
+ID-PA,Papua,Maluku & Papua,2022,ISPA,Penyakit Menular (PM),12.66,% Period Prevalence
+ID-PA,Papua,Maluku & Papua,2022,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.39,% Dewasa ≥15 thn
+ID-PA,Papua,Maluku & Papua,2022,Diare Balita,Penyakit Menular (PM),9.52,% Balita
+ID-PA,Papua,Maluku & Papua,2022,TB Paru (TBC),Penyakit Menular (PM),6.14,Per 1.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2022,DBD (Dengue),Penyakit Menular (PM),3.96,Per 10.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2023,Hipertensi,Penyakit Tidak Menular (PTM),24.13,% Dewasa ≥18 thn
+ID-PA,Papua,Maluku & Papua,2023,ISPA,Penyakit Menular (PM),11.72,% Period Prevalence
+ID-PA,Papua,Maluku & Papua,2023,Diabetes Melitus,Penyakit Tidak Menular (PTM),7.78,% Dewasa ≥15 thn
+ID-PA,Papua,Maluku & Papua,2023,Diare Balita,Penyakit Menular (PM),9.12,% Balita
+ID-PA,Papua,Maluku & Papua,2023,TB Paru (TBC),Penyakit Menular (PM),5.87,Per 1.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2023,DBD (Dengue),Penyakit Menular (PM),3.91,Per 10.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2024,Hipertensi,Penyakit Tidak Menular (PTM),22.25,% Dewasa ≥18 thn
+ID-PA,Papua,Maluku & Papua,2024,ISPA,Penyakit Menular (PM),11.59,% Period Prevalence
+ID-PA,Papua,Maluku & Papua,2024,Diabetes Melitus,Penyakit Tidak Menular (PTM),8.7,% Dewasa ≥15 thn
+ID-PA,Papua,Maluku & Papua,2024,Diare Balita,Penyakit Menular (PM),8.51,% Balita
+ID-PA,Papua,Maluku & Papua,2024,TB Paru (TBC),Penyakit Menular (PM),5.86,Per 1.000 Penduduk
+ID-PA,Papua,Maluku & Papua,2024,DBD (Dengue),Penyakit Menular (PM),4.36,Per 10.000 Penduduk

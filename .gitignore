@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vercel/
+.impeccable/
+.taste-skill/
+.DS_Store
+Thumbs.db
+*.log
+.pytest_cache/
+*.zip

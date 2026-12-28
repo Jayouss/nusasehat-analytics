@@ -1,0 +1,16 @@
+report/
+design-system/
+tests/
+scripts/
+data/*.parquet
+data/*.csv
+.git/
+.impeccable/
+.taste-skill/
+__pycache__/
+*.pyc
+.pytest_cache/
+PRODUCT.md
+DESIGN.md
+struktur.md
+*.zip

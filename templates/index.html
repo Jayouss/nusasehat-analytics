@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NusaSehat Spatial Atlas: peta koroplet penuh layar dan analitik indikator kesehatan 34 provinsi Indonesia (2019–2024) bersumber Kemenkes RI dan BPS." />
+  <title>NusaSehat · Atlas Kesehatan Interaktif 34 Provinsi</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F6E5D'/%3E%3Cpath d='M16 8v16M8 16h16' stroke='%23FFFFFF' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.plot.ly" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>{{ theme_css | safe }}</style>
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var q = params.get("theme");
+        var saved = window.localStorage ? window.localStorage.getItem("ns_theme") : null;
+        var mode = q === "light" || q === "dark" ? q : (saved === "light" ? "light" : "dark");
+        document.documentElement.dataset.theme = mode;
+      } catch (_e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/atlas.css') }}" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  {% if preview_3d %}
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script>window.NUSASEHAT_3D_PREVIEW = true;</script>
+  <script type="module" src="{{ url_for('static', filename='js/archipelago3d.js') }}"></script>
+  {% endif %}
+</head>
+<body>
+  <a href="#main-workspace" class="skip-link">Lewati ke peta dan analitik</a>
+
+  <!-- Live Top Async Loading Hairline -->
+  <div class="loading-bar" id="loading-bar" hidden aria-hidden="true"></div>
+
+  <!-- Fixed Top Error Alert (Always visible regardless of scroll position) -->
+  <div class="hud-glass error-banner" id="error-banner" role="alert" hidden>
+    <span id="error-message">Data sementara belum dapat dimuat. Periksa koneksi lalu coba lagi.</span>
+    <button type="button" class="export-btn" id="retry-btn">Coba Lagi</button>
+  </div>
+
+  <!-- Always-Visible Province Spotlight Lens (Docked below KPIs in Hero, pinned top-right in Act II) -->
+  <section class="hud-glass spotlight-bar" id="spotlight-bar" aria-live="polite" aria-hidden="true" inert>
+    <div class="spot-left">
+      <span class="spot-chip" id="spot-region">Kawasan</span>
+      <strong class="spot-title" id="spot-name">Provinsi</strong>
+      <span class="spot-tier" id="spot-tier">Status</span>
+    </div>
+    <div class="spot-stats" id="spot-metrics"></div>
+    <button type="button" class="spot-close" id="clear-spotlight-btn" title="Tutup sorotan (Esc)">Tutup</button>
+  </section>
+
+  <!-- Subtle Back-to-Map Pill (Appears smoothly while scrolled inside Act II so Bottom Dock never covers charts) -->
+  <a href="#section-geospatial" class="hud-glass back-to-map" id="back-to-map" aria-hidden="true" tabindex="-1">Peta &amp; Filter</a>
+
+  <main id="main-workspace" tabindex="-1">
+    <div id="analytics-content">
+      <!-- ACT I: FULL-VIEWPORT LIVING ARCHIPELAGO STAGE (100vw × 100dvh) -->
+      <section class="hero-ocean-stage" id="section-geospatial" aria-label="Peta koroplet penuh layar 34 provinsi Indonesia">
+        <div class="map-canvas-layer" id="panel-geo">
+          <div class="chart-slot h-map" id="chart-geo" role="img" aria-label="Peta koroplet 34 provinsi Indonesia"></div>
+        </div>
+
+        <!-- Animated Frosted Glass Map Callout Pin (Anchored dynamically above focused province marker) -->
+        <div class="map-focus-pin" id="map-focus-pin" aria-hidden="true">
+          <span class="pin-prov" id="pin-prov"></span>
+          <span class="pin-sep" aria-hidden="true">·</span>
+          <strong class="pin-val" id="pin-val"></strong>
+          <span class="pin-stem" aria-hidden="true"></span>
+        </div>
+
+        {% if preview_3d %}
+        <!-- Clickable 3D-Tracked Extreme Province Callouts (Overview Mode Only) -->
+        <button type="button" class="map3d-extreme-pin" id="map3d-pin-hi" aria-label="Sorot provinsi tertinggi"></button>
+        <button type="button" class="map3d-extreme-pin" id="map3d-pin-lo" aria-label="Sorot provinsi terendah"></button>
+
+        <!-- Three.js WebGL Hover Tooltip + Architectural Legend & Intuitive Camera Controls -->
+        <div class="map3d-tooltip" id="map3d-tooltip" aria-hidden="true"></div>
+        <div class="map3d-hud-bl">
+          <div class="hud-glass map3d-legend" id="map3d-legend" aria-label="Legenda skala warna dan elevasi 3D">
+            <div class="leg3d-title">STUNTING (%) · TINGGI 3D</div>
+            <div class="leg3d-swatches" aria-hidden="true"></div>
+            <div class="leg3d-ticks"><span>5%</span><span>23%</span><span>40%</span></div>
+          </div>
+          <div class="hud-glass map3d-cam-bar" role="group" aria-label="Preset sudut dan kontrol kamera 3D">
+            <button type="button" class="map3d-btn map3d-btn-text is-active" data-cam-preset="isometric" aria-pressed="true" title="Sudut 3D & reset posisi (R)">3D</button>
+            <button type="button" class="map3d-btn map3d-btn-text" data-cam-preset="topdown" aria-pressed="false" title="Tampak atas (mudah dibaca)">Atas</button>
+            <button type="button" class="map3d-btn map3d-btn-text" data-cam-preset="cinematic" aria-pressed="false" title="Tur kamera sinematik">Sinema</button>
+            <span class="map3d-sep" aria-hidden="true"></span>
+            <button type="button" class="map3d-btn map3d-btn-text is-active" data-drag-mode="pan" aria-pressed="true" title="Drag kiri untuk geser peta (klik kanan untuk orbit 3D)">Geser</button>
+            <button type="button" class="map3d-btn map3d-btn-text" data-drag-mode="orbit" aria-pressed="false" title="Drag kiri untuk putar sudut 3D (klik kanan untuk geser)">Orbit</button>
+            <span class="map3d-sep" aria-hidden="true"></span>
+            <button type="button" class="map3d-btn" id="map3d-zoom-in" aria-label="Perbesar peta 3D" title="Perbesar (+)">+</button>
+            <button type="button" class="map3d-btn" id="map3d-zoom-out" aria-label="Perkecil peta 3D" title="Perkecil (−)">−</button>
+            <a href="/2d" class="map3d-btn map3d-btn-link" title="Beralih ke peta koroplet 2D standar">2D</a>
+          </div>
+        </div>
+        {% endif %}
+
+        <!-- Floating Glass HUD 1 (Top-Left): Brand + Dynamic Insight Lens -->
+        <div class="hud-glass hud-title-lens">
+          <div class="hud-brand-row">
+            <div class="brand-lockup">
+              <span class="brand-gem" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="brand-name">NusaSehat</span>
+              <span class="brand-divider" aria-hidden="true"></span>
+              <span class="brand-source">Kemenkes RI &amp; BPS{% if preview_3d %} · 3D{% endif %}</span>
+            </div>
+            <button
+              type="button"
+              class="theme-switch"
+              id="theme-toggle"
+              role="switch"
+              aria-checked="false"
+              aria-label="Beralih antara mode gelap dan mode terang"
+              title="Ganti tema Gelap / Terang"
+            >
+              <span class="ts-thumb" aria-hidden="true"></span>
+              <span class="ts-opt ts-dark" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+                  <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="ts-opt ts-light" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2.1" />
+                  <path d="M12 2.5V5M12 19V21.5M4.93 4.93L6.7 6.7M17.3 17.3L19.07 19.07M2.5 12H5M19 12H21.5M4.93 19.07L6.7 17.3M17.3 6.7L19.07 4.93" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" />
+                </svg>
+              </span>
+            </button>
+          </div>
+          <h1 class="hero-heading" id="title-geo">Stunting 2024: 34 Provinsi Indonesia</h1>
+          <div class="hero-telemetry">
+            <span class="telemetry-scope" id="scope-value" aria-live="polite">2019–2024 · 34 Provinsi</span>
+            <span class="telemetry-fac">
+              <span><strong id="fac-hospitals">—</strong> RS</span>
+              <span class="sep-dot" aria-hidden="true">·</span>
+              <span><strong id="fac-puskesmas">—</strong> Puskesmas</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Floating Glass HUD 2 (Top-Right): 4 Interactive Metric-Synced KPI Capsules -->
+        <section class="hud-kpi-ribbon" id="kpi-grid" aria-label="Indikator kesehatan utama (klik untuk mengganti lapisan peta)">
+          <button type="button" class="hud-glass kpi-capsule"><div class="kpi-val">—</div><div class="kpi-lbl">Stunting</div></button>
+          <button type="button" class="hud-glass kpi-capsule"><div class="kpi-val">—</div><div class="kpi-lbl">BOR RS</div></button>
+          <button type="button" class="hud-glass kpi-capsule"><div class="kpi-val">—</div><div class="kpi-lbl">Dokter</div></button>
+          <button type="button" class="hud-glass kpi-capsule"><div class="kpi-val">—</div><div class="kpi-lbl">Harapan Hidup</div></button>
+        </section>
+
+        <!-- Floating Glass HUD 3 (Left-Edge): Vertical Region Filter Rail -->
+        <aside class="hud-glass hud-region-rail" role="group" aria-label="Filter kawasan geografis" id="region-chips">
+          <span class="rail-title">Kawasan</span>
+          <button type="button" class="reg-btn is-selected" data-region="ALL" aria-pressed="true">Semua (6)</button>
+          {% for reg in meta.regions %}
+          <button type="button" class="reg-btn" data-region="{{ reg }}" aria-pressed="false">
+            <span class="reg-dot" data-reg-dot="{{ reg }}" aria-hidden="true"></span>
+            <span>{{ reg }}</span>
+          </button>
+          {% endfor %}
+        </aside>
+
+        <!-- Floating Glass HUD 4 (Bottom-Right): Concise Dynamic Takeaway + Reset + Deck Jump -->
+        <div class="hud-glass hud-action-lens">
+          <p class="hud-mini-note" id="summary-geo"></p>
+          <div class="hud-action-row">
+            {% if not preview_3d %}
+            <a href="/" class="glass-ghost-btn" title="Beralih ke peta satelit 3D">Peta 3D</a>
+            {% endif %}
+            <button type="button" class="glass-ghost-btn" id="reset-filters-btn">Atur Ulang</button>
+            <a href="#analytics-deck" class="glass-jump-btn">
+              <span>5 Grafik &amp; Tabel</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- BOTTOM-CENTER FLOATING LIQUID GLASS DOCK (Scoped strictly to Hero so Act II is NEVER occluded) -->
+        <nav class="glass-dock-wrap" aria-label="Pusat kontrol metrik dan filter">
+          <div class="glass-dock">
+            <!-- Filter 1: 1-Click Metric Layer Switcher (with gliding pill indicator) -->
+            <div class="metric-switcher" role="group" aria-label="Pilih lapisan metrik peta" id="metric-switcher">
+              <span class="metric-pill-bg" id="metric-pill-bg" aria-hidden="true"></span>
+              {% for m in metrics %}
+              <button
+                type="button"
+                class="metric-btn {% if loop.first %}is-active{% endif %}"
+                data-metric="{{ m.key }}"
+                aria-pressed="{{ 'true' if loop.first else 'false' }}"
+              >{{ m.short }}</button>
+              {% endfor %}
+            </div>
+
+            <span class="dock-sep" aria-hidden="true"></span>
+
+            <div class="dock-controls">
+              <!-- Filter 2: Rentang Tahun -->
+              <div class="year-pill" title="Rentang tahun observasi">
+                <label class="sr-only" for="year-start">Tahun awal</label>
+                <select id="year-start" class="bare-select">
+                  {% for y in meta.years %}
+                  <option value="{{ y }}" {% if y == meta.min_year %}selected{% endif %}>{{ y }}</option>
+                  {% endfor %}
+                </select>
+                <span class="year-sep" aria-hidden="true">–</span>
+                <label class="sr-only" for="year-end">Tahun akhir</label>
+                <select id="year-end" class="bare-select">
+                  {% for y in meta.years %}
+                  <option value="{{ y }}" {% if y == meta.max_year %}selected{% endif %}>{{ y }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+
+              <!-- Filter 3: Sorotan Provinsi (Grouped by Kawasan) -->
+              <label class="sr-only" for="province-select">Pilih provinsi sorotan</label>
+              <select id="province-select" class="ctrl-select">
+                <option value="ALL">Semua Provinsi (34)</option>
+                {% for reg, provs in meta.provinces_by_region.items() %}
+                <optgroup label="{{ reg }}">
+                  {% for prov in provs %}
+                  <option value="{{ prov }}">{{ prov }}</option>
+                  {% endfor %}
+                </optgroup>
+                {% endfor %}
+              </select>
+
+              <a class="export-btn" id="export-csv-btn" href="/api/export.csv" title="Unduh dataset terfilter CSV">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>CSV</span>
+              </a>
+            </div>
+          </div>
+        </nav>
+      </section>
+
+      <!-- ACT II: UNOBSTRUCTED FLAT ZINC ANALYTICS DECK (Zero Rubric Pill Spam) -->
+      <div class="glass-deck" id="analytics-deck">
+        <!-- BAND 1: Panoramic Dual-Axis Trend + Clickable Provincial Extremes -->
+        <section class="deck-band band-panoramic" aria-label="Tren temporal dan peringkat provinsi ekstrem">
+          <article class="glass-card chart-card" id="panel-trend">
+            <div class="panel-head">
+              <h2 class="panel-title" id="title-trend">Tren Stunting &amp; BOR (2019–2024)</h2>
+            </div>
+            <div class="chart-slot h-trend" id="chart-trend" role="img" aria-label="Grafik tren ganda stunting dan BOR 2019 hingga 2024"></div>
+            <p class="panel-note" id="summary-trend"></p>
+          </article>
+
+          <article class="glass-card rank-card">
+            <div class="panel-head">
+              <h2 class="panel-title" id="ranking-title">Provinsi Ekstrem</h2>
+              <span class="panel-hint">Klik untuk sorot</span>
+            </div>
+            <div class="rank-list" id="ranking-list"></div>
+          </article>
+        </section>
+
+        <!-- BAND 2: Regional Dispersion (Box Plot) + Doctor Correlation (Scatter + OLS) -->
+        <section class="deck-band band-split" id="section-workforce" aria-label="Distribusi kawasan dan korelasi dokter">
+          <article class="glass-card chart-card" id="panel-distribution">
+            <div class="panel-head">
+              <h2 class="panel-title" id="title-distribution">Memuat distribusi kawasan…</h2>
+            </div>
+            <div class="chart-slot h-std" id="chart-distribution" role="img" aria-label="Box plot distribusi dan outlier indikator kesehatan antar kawasan"></div>
+            <p class="panel-note" id="summary-distribution"></p>
+          </article>
+
+          <article class="glass-card chart-card" id="panel-correlation">
+            <div class="panel-head">
+              <h2 class="panel-title" id="title-correlation">Memuat korelasi dokter vs stunting…</h2>
+            </div>
+            <div class="chart-slot h-std" id="chart-correlation" role="img" aria-label="Diagram pencar korelasi rasio dokter terhadap prevalensi stunting"></div>
+            <p class="panel-note" id="summary-correlation"></p>
+          </article>
+        </section>
+
+        <!-- BAND 3: Clinical Workforce + 6-Disease Thermal Matrix -->
+        <section class="deck-band band-asym" id="section-diseases" aria-label="Struktur tenaga medis dan matriks beban penyakit">
+          <article class="glass-card chart-card" id="panel-workforce">
+            <div class="panel-head">
+              <h2 class="panel-title" id="title-workforce">Memuat komposisi tenaga kesehatan…</h2>
+            </div>
+            <div class="chart-slot h-std" id="chart-workforce" role="img" aria-label="Grafik batang bertumpuk tenaga kesehatan per 10.000 penduduk"></div>
+            <p class="panel-note" id="summary-workforce"></p>
+          </article>
+
+          <article class="glass-card chart-card" id="panel-disease">
+            <div class="panel-head">
+              <h2 class="panel-title" id="title-disease">Memuat matriks 6 penyakit prioritas…</h2>
+              <div class="head-tags">
+                <!-- Filter 5: Kategori Penyakit inline -->
+                <label class="sr-only" for="disease-cat-select">Filter kategori penyakit</label>
+                <select id="disease-cat-select" class="inline-select">
+                  <option value="ALL">Semua (PTM &amp; PM)</option>
+                  {% for cat in meta.disease_categories %}
+                  <option value="{{ cat }}">{{ cat }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+            </div>
+            <div class="chart-slot h-std" id="chart-disease" role="img" aria-label="Heatmap intensitas prevalensi 6 penyakit prioritas lintas kawasan"></div>
+            <p class="panel-note" id="summary-disease"></p>
+          </article>
+        </section>
+
+        <!-- BAND 4: 34-Province Sortable Ledger -->
+        <section class="glass-card table-card" id="section-table" aria-label="Tabel lengkap 34 provinsi">
+          <div class="table-bar">
+            <div>
+              <h2 class="panel-title">Daftar Indikator Kesehatan 34 Provinsi (Tahun Terbaru Terfilter)</h2>
+              <p class="table-sub">Klik baris provinsi mana pun untuk menyorot posisinya pada peta dan grafik.</p>
+            </div>
+            <div class="search-box">
+              <svg class="search-ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <label class="sr-only" for="table-search">Cari nama provinsi atau kawasan</label>
+              <input type="search" id="table-search" class="table-search" placeholder="Cari provinsi atau kawasan…" autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="table-wrap" role="region" aria-label="Tabel data 34 provinsi" tabindex="0">
+            <table class="data-table" id="triage-table">
+              <thead>
+                <tr>
+                  <th scope="col" aria-sort="none"><button type="button" class="sort-btn" data-sort="province">Provinsi</button></th>
+                  <th scope="col" aria-sort="none"><button type="button" class="sort-btn" data-sort="region">Kawasan</button></th>
+                  <th scope="col" class="num" aria-sort="descending"><button type="button" class="sort-btn is-sorted-desc" data-sort="stunting_pct">Stunting (%)</button></th>
+                  <th scope="col" aria-sort="none"><button type="button" class="sort-btn" data-sort="stunting_tier">Klasifikasi</button></th>
+                  <th scope="col" class="num" aria-sort="none"><button type="button" class="sort-btn" data-sort="bor_pct"><abbr title="Bed Occupancy Rate: tingkat keterisian tempat tidur RS (ideal Kemenkes 60–85%)">BOR RS (%)</abbr></button></th>
+                  <th scope="col" class="num" aria-sort="none"><button type="button" class="sort-btn" data-sort="doctor_ratio_per_1k"><abbr title="Rasio dokter per 1.000 penduduk (standar WHO >= 1,00)">Dokter /1rb</abbr></button></th>
+                  <th scope="col" class="num" aria-sort="none"><button type="button" class="sort-btn" data-sort="bed_ratio_per_1k"><abbr title="Rasio tempat tidur rawat inap RS per 1.000 penduduk (standar WHO >= 1,00)">TT /1rb</abbr></button></th>
+                  <th scope="col" class="num" aria-sort="none"><button type="button" class="sort-btn" data-sort="life_expectancy_yrs"><abbr title="Angka Harapan Hidup saat lahir (tahun)">UHH (Thn)</abbr></button></th>
+                  <th scope="col" class="num" aria-sort="none"><button type="button" class="sort-btn" data-sort="hospitals_count">Total RS</button></th>
+                </tr>
+              </thead>
+              <tbody id="triage-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Editorial Provenance & Glossary Footer (Zero Developer Flex) -->
+        <footer class="glass-card app-footer">
+          <div class="footer-grid">
+            <div>
+              <h3 class="footer-h">Sitasi Sumber Dataset Resmi</h3>
+              <ul class="footer-ul">
+                <li><strong>Kementerian Kesehatan RI (BKPK):</strong> <em>Survei Status Gizi Indonesia (SSGI) 2019, 2021, 2022</em> dan <em>Survei Kesehatan Indonesia (SKI) 2023</em>.</li>
+                <li><strong>Kementerian Kesehatan RI:</strong> <em>Profil Kesehatan Indonesia 2019–2023</em> (BOR RS, fasilitas, serta rasio SDM medis).</li>
+                <li><strong>Badan Pusat Statistik (BPS):</strong> <em>Profil Statistik Kesehatan Indonesia 2019–2024</em> dan <em>Statistik Indonesia</em>.</li>
+                <li><strong>BAKOSURTANAL / BIG:</strong> Peta batas administrasi 34 provinsi skala 1 : 250.000.</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="footer-h">Metodologi &amp; Glosarium Indikator</h3>
+              <p class="footer-p">
+                Baseline stunting 2019–2023 dan profil 2023 merujuk publikasi SSGI/SKI Kemenkes RI &amp; BPS; jeda survei 2020 diinterpolasi linier, tahun 2024 berupa proyeksi terkalibrasi, sedangkan deret fasilitas/BOR 2019–2024 dan tabel 6 penyakit dimodelkan untuk eksplorasi visual. <strong>BOR RS</strong> adalah keterisian tempat tidur (ideal Kemenkes 60–85%), <strong>UHH</strong> adalah angka harapan hidup, <strong>RPJMN</strong> menargetkan stunting 14%, <strong>pp</strong> berarti poin persentase, dan <strong>PTM/PM</strong> membedakan penyakit tidak menular serta menular.
+              </p>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Empty State -->
+    <div class="feedback-wrap">
+      <section class="glass-card empty-panel" id="empty-state" hidden aria-live="polite">
+        <p class="empty-heading">Tidak ada observasi provinsi untuk kombinasi filter aktif</p>
+        <p>Sesuaikan filter kawasan atau rentang tahun, atau atur ulang untuk kembali ke cakupan 34 provinsi.</p>
+        <button type="button" class="export-btn" id="empty-reset-btn">Kembalikan Filter Nasional</button>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    window.NUSASEHAT_PROVINCE_REGIONS = {{ meta.province_region_map | tojson }};
+  </script>
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}" defer></script>
+</body>
+</html>

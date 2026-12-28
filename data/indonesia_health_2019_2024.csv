@@ -1,0 +1,205 @@
+province_code,province,region,year,latitude,longitude,population_million,stunting_pct,stunting_tier,bor_pct,bor_status,bed_ratio_per_1k,doctor_ratio_per_1k,gp_per_10k,specialist_per_10k,nurse_per_10k,midwife_per_10k,hospitals_count,puskesmas_count,life_expectancy_yrs,jkn_coverage_pct,data_provenance
+ID-AC,Aceh,Sumatera,2019,5.5483,95.3238,5.25,34.2,Sangat Tinggi (≥30%),61.7,Ideal Kemenkes (60-85%),1.43,0.6,4.74,1.26,35.1,27.6,68,353,69.39,90.8,SSGI/SKI Kemenkes & BPS
+ID-AC,Aceh,Sumatera,2020,5.5483,95.3238,5.3,33.7,Sangat Tinggi (≥30%),51.9,Di Bawah Ideal (<60%),1.47,0.63,4.98,1.32,36.0,28.1,70,356,69.63,92.7,Interpolasi SSGI 2019-2021 & BPS
+ID-AC,Aceh,Sumatera,2021,5.5483,95.3238,5.36,33.2,Sangat Tinggi (≥30%),64.6,Ideal Kemenkes (60-85%),1.49,0.66,5.21,1.39,36.8,28.5,72,359,69.69,94.5,SSGI/SKI Kemenkes & BPS
+ID-AC,Aceh,Sumatera,2022,5.5483,95.3238,5.42,31.2,Sangat Tinggi (≥30%),57.7,Di Bawah Ideal (<60%),1.51,0.67,5.29,1.41,37.7,29.0,74,362,70.11,96.4,SSGI/SKI Kemenkes & BPS
+ID-AC,Aceh,Sumatera,2023,5.5483,95.3238,5.48,29.4,Tinggi (20-30%),58.5,Di Bawah Ideal (<60%),1.57,0.66,5.21,1.39,38.5,29.4,76,365,70.35,98.2,SSGI/SKI Kemenkes & BPS
+ID-AC,Aceh,Sumatera,2024,5.5483,95.3238,5.54,28.5,Tinggi (20-30%),61.0,Ideal Kemenkes (60-85%),1.54,0.7,5.53,1.47,39.3,29.8,78,368,70.59,99.5,Proyeksi SKI 2023-2024 & BPS
+ID-SU,Sumatera Utara,Sumatera,2019,3.5952,98.6722,14.73,30.1,Sangat Tinggi (≥30%),57.5,Di Bawah Ideal (<60%),1.38,0.52,4.11,1.09,22.3,18.6,191,596,69.22,82.0,SSGI/SKI Kemenkes & BPS
+ID-SU,Sumatera Utara,Sumatera,2020,3.5952,98.6722,14.89,28.0,Tinggi (20-30%),48.2,Di Bawah Ideal (<60%),1.4,0.53,4.19,1.11,22.9,18.9,196,601,69.46,83.9,Interpolasi SSGI 2019-2021 & BPS
+ID-SU,Sumatera Utara,Sumatera,2021,3.5952,98.6722,15.06,25.8,Tinggi (20-30%),61.7,Ideal Kemenkes (60-85%),1.4,0.56,4.42,1.18,23.4,19.2,201,606,69.52,85.7,SSGI/SKI Kemenkes & BPS
+ID-SU,Sumatera Utara,Sumatera,2022,3.5952,98.6722,15.22,21.1,Tinggi (20-30%),55.5,Di Bawah Ideal (<60%),1.46,0.57,4.5,1.2,24.0,19.5,207,611,69.94,87.6,SSGI/SKI Kemenkes & BPS
+ID-SU,Sumatera Utara,Sumatera,2023,3.5952,98.6722,15.39,18.9,Sedang (14-20%),57.4,Di Bawah Ideal (<60%),1.46,0.56,4.42,1.18,24.5,19.8,212,616,70.18,89.4,SSGI/SKI Kemenkes & BPS
+ID-SU,Sumatera Utara,Sumatera,2024,3.5952,98.6722,15.56,17.0,Sedang (14-20%),55.7,Di Bawah Ideal (<60%),1.5,0.59,4.66,1.24,25.0,20.1,217,621,70.42,91.2,Proyeksi SKI 2023-2024 & BPS
+ID-SB,Sumatera Barat,Sumatera,2019,-0.9471,100.4172,5.51,27.5,Tinggi (20-30%),61.9,Ideal Kemenkes (60-85%),1.33,0.57,4.5,1.2,26.9,21.8,74,271,69.56,84.4,SSGI/SKI Kemenkes & BPS
+ID-SB,Sumatera Barat,Sumatera,2020,-0.9471,100.4172,5.57,25.4,Tinggi (20-30%),54.4,Di Bawah Ideal (<60%),1.39,0.59,4.66,1.24,27.6,22.2,76,273,69.8,86.2,Interpolasi SSGI 2019-2021 & BPS
+ID-SB,Sumatera Barat,Sumatera,2021,-0.9471,100.4172,5.64,23.3,Tinggi (20-30%),66.7,Ideal Kemenkes (60-85%),1.41,0.62,4.9,1.3,28.2,22.5,78,276,69.86,88.1,SSGI/SKI Kemenkes & BPS
+ID-SB,Sumatera Barat,Sumatera,2022,-0.9471,100.4172,5.7,25.2,Tinggi (20-30%),60.0,Ideal Kemenkes (60-85%),1.42,0.63,4.98,1.32,28.9,22.9,80,278,70.28,90.0,SSGI/SKI Kemenkes & BPS
+ID-SB,Sumatera Barat,Sumatera,2023,-0.9471,100.4172,5.76,23.6,Tinggi (20-30%),60.7,Ideal Kemenkes (60-85%),1.44,0.66,5.21,1.39,29.5,23.2,82,280,70.52,91.8,SSGI/SKI Kemenkes & BPS
+ID-SB,Sumatera Barat,Sumatera,2024,-0.9471,100.4172,5.82,22.8,Tinggi (20-30%),64.2,Ideal Kemenkes (60-85%),1.49,0.69,5.45,1.45,30.1,23.5,84,282,70.76,93.6,Proyeksi SKI 2023-2024 & BPS
+ID-RI,Riau,Sumatera,2019,0.5071,101.4478,6.36,23.9,Tinggi (20-30%),61.8,Ideal Kemenkes (60-85%),1.25,0.48,3.79,1.01,20.8,16.4,71,231,71.18,81.2,SSGI/SKI Kemenkes & BPS
+ID-RI,Riau,Sumatera,2020,0.5071,101.4478,6.43,23.1,Tinggi (20-30%),53.1,Di Bawah Ideal (<60%),1.24,0.49,3.87,1.03,21.3,16.6,73,233,71.42,83.0,Interpolasi SSGI 2019-2021 & BPS
+ID-RI,Riau,Sumatera,2021,0.5071,101.4478,6.5,22.3,Tinggi (20-30%),64.1,Ideal Kemenkes (60-85%),1.27,0.53,4.19,1.11,21.8,16.9,75,235,71.48,84.9,SSGI/SKI Kemenkes & BPS
+ID-RI,Riau,Sumatera,2022,0.5071,101.4478,6.57,17.0,Sedang (14-20%),57.6,Di Bawah Ideal (<60%),1.31,0.54,4.27,1.13,22.3,17.1,77,237,71.9,86.8,SSGI/SKI Kemenkes & BPS
+ID-RI,Riau,Sumatera,2023,0.5071,101.4478,6.64,13.6,Target RPJMN Tercapai (≤14%),59.1,Di Bawah Ideal (<60%),1.32,0.54,4.27,1.13,22.8,17.4,79,239,72.14,88.6,SSGI/SKI Kemenkes & BPS
+ID-RI,Riau,Sumatera,2024,0.5071,101.4478,6.71,11.7,Target RPJMN Tercapai (≤14%),59.3,Di Bawah Ideal (<60%),1.33,0.56,4.42,1.18,23.3,17.7,81,241,72.38,90.4,Proyeksi SKI 2023-2024 & BPS
+ID-JA,Jambi,Sumatera,2019,-1.6101,103.6131,3.52,21.0,Tinggi (20-30%),58.6,Di Bawah Ideal (<60%),1.3,0.45,3.56,0.94,23.8,20.2,40,201,70.92,80.5,SSGI/SKI Kemenkes & BPS
+ID-JA,Jambi,Sumatera,2020,-1.6101,103.6131,3.56,21.7,Tinggi (20-30%),51.1,Di Bawah Ideal (<60%),1.32,0.47,3.71,0.99,24.4,20.5,42,203,71.16,82.4,Interpolasi SSGI 2019-2021 & BPS
+ID-JA,Jambi,Sumatera,2021,-1.6101,103.6131,3.6,22.4,Tinggi (20-30%),64.1,Ideal Kemenkes (60-85%),1.32,0.5,3.95,1.05,25.0,20.9,43,205,71.22,84.2,SSGI/SKI Kemenkes & BPS
+ID-JA,Jambi,Sumatera,2022,-1.6101,103.6131,3.64,18.0,Sedang (14-20%),56.8,Di Bawah Ideal (<60%),1.37,0.5,3.95,1.05,25.5,21.2,44,206,71.64,86.1,SSGI/SKI Kemenkes & BPS
+ID-JA,Jambi,Sumatera,2023,-1.6101,103.6131,3.68,13.5,Target RPJMN Tercapai (≤14%),57.0,Di Bawah Ideal (<60%),1.37,0.51,4.03,1.07,26.1,21.5,45,208,71.88,87.9,SSGI/SKI Kemenkes & BPS
+ID-JA,Jambi,Sumatera,2024,-1.6101,103.6131,3.72,12.0,Target RPJMN Tercapai (≤14%),59.6,Di Bawah Ideal (<60%),1.4,0.52,4.11,1.09,26.7,21.8,46,210,72.12,89.8,Proyeksi SKI 2023-2024 & BPS
+ID-SS,Sumatera Selatan,Sumatera,2019,-2.9761,104.7754,8.37,29.0,Tinggi (20-30%),60.2,Ideal Kemenkes (60-85%),1.19,0.43,3.4,0.9,21.3,17.8,79,336,69.86,83.1,SSGI/SKI Kemenkes & BPS
+ID-SS,Sumatera Selatan,Sumatera,2020,-2.9761,104.7754,8.46,26.9,Tinggi (20-30%),53.5,Di Bawah Ideal (<60%),1.24,0.44,3.48,0.92,21.9,18.0,81,339,70.1,85.0,Interpolasi SSGI 2019-2021 & BPS
+ID-SS,Sumatera Selatan,Sumatera,2021,-2.9761,104.7754,8.55,24.8,Tinggi (20-30%),66.5,Ideal Kemenkes (60-85%),1.25,0.45,3.56,0.94,22.4,18.3,84,341,70.16,86.8,SSGI/SKI Kemenkes & BPS
+ID-SS,Sumatera Selatan,Sumatera,2022,-2.9761,104.7754,8.64,18.6,Sedang (14-20%),57.7,Di Bawah Ideal (<60%),1.25,0.47,3.71,0.99,22.9,18.6,86,344,70.58,88.7,SSGI/SKI Kemenkes & BPS
+ID-SS,Sumatera Selatan,Sumatera,2023,-2.9761,104.7754,8.74,20.3,Tinggi (20-30%),59.7,Di Bawah Ideal (<60%),1.28,0.5,3.95,1.05,23.4,18.9,88,347,70.82,90.5,SSGI/SKI Kemenkes & BPS
+ID-SS,Sumatera Selatan,Sumatera,2024,-2.9761,104.7754,8.84,18.6,Sedang (14-20%),61.3,Ideal Kemenkes (60-85%),1.29,0.5,3.95,1.05,23.9,19.2,90,350,71.06,92.3,Proyeksi SKI 2023-2024 & BPS
+ID-BE,Bengkulu,Sumatera,2019,-3.7928,102.2608,2.0,26.9,Tinggi (20-30%),58.0,Di Bawah Ideal (<60%),1.27,0.47,3.71,0.99,28.5,24.3,23,173,69.48,85.7,SSGI/SKI Kemenkes & BPS
+ID-BE,Bengkulu,Sumatera,2020,-3.7928,102.2608,2.02,24.5,Tinggi (20-30%),49.3,Di Bawah Ideal (<60%),1.3,0.47,3.71,0.99,29.1,24.6,24,175,69.72,87.5,Interpolasi SSGI 2019-2021 & BPS
+ID-BE,Bengkulu,Sumatera,2021,-3.7928,102.2608,2.04,22.1,Tinggi (20-30%),61.6,Ideal Kemenkes (60-85%),1.36,0.48,3.79,1.01,29.8,25.0,25,176,69.78,89.4,SSGI/SKI Kemenkes & BPS
+ID-BE,Bengkulu,Sumatera,2022,-3.7928,102.2608,2.07,19.8,Sedang (14-20%),55.0,Di Bawah Ideal (<60%),1.38,0.49,3.87,1.03,30.5,25.4,25,178,70.2,91.2,SSGI/SKI Kemenkes & BPS
+ID-BE,Bengkulu,Sumatera,2023,-3.7928,102.2608,2.09,20.2,Tinggi (20-30%),57.1,Di Bawah Ideal (<60%),1.4,0.5,3.95,1.05,31.2,25.8,26,179,70.44,93.1,SSGI/SKI Kemenkes & BPS
+ID-BE,Bengkulu,Sumatera,2024,-3.7928,102.2608,2.11,18.9,Sedang (14-20%),54.7,Di Bawah Ideal (<60%),1.46,0.52,4.11,1.09,31.9,26.2,27,180,70.68,94.9,Proyeksi SKI 2023-2024 & BPS
+ID-LA,Lampung,Sumatera,2019,-5.4292,105.261,8.91,26.3,Tinggi (20-30%),61.1,Ideal Kemenkes (60-85%),1.1,0.36,2.84,0.76,17.7,15.8,74,306,70.46,79.0,SSGI/SKI Kemenkes & BPS
+ID-LA,Lampung,Sumatera,2020,-5.4292,105.261,9.01,22.4,Tinggi (20-30%),55.4,Di Bawah Ideal (<60%),1.11,0.38,3.0,0.8,18.1,16.0,76,308,70.7,80.9,Interpolasi SSGI 2019-2021 & BPS
+ID-LA,Lampung,Sumatera,2021,-5.4292,105.261,9.11,18.5,Sedang (14-20%),67.2,Ideal Kemenkes (60-85%),1.13,0.39,3.08,0.82,18.5,16.3,78,311,70.76,82.7,SSGI/SKI Kemenkes & BPS
+ID-LA,Lampung,Sumatera,2022,-5.4292,105.261,9.21,15.2,Sedang (14-20%),58.4,Di Bawah Ideal (<60%),1.13,0.41,3.24,0.86,19.0,16.5,80,313,71.18,84.6,SSGI/SKI Kemenkes & BPS
+ID-LA,Lampung,Sumatera,2023,-5.4292,105.261,9.31,14.9,Sedang (14-20%),61.9,Ideal Kemenkes (60-85%),1.18,0.43,3.4,0.9,19.4,16.8,82,316,71.42,86.4,SSGI/SKI Kemenkes & BPS
+ID-LA,Lampung,Sumatera,2024,-5.4292,105.261,9.41,13.0,Target RPJMN Tercapai (≤14%),61.7,Ideal Kemenkes (60-85%),1.17,0.43,3.4,0.9,19.8,17.1,84,319,71.66,88.2,Proyeksi SKI 2023-2024 & BPS
+ID-BB,Kep. Bangka Belitung,Sumatera,2019,-2.1316,106.1169,1.45,19.9,Sedang (14-20%),63.1,Ideal Kemenkes (60-85%),1.4,0.54,4.27,1.13,27.2,19.3,23,62,70.69,87.9,SSGI/SKI Kemenkes & BPS
+ID-BB,Kep. Bangka Belitung,Sumatera,2020,-2.1316,106.1169,1.46,19.2,Sedang (14-20%),55.3,Di Bawah Ideal (<60%),1.45,0.57,4.5,1.2,27.8,19.6,24,62,70.93,89.8,Interpolasi SSGI 2019-2021 & BPS
+ID-BB,Kep. Bangka Belitung,Sumatera,2021,-2.1316,106.1169,1.48,18.6,Sedang (14-20%),67.7,Ideal Kemenkes (60-85%),1.46,0.59,4.66,1.24,28.5,19.9,25,63,70.99,91.6,SSGI/SKI Kemenkes & BPS
+ID-BB,Kep. Bangka Belitung,Sumatera,2022,-2.1316,106.1169,1.49,18.5,Sedang (14-20%),58.1,Di Bawah Ideal (<60%),1.51,0.6,4.74,1.26,29.1,20.2,25,63,71.41,93.5,SSGI/SKI Kemenkes & BPS
+ID-BB,Kep. Bangka Belitung,Sumatera,2023,-2.1316,106.1169,1.51,20.6,Tinggi (20-30%),63.6,Ideal Kemenkes (60-85%),1.51,0.64,5.06,1.34,29.8,20.5,26,64,71.65,95.3,SSGI/SKI Kemenkes & BPS
+ID-BB,Kep. Bangka Belitung,Sumatera,2024,-2.1316,106.1169,1.53,20.4,Tinggi (20-30%),63.1,Ideal Kemenkes (60-85%),1.53,0.65,5.13,1.36,30.5,20.8,27,65,71.89,97.1,Proyeksi SKI 2023-2024 & BPS
+ID-KR,Kepulauan Riau,Sumatera,2019,0.9186,104.4557,2.09,16.8,Sedang (14-20%),65.7,Ideal Kemenkes (60-85%),1.48,0.65,5.13,1.36,25.0,17.0,35,91,70.19,86.3,SSGI/SKI Kemenkes & BPS
+ID-KR,Kepulauan Riau,Sumatera,2020,0.9186,104.4557,2.11,17.2,Sedang (14-20%),57.1,Di Bawah Ideal (<60%),1.55,0.68,5.37,1.43,25.6,17.3,36,92,70.43,88.2,Interpolasi SSGI 2019-2021 & BPS
+ID-KR,Kepulauan Riau,Sumatera,2021,0.9186,104.4557,2.13,17.6,Sedang (14-20%),69.8,Ideal Kemenkes (60-85%),1.57,0.71,5.61,1.49,26.2,17.6,37,92,70.49,90.0,SSGI/SKI Kemenkes & BPS
+ID-KR,Kepulauan Riau,Sumatera,2022,0.9186,104.4557,2.16,15.4,Sedang (14-20%),62.2,Ideal Kemenkes (60-85%),1.56,0.72,5.69,1.51,26.8,17.8,38,93,70.91,91.9,SSGI/SKI Kemenkes & BPS
+ID-KR,Kepulauan Riau,Sumatera,2023,0.9186,104.4557,2.18,16.8,Sedang (14-20%),62.1,Ideal Kemenkes (60-85%),1.61,0.75,5.93,1.57,27.4,18.1,39,94,71.15,93.7,SSGI/SKI Kemenkes & BPS
+ID-KR,Kepulauan Riau,Sumatera,2024,0.9186,104.4557,2.2,16.6,Sedang (14-20%),65.4,Ideal Kemenkes (60-85%),1.66,0.76,6.0,1.6,28.0,18.4,40,95,71.39,95.5,Proyeksi SKI 2023-2024 & BPS
+ID-JK,DKI Jakarta,Jawa & Bali,2019,-6.2088,106.8456,10.21,19.9,Sedang (14-20%),75.2,Ideal Kemenkes (60-85%),2.22,1.68,12.1,4.7,45.1,19.9,176,305,72.8,91.0,SSGI/SKI Kemenkes & BPS
+ID-JK,DKI Jakarta,Jawa & Bali,2020,-6.2088,106.8456,10.33,18.4,Sedang (14-20%),64.7,Ideal Kemenkes (60-85%),2.26,1.76,12.67,4.93,46.2,20.2,181,307,73.04,92.9,Interpolasi SSGI 2019-2021 & BPS
+ID-JK,DKI Jakarta,Jawa & Bali,2021,-6.2088,106.8456,10.44,16.8,Sedang (14-20%),82.1,Ideal Kemenkes (60-85%),2.27,1.82,13.1,5.1,47.3,20.6,186,310,73.1,94.7,SSGI/SKI Kemenkes & BPS
+ID-JK,DKI Jakarta,Jawa & Bali,2022,-6.2088,106.8456,10.55,14.8,Sedang (14-20%),70.3,Ideal Kemenkes (60-85%),2.34,1.85,13.32,5.18,48.4,20.9,191,312,73.52,96.6,SSGI/SKI Kemenkes & BPS
+ID-JK,DKI Jakarta,Jawa & Bali,2023,-6.2088,106.8456,10.67,17.6,Sedang (14-20%),70.8,Ideal Kemenkes (60-85%),2.37,1.92,13.82,5.38,49.5,21.2,196,315,73.76,98.4,SSGI/SKI Kemenkes & BPS
+ID-JK,DKI Jakarta,Jawa & Bali,2024,-6.2088,106.8456,10.79,17.2,Sedang (14-20%),72.8,Ideal Kemenkes (60-85%),2.4,1.99,14.33,5.57,50.6,21.5,201,318,74.0,99.5,Proyeksi SKI 2023-2024 & BPS
+ID-JB,Jawa Barat,Jawa & Bali,2019,-6.9175,107.6191,47.73,26.2,Tinggi (20-30%),69.9,Ideal Kemenkes (60-85%),1.08,0.48,3.46,1.34,15.7,11.7,371,1067,73.16,83.8,SSGI/SKI Kemenkes & BPS
+ID-JB,Jawa Barat,Jawa & Bali,2020,-6.9175,107.6191,48.25,25.4,Tinggi (20-30%),63.0,Ideal Kemenkes (60-85%),1.08,0.49,3.53,1.37,16.1,11.8,381,1076,73.4,85.7,Interpolasi SSGI 2019-2021 & BPS
+ID-JB,Jawa Barat,Jawa & Bali,2021,-6.9175,107.6191,48.78,24.5,Tinggi (20-30%),77.6,Ideal Kemenkes (60-85%),1.13,0.51,3.67,1.43,16.4,12.0,391,1084,73.46,87.5,SSGI/SKI Kemenkes & BPS
+ID-JB,Jawa Barat,Jawa & Bali,2022,-6.9175,107.6191,49.32,20.2,Tinggi (20-30%),67.2,Ideal Kemenkes (60-85%),1.15,0.54,3.89,1.51,16.8,12.2,402,1093,73.88,89.4,SSGI/SKI Kemenkes & BPS
+ID-JB,Jawa Barat,Jawa & Bali,2023,-6.9175,107.6191,49.86,21.7,Tinggi (20-30%),68.5,Ideal Kemenkes (60-85%),1.15,0.53,3.82,1.48,17.2,12.4,412,1102,74.12,91.2,SSGI/SKI Kemenkes & BPS
+ID-JB,Jawa Barat,Jawa & Bali,2024,-6.9175,107.6191,50.41,20.8,Tinggi (20-30%),70.5,Ideal Kemenkes (60-85%),1.18,0.57,4.1,1.6,17.6,12.6,422,1111,74.36,93.0,Proyeksi SKI 2023-2024 & BPS
+ID-JT,Jawa Tengah,Jawa & Bali,2019,-6.9667,110.4167,35.93,27.7,Tinggi (20-30%),70.2,Ideal Kemenkes (60-85%),1.24,0.56,4.03,1.57,19.5,13.9,310,853,73.95,86.0,SSGI/SKI Kemenkes & BPS
+ID-JT,Jawa Tengah,Jawa & Bali,2020,-6.9667,110.4167,36.33,24.3,Tinggi (20-30%),63.0,Ideal Kemenkes (60-85%),1.28,0.55,3.96,1.54,20.0,14.1,318,860,74.19,87.9,Interpolasi SSGI 2019-2021 & BPS
+ID-JT,Jawa Tengah,Jawa & Bali,2021,-6.9667,110.4167,36.73,20.9,Tinggi (20-30%),78.9,Ideal Kemenkes (60-85%),1.28,0.58,4.18,1.62,20.5,14.4,327,867,74.25,89.7,SSGI/SKI Kemenkes & BPS
+ID-JT,Jawa Tengah,Jawa & Bali,2022,-6.9667,110.4167,37.13,20.8,Tinggi (20-30%),67.2,Ideal Kemenkes (60-85%),1.32,0.6,4.32,1.68,20.9,14.6,335,874,74.67,91.6,SSGI/SKI Kemenkes & BPS
+ID-JT,Jawa Tengah,Jawa & Bali,2023,-6.9667,110.4167,37.54,20.7,Tinggi (20-30%),68.9,Ideal Kemenkes (60-85%),1.37,0.62,4.46,1.74,21.4,14.8,344,881,74.91,93.4,SSGI/SKI Kemenkes & BPS
+ID-JT,Jawa Tengah,Jawa & Bali,2024,-6.9667,110.4167,37.95,19.3,Sedang (14-20%),71.3,Ideal Kemenkes (60-85%),1.37,0.63,4.54,1.76,21.9,15.0,353,888,75.15,95.2,Proyeksi SKI 2023-2024 & BPS
+ID-YO,DI Yogyakarta,Jawa & Bali,2019,-7.7956,110.3695,3.58,21.0,Tinggi (20-30%),71.7,Ideal Kemenkes (60-85%),1.83,1.27,9.14,3.56,38.1,18.4,73,117,74.38,89.4,SSGI/SKI Kemenkes & BPS
+ID-YO,DI Yogyakarta,Jawa & Bali,2020,-7.7956,110.3695,3.62,19.1,Sedang (14-20%),63.1,Ideal Kemenkes (60-85%),1.9,1.3,9.36,3.64,39.0,18.7,75,118,74.62,91.2,Interpolasi SSGI 2019-2021 & BPS
+ID-YO,DI Yogyakarta,Jawa & Bali,2021,-7.7956,110.3695,3.66,17.3,Sedang (14-20%),79.6,Ideal Kemenkes (60-85%),1.89,1.33,9.58,3.72,40.0,19.0,77,119,74.68,93.1,SSGI/SKI Kemenkes & BPS
+ID-YO,DI Yogyakarta,Jawa & Bali,2022,-7.7956,110.3695,3.7,16.4,Sedang (14-20%),67.7,Ideal Kemenkes (60-85%),1.96,1.38,9.94,3.86,40.9,19.3,79,120,75.1,95.0,SSGI/SKI Kemenkes & BPS
+ID-YO,DI Yogyakarta,Jawa & Bali,2023,-7.7956,110.3695,3.74,18.0,Sedang (14-20%),68.5,Ideal Kemenkes (60-85%),1.99,1.43,10.3,4.0,41.8,19.6,81,121,75.34,96.8,SSGI/SKI Kemenkes & BPS
+ID-YO,DI Yogyakarta,Jawa & Bali,2024,-7.7956,110.3695,3.78,17.4,Sedang (14-20%),69.7,Ideal Kemenkes (60-85%),2.0,1.45,10.44,4.06,42.7,19.9,83,122,75.58,98.6,Proyeksi SKI 2023-2024 & BPS
+ID-JI,Jawa Timur,Jawa & Bali,2019,-7.2575,112.7521,39.75,26.9,Tinggi (20-30%),67.1,Ideal Kemenkes (60-85%),1.23,0.56,4.03,1.57,20.6,13.5,374,941,71.52,83.4,SSGI/SKI Kemenkes & BPS
+ID-JI,Jawa Timur,Jawa & Bali,2020,-7.2575,112.7521,40.19,25.2,Tinggi (20-30%),59.0,Di Bawah Ideal (<60%),1.28,0.58,4.18,1.62,21.1,13.8,385,949,71.76,85.2,Interpolasi SSGI 2019-2021 & BPS
+ID-JI,Jawa Timur,Jawa & Bali,2021,-7.2575,112.7521,40.63,23.5,Tinggi (20-30%),77.2,Ideal Kemenkes (60-85%),1.29,0.6,4.32,1.68,21.6,14.0,395,956,71.82,87.1,SSGI/SKI Kemenkes & BPS
+ID-JI,Jawa Timur,Jawa & Bali,2022,-7.2575,112.7521,41.08,19.2,Sedang (14-20%),65.1,Ideal Kemenkes (60-85%),1.3,0.62,4.46,1.74,22.1,14.2,406,964,72.24,89.0,SSGI/SKI Kemenkes & BPS
+ID-JI,Jawa Timur,Jawa & Bali,2023,-7.2575,112.7521,41.53,17.7,Sedang (14-20%),65.6,Ideal Kemenkes (60-85%),1.33,0.64,4.61,1.79,22.6,14.4,416,972,72.48,90.8,SSGI/SKI Kemenkes & BPS
+ID-JI,Jawa Timur,Jawa & Bali,2024,-7.2575,112.7521,41.99,15.9,Sedang (14-20%),67.3,Ideal Kemenkes (60-85%),1.39,0.65,4.68,1.82,23.1,14.6,426,980,72.72,92.6,Proyeksi SKI 2023-2024 & BPS
+ID-BT,Banten,Jawa & Bali,2019,-6.12,106.1503,11.78,24.1,Tinggi (20-30%),68.5,Ideal Kemenkes (60-85%),1.11,0.52,3.74,1.46,15.3,11.1,115,244,69.9,82.7,SSGI/SKI Kemenkes & BPS
+ID-BT,Banten,Jawa & Bali,2020,-6.12,106.1503,11.91,24.3,Tinggi (20-30%),59.3,Di Bawah Ideal (<60%),1.11,0.56,4.03,1.57,15.7,11.3,118,246,70.14,84.5,Interpolasi SSGI 2019-2021 & BPS
+ID-BT,Banten,Jawa & Bali,2021,-6.12,106.1503,12.04,24.5,Tinggi (20-30%),73.6,Ideal Kemenkes (60-85%),1.13,0.54,3.89,1.51,16.1,11.4,122,248,70.2,86.4,SSGI/SKI Kemenkes & BPS
+ID-BT,Banten,Jawa & Bali,2022,-6.12,106.1503,12.18,20.0,Tinggi (20-30%),64.4,Ideal Kemenkes (60-85%),1.18,0.57,4.1,1.6,16.4,11.6,125,250,70.62,88.2,SSGI/SKI Kemenkes & BPS
+ID-BT,Banten,Jawa & Bali,2023,-6.12,106.1503,12.31,24.0,Tinggi (20-30%),66.9,Ideal Kemenkes (60-85%),1.17,0.59,4.25,1.65,16.8,11.8,128,252,70.86,90.1,SSGI/SKI Kemenkes & BPS
+ID-BT,Banten,Jawa & Bali,2024,-6.12,106.1503,12.45,23.8,Tinggi (20-30%),69.0,Ideal Kemenkes (60-85%),1.19,0.61,4.39,1.71,17.2,12.0,131,254,71.1,91.9,Proyeksi SKI 2023-2024 & BPS
+ID-BA,Bali,Jawa & Bali,2019,-8.6705,115.2126,4.21,14.4,Sedang (14-20%),67.0,Ideal Kemenkes (60-85%),1.69,1.06,7.63,2.97,33.2,20.9,68,116,72.16,90.2,SSGI/SKI Kemenkes & BPS
+ID-BA,Bali,Jawa & Bali,2020,-8.6705,115.2126,4.26,12.7,Target RPJMN Tercapai (≤14%),61.1,Ideal Kemenkes (60-85%),1.77,1.08,7.78,3.02,34.0,21.2,70,117,72.4,92.0,Interpolasi SSGI 2019-2021 & BPS
+ID-BA,Bali,Jawa & Bali,2021,-8.6705,115.2126,4.3,10.9,Target RPJMN Tercapai (≤14%),75.3,Ideal Kemenkes (60-85%),1.78,1.13,8.14,3.16,34.8,21.5,72,118,72.46,93.9,SSGI/SKI Kemenkes & BPS
+ID-BA,Bali,Jawa & Bali,2022,-8.6705,115.2126,4.35,8.0,Target RPJMN Tercapai (≤14%),68.0,Ideal Kemenkes (60-85%),1.8,1.15,8.28,3.22,35.6,21.9,74,119,72.88,95.8,SSGI/SKI Kemenkes & BPS
+ID-BA,Bali,Jawa & Bali,2023,-8.6705,115.2126,4.4,7.2,Target RPJMN Tercapai (≤14%),66.9,Ideal Kemenkes (60-85%),1.84,1.18,8.5,3.3,36.4,22.2,76,120,73.12,97.6,SSGI/SKI Kemenkes & BPS
+ID-BA,Bali,Jawa & Bali,2024,-8.6705,115.2126,4.45,6.2,Target RPJMN Tercapai (≤14%),66.3,Ideal Kemenkes (60-85%),1.87,1.22,8.78,3.42,37.2,22.5,78,121,73.36,99.4,Proyeksi SKI 2023-2024 & BPS
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2019,-8.5833,116.1167,5.32,37.8,Sangat Tinggi (≥30%),65.4,Ideal Kemenkes (60-85%),1.0,0.36,3.02,0.58,22.6,18.3,41,170,66.62,85.0,SSGI/SKI Kemenkes & BPS
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2020,-8.5833,116.1167,5.38,34.6,Sangat Tinggi (≥30%),54.4,Di Bawah Ideal (<60%),1.02,0.35,2.94,0.56,23.2,18.6,43,172,66.86,86.9,Interpolasi SSGI 2019-2021 & BPS
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2021,-8.5833,116.1167,5.44,31.4,Sangat Tinggi (≥30%),68.2,Ideal Kemenkes (60-85%),1.05,0.39,3.28,0.62,23.7,18.9,44,173,66.92,88.7,SSGI/SKI Kemenkes & BPS
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2022,-8.5833,116.1167,5.5,32.7,Sangat Tinggi (≥30%),61.9,Ideal Kemenkes (60-85%),1.09,0.37,3.11,0.59,24.3,19.2,45,175,67.34,90.6,SSGI/SKI Kemenkes & BPS
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2023,-8.5833,116.1167,5.56,24.6,Tinggi (20-30%),63.3,Ideal Kemenkes (60-85%),1.07,0.39,3.28,0.62,24.8,19.5,46,176,67.58,92.4,SSGI/SKI Kemenkes & BPS
+ID-NB,Nusa Tenggara Barat,Nusa Tenggara,2024,-8.5833,116.1167,5.62,22.7,Tinggi (20-30%),62.5,Ideal Kemenkes (60-85%),1.09,0.39,3.28,0.62,25.3,19.8,47,177,67.82,94.2,Proyeksi SKI 2023-2024 & BPS
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2019,-10.1772,123.607,5.33,43.8,Sangat Tinggi (≥30%),56.8,Di Bawah Ideal (<60%),0.89,0.26,2.18,0.42,21.1,20.5,50,420,66.86,80.8,SSGI/SKI Kemenkes & BPS
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2020,-10.1772,123.607,5.39,40.8,Sangat Tinggi (≥30%),48.8,Di Bawah Ideal (<60%),0.91,0.27,2.27,0.43,21.6,20.8,52,424,67.1,82.7,Interpolasi SSGI 2019-2021 & BPS
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2021,-10.1772,123.607,5.45,37.8,Sangat Tinggi (≥30%),60.9,Ideal Kemenkes (60-85%),0.95,0.27,2.27,0.43,22.1,21.1,53,427,67.16,84.5,SSGI/SKI Kemenkes & BPS
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2022,-10.1772,123.607,5.51,35.3,Sangat Tinggi (≥30%),53.0,Di Bawah Ideal (<60%),0.97,0.28,2.35,0.45,22.6,21.5,55,431,67.58,86.4,SSGI/SKI Kemenkes & BPS
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2023,-10.1772,123.607,5.57,37.9,Sangat Tinggi (≥30%),55.0,Di Bawah Ideal (<60%),0.97,0.29,2.44,0.46,23.1,21.8,56,434,67.82,88.2,SSGI/SKI Kemenkes & BPS
+ID-NT,Nusa Tenggara Timur,Nusa Tenggara,2024,-10.1772,123.607,5.63,36.7,Sangat Tinggi (≥30%),54.9,Di Bawah Ideal (<60%),0.97,0.29,2.44,0.46,23.6,22.1,57,437,68.06,90.0,Proyeksi SKI 2023-2024 & BPS
+ID-KB,Kalimantan Barat,Kalimantan,2019,-0.0263,109.3425,5.38,31.5,Sangat Tinggi (≥30%),60.7,Ideal Kemenkes (60-85%),1.07,0.37,2.92,0.78,20.4,16.2,50,241,70.28,78.3,SSGI/SKI Kemenkes & BPS
+ID-KB,Kalimantan Barat,Kalimantan,2020,-0.0263,109.3425,5.44,30.6,Sangat Tinggi (≥30%),51.7,Di Bawah Ideal (<60%),1.09,0.36,2.84,0.76,20.9,16.4,52,243,70.52,80.2,Interpolasi SSGI 2019-2021 & BPS
+ID-KB,Kalimantan Barat,Kalimantan,2021,-0.0263,109.3425,5.5,29.8,Tinggi (20-30%),64.8,Ideal Kemenkes (60-85%),1.11,0.41,3.24,0.86,21.4,16.7,53,245,70.58,82.0,SSGI/SKI Kemenkes & BPS
+ID-KB,Kalimantan Barat,Kalimantan,2022,-0.0263,109.3425,5.56,27.8,Tinggi (20-30%),55.6,Di Bawah Ideal (<60%),1.13,0.39,3.08,0.82,21.9,16.9,55,247,71.0,83.9,SSGI/SKI Kemenkes & BPS
+ID-KB,Kalimantan Barat,Kalimantan,2023,-0.0263,109.3425,5.62,24.5,Tinggi (20-30%),58.3,Di Bawah Ideal (<60%),1.16,0.42,3.32,0.88,22.4,17.2,56,249,71.24,85.7,SSGI/SKI Kemenkes & BPS
+ID-KB,Kalimantan Barat,Kalimantan,2024,-0.0263,109.3425,5.68,23.1,Tinggi (20-30%),60.7,Ideal Kemenkes (60-85%),1.16,0.43,3.4,0.9,22.9,17.5,57,251,71.48,87.5,Proyeksi SKI 2023-2024 & BPS
+ID-KT,Kalimantan Tengah,Kalimantan,2019,-2.2136,113.9108,2.65,32.3,Sangat Tinggi (≥30%),59.1,Di Bawah Ideal (<60%),1.15,0.44,3.48,0.92,26.1,20.1,29,197,69.4,84.1,SSGI/SKI Kemenkes & BPS
+ID-KT,Kalimantan Tengah,Kalimantan,2020,-2.2136,113.9108,2.68,29.8,Tinggi (20-30%),51.7,Di Bawah Ideal (<60%),1.16,0.46,3.63,0.97,26.7,20.4,30,199,69.64,86.0,Interpolasi SSGI 2019-2021 & BPS
+ID-KT,Kalimantan Tengah,Kalimantan,2021,-2.2136,113.9108,2.71,27.4,Tinggi (20-30%),61.9,Ideal Kemenkes (60-85%),1.2,0.44,3.48,0.92,27.3,20.8,30,201,69.7,87.8,SSGI/SKI Kemenkes & BPS
+ID-KT,Kalimantan Tengah,Kalimantan,2022,-2.2136,113.9108,2.74,26.9,Tinggi (20-30%),55.5,Di Bawah Ideal (<60%),1.2,0.46,3.63,0.97,28.0,21.1,31,202,70.12,89.7,SSGI/SKI Kemenkes & BPS
+ID-KT,Kalimantan Tengah,Kalimantan,2023,-2.2136,113.9108,2.77,23.5,Tinggi (20-30%),55.5,Di Bawah Ideal (<60%),1.23,0.48,3.79,1.01,28.6,21.4,32,204,70.36,91.5,SSGI/SKI Kemenkes & BPS
+ID-KT,Kalimantan Tengah,Kalimantan,2024,-2.2136,113.9108,2.8,21.8,Tinggi (20-30%),57.9,Di Bawah Ideal (<60%),1.28,0.5,3.95,1.05,29.2,21.7,33,206,70.6,93.3,Proyeksi SKI 2023-2024 & BPS
+ID-KS,Kalimantan Selatan,Kalimantan,2019,-3.3186,114.5944,4.04,31.8,Sangat Tinggi (≥30%),63.5,Ideal Kemenkes (60-85%),1.27,0.49,3.87,1.03,26.8,21.2,44,232,68.68,84.7,SSGI/SKI Kemenkes & BPS
+ID-KS,Kalimantan Selatan,Kalimantan,2020,-3.3186,114.5944,4.08,30.9,Sangat Tinggi (≥30%),52.5,Di Bawah Ideal (<60%),1.31,0.52,4.11,1.09,27.5,21.6,45,234,68.92,86.5,Interpolasi SSGI 2019-2021 & BPS
+ID-KS,Kalimantan Selatan,Kalimantan,2021,-3.3186,114.5944,4.13,30.0,Sangat Tinggi (≥30%),68.7,Ideal Kemenkes (60-85%),1.35,0.52,4.11,1.09,28.1,21.9,47,236,68.98,88.4,SSGI/SKI Kemenkes & BPS
+ID-KS,Kalimantan Selatan,Kalimantan,2022,-3.3186,114.5944,4.17,24.6,Tinggi (20-30%),61.4,Ideal Kemenkes (60-85%),1.38,0.54,4.27,1.13,28.8,22.3,48,238,69.4,90.2,SSGI/SKI Kemenkes & BPS
+ID-KS,Kalimantan Selatan,Kalimantan,2023,-3.3186,114.5944,4.22,24.7,Tinggi (20-30%),61.1,Ideal Kemenkes (60-85%),1.36,0.57,4.5,1.2,29.4,22.6,49,240,69.64,92.1,SSGI/SKI Kemenkes & BPS
+ID-KS,Kalimantan Selatan,Kalimantan,2024,-3.3186,114.5944,4.27,23.3,Tinggi (20-30%),63.5,Ideal Kemenkes (60-85%),1.45,0.57,4.5,1.2,30.0,22.9,50,242,69.88,93.9,Proyeksi SKI 2023-2024 & BPS
+ID-KI,Kalimantan Timur,Kalimantan,2019,-0.5022,117.1536,3.74,28.1,Tinggi (20-30%),64.4,Ideal Kemenkes (60-85%),1.66,0.78,6.16,1.64,33.9,22.4,53,182,73.96,89.0,SSGI/SKI Kemenkes & BPS
+ID-KI,Kalimantan Timur,Kalimantan,2020,-0.5022,117.1536,3.78,25.5,Tinggi (20-30%),59.4,Di Bawah Ideal (<60%),1.66,0.81,6.4,1.7,34.7,22.7,55,183,74.2,90.9,Interpolasi SSGI 2019-2021 & BPS
+ID-KI,Kalimantan Timur,Kalimantan,2021,-0.5022,117.1536,3.83,22.8,Tinggi (20-30%),69.2,Ideal Kemenkes (60-85%),1.7,0.84,6.64,1.76,35.6,23.1,56,185,74.26,92.7,SSGI/SKI Kemenkes & BPS
+ID-KI,Kalimantan Timur,Kalimantan,2022,-0.5022,117.1536,3.87,23.9,Tinggi (20-30%),60.3,Ideal Kemenkes (60-85%),1.73,0.86,6.79,1.81,36.4,23.4,58,186,74.68,94.6,SSGI/SKI Kemenkes & BPS
+ID-KI,Kalimantan Timur,Kalimantan,2023,-0.5022,117.1536,3.91,22.9,Tinggi (20-30%),62.2,Ideal Kemenkes (60-85%),1.73,0.9,7.11,1.89,37.2,23.8,59,188,74.92,96.4,SSGI/SKI Kemenkes & BPS
+ID-KI,Kalimantan Timur,Kalimantan,2024,-0.5022,117.1536,3.95,21.9,Tinggi (20-30%),66.6,Ideal Kemenkes (60-85%),1.79,0.91,7.19,1.91,38.0,24.2,60,190,75.16,98.2,Proyeksi SKI 2023-2024 & BPS
+ID-KU,Kalimantan Utara,Kalimantan,2019,2.8375,117.3653,0.7,26.3,Tinggi (20-30%),62.4,Ideal Kemenkes (60-85%),1.52,0.67,5.29,1.41,36.0,24.8,11,54,71.99,89.7,SSGI/SKI Kemenkes & BPS
+ID-KU,Kalimantan Utara,Kalimantan,2020,2.8375,117.3653,0.71,26.9,Tinggi (20-30%),54.2,Di Bawah Ideal (<60%),1.59,0.7,5.53,1.47,36.9,25.2,11,55,72.23,91.5,Interpolasi SSGI 2019-2021 & BPS
+ID-KU,Kalimantan Utara,Kalimantan,2021,2.8375,117.3653,0.71,27.5,Tinggi (20-30%),65.9,Ideal Kemenkes (60-85%),1.62,0.74,5.85,1.55,37.8,25.6,11,55,72.29,93.4,SSGI/SKI Kemenkes & BPS
+ID-KU,Kalimantan Utara,Kalimantan,2022,2.8375,117.3653,0.72,22.1,Tinggi (20-30%),58.8,Di Bawah Ideal (<60%),1.65,0.76,6.0,1.6,38.6,26.0,12,56,72.71,95.2,SSGI/SKI Kemenkes & BPS
+ID-KU,Kalimantan Utara,Kalimantan,2023,2.8375,117.3653,0.73,17.4,Sedang (14-20%),60.1,Ideal Kemenkes (60-85%),1.68,0.8,6.32,1.68,39.5,26.4,12,56,72.95,97.1,SSGI/SKI Kemenkes & BPS
+ID-KU,Kalimantan Utara,Kalimantan,2024,2.8375,117.3653,0.74,15.7,Sedang (14-20%),60.6,Ideal Kemenkes (60-85%),1.73,0.8,6.32,1.68,40.4,26.8,12,56,73.19,98.9,Proyeksi SKI 2023-2024 & BPS
+ID-SA,Sulawesi Utara,Sulawesi,2019,1.4748,124.8421,2.57,20.8,Tinggi (20-30%),65.5,Ideal Kemenkes (60-85%),1.8,0.85,7.14,1.36,35.4,18.0,51,193,71.56,88.4,SSGI/SKI Kemenkes & BPS
+ID-SA,Sulawesi Utara,Sulawesi,2020,1.4748,124.8421,2.59,21.2,Tinggi (20-30%),56.5,Di Bawah Ideal (<60%),1.83,0.86,7.22,1.38,36.2,18.3,53,194,71.8,90.2,Interpolasi SSGI 2019-2021 & BPS
+ID-SA,Sulawesi Utara,Sulawesi,2021,1.4748,124.8421,2.62,21.6,Tinggi (20-30%),69.4,Ideal Kemenkes (60-85%),1.88,0.88,7.39,1.41,37.1,18.6,54,196,71.86,92.1,SSGI/SKI Kemenkes & BPS
+ID-SA,Sulawesi Utara,Sulawesi,2022,1.4748,124.8421,2.65,20.5,Tinggi (20-30%),61.0,Ideal Kemenkes (60-85%),1.92,0.92,7.73,1.47,37.9,18.9,56,197,72.28,94.0,SSGI/SKI Kemenkes & BPS
+ID-SA,Sulawesi Utara,Sulawesi,2023,1.4748,124.8421,2.68,21.3,Tinggi (20-30%),61.7,Ideal Kemenkes (60-85%),1.93,0.97,8.15,1.55,38.8,19.2,57,199,72.52,95.8,SSGI/SKI Kemenkes & BPS
+ID-SA,Sulawesi Utara,Sulawesi,2024,1.4748,124.8421,2.71,21.1,Tinggi (20-30%),64.0,Ideal Kemenkes (60-85%),1.98,0.98,8.23,1.57,39.7,19.5,58,201,72.76,97.6,Proyeksi SKI 2023-2024 & BPS
+ID-ST,Sulawesi Tengah,Sulawesi,2019,-0.8917,119.8707,2.96,31.3,Sangat Tinggi (≥30%),57.2,Di Bawah Ideal (<60%),1.24,0.4,3.36,0.64,26.6,23.0,39,210,68.25,84.5,SSGI/SKI Kemenkes & BPS
+ID-ST,Sulawesi Tengah,Sulawesi,2020,-0.8917,119.8707,2.99,30.5,Sangat Tinggi (≥30%),48.8,Di Bawah Ideal (<60%),1.22,0.42,3.53,0.67,27.3,23.4,40,212,68.49,86.4,Interpolasi SSGI 2019-2021 & BPS
+ID-ST,Sulawesi Tengah,Sulawesi,2021,-0.8917,119.8707,3.02,29.7,Tinggi (20-30%),62.9,Ideal Kemenkes (60-85%),1.29,0.45,3.78,0.72,27.9,23.8,41,214,68.55,88.2,SSGI/SKI Kemenkes & BPS
+ID-ST,Sulawesi Tengah,Sulawesi,2022,-0.8917,119.8707,3.06,28.2,Tinggi (20-30%),54.1,Di Bawah Ideal (<60%),1.3,0.44,3.7,0.7,28.6,24.1,42,215,68.97,90.1,SSGI/SKI Kemenkes & BPS
+ID-ST,Sulawesi Tengah,Sulawesi,2023,-0.8917,119.8707,3.09,27.2,Tinggi (20-30%),55.4,Di Bawah Ideal (<60%),1.27,0.46,3.86,0.74,29.2,24.5,43,217,69.21,91.9,SSGI/SKI Kemenkes & BPS
+ID-ST,Sulawesi Tengah,Sulawesi,2024,-0.8917,119.8707,3.12,26.4,Tinggi (20-30%),59.8,Di Bawah Ideal (<60%),1.34,0.49,4.12,0.78,29.8,24.9,44,219,69.45,93.8,Proyeksi SKI 2023-2024 & BPS
+ID-SN,Sulawesi Selatan,Sulawesi,2019,-5.1477,119.4327,8.96,30.6,Sangat Tinggi (≥30%),62.7,Ideal Kemenkes (60-85%),1.46,0.62,5.21,0.99,29.0,22.0,110,456,70.22,86.8,SSGI/SKI Kemenkes & BPS
+ID-SN,Sulawesi Selatan,Sulawesi,2020,-5.1477,119.4327,9.06,29.0,Tinggi (20-30%),55.3,Di Bawah Ideal (<60%),1.46,0.66,5.54,1.06,29.7,22.3,113,460,70.46,88.7,Interpolasi SSGI 2019-2021 & BPS
+ID-SN,Sulawesi Selatan,Sulawesi,2021,-5.1477,119.4327,9.16,27.4,Tinggi (20-30%),68.3,Ideal Kemenkes (60-85%),1.5,0.67,5.63,1.07,30.4,22.7,116,463,70.52,90.5,SSGI/SKI Kemenkes & BPS
+ID-SN,Sulawesi Selatan,Sulawesi,2022,-5.1477,119.4327,9.26,27.2,Tinggi (20-30%),62.1,Ideal Kemenkes (60-85%),1.54,0.67,5.63,1.07,31.1,23.0,119,467,70.94,92.4,SSGI/SKI Kemenkes & BPS
+ID-SN,Sulawesi Selatan,Sulawesi,2023,-5.1477,119.4327,9.36,27.4,Tinggi (20-30%),61.7,Ideal Kemenkes (60-85%),1.55,0.71,5.96,1.14,31.8,23.4,122,471,71.18,94.2,SSGI/SKI Kemenkes & BPS
+ID-SN,Sulawesi Selatan,Sulawesi,2024,-5.1477,119.4327,9.46,26.8,Tinggi (20-30%),66.2,Ideal Kemenkes (60-85%),1.6,0.73,6.13,1.17,32.5,23.8,125,475,71.42,96.0,Proyeksi SKI 2023-2024 & BPS
+ID-SG,Sulawesi Tenggara,Sulawesi,2019,-3.9985,122.5129,2.63,31.4,Sangat Tinggi (≥30%),56.8,Di Bawah Ideal (<60%),1.22,0.39,3.28,0.62,25.9,22.5,37,290,70.68,85.4,SSGI/SKI Kemenkes & BPS
+ID-SG,Sulawesi Tenggara,Sulawesi,2020,-3.9985,122.5129,2.66,30.8,Sangat Tinggi (≥30%),51.1,Di Bawah Ideal (<60%),1.22,0.4,3.36,0.64,26.5,22.8,38,293,70.92,87.2,Interpolasi SSGI 2019-2021 & BPS
+ID-SG,Sulawesi Tenggara,Sulawesi,2021,-3.9985,122.5129,2.69,30.2,Sangat Tinggi (≥30%),61.2,Ideal Kemenkes (60-85%),1.21,0.41,3.44,0.66,27.2,23.2,39,295,70.98,89.1,SSGI/SKI Kemenkes & BPS
+ID-SG,Sulawesi Tenggara,Sulawesi,2022,-3.9985,122.5129,2.72,27.7,Tinggi (20-30%),54.2,Di Bawah Ideal (<60%),1.27,0.45,3.78,0.72,27.8,23.5,40,298,71.4,91.0,SSGI/SKI Kemenkes & BPS
+ID-SG,Sulawesi Tenggara,Sulawesi,2023,-3.9985,122.5129,2.75,30.0,Sangat Tinggi (≥30%),57.6,Di Bawah Ideal (<60%),1.28,0.45,3.78,0.72,28.4,23.9,41,300,71.64,92.8,SSGI/SKI Kemenkes & BPS
+ID-SG,Sulawesi Tenggara,Sulawesi,2024,-3.9985,122.5129,2.78,29.7,Tinggi (20-30%),56.9,Di Bawah Ideal (<60%),1.29,0.45,3.78,0.72,29.0,24.3,42,302,71.88,94.6,Proyeksi SKI 2023-2024 & BPS
+ID-GO,Gorontalo,Sulawesi,2019,0.5435,123.0568,1.16,34.9,Sangat Tinggi (≥30%),59.3,Di Bawah Ideal (<60%),1.33,0.49,4.12,0.78,28.8,23.7,18,92,67.78,87.7,SSGI/SKI Kemenkes & BPS
+ID-GO,Gorontalo,Sulawesi,2020,0.5435,123.0568,1.17,31.9,Sangat Tinggi (≥30%),53.8,Di Bawah Ideal (<60%),1.37,0.51,4.28,0.82,29.5,24.1,18,93,68.02,89.5,Interpolasi SSGI 2019-2021 & BPS
+ID-GO,Gorontalo,Sulawesi,2021,0.5435,123.0568,1.18,29.0,Tinggi (20-30%),66.2,Ideal Kemenkes (60-85%),1.39,0.52,4.37,0.83,30.2,24.4,19,93,68.08,91.4,SSGI/SKI Kemenkes & BPS
+ID-GO,Gorontalo,Sulawesi,2022,0.5435,123.0568,1.2,23.8,Tinggi (20-30%),58.8,Di Bawah Ideal (<60%),1.41,0.53,4.45,0.85,30.9,24.8,20,94,68.5,93.2,SSGI/SKI Kemenkes & BPS
+ID-GO,Gorontalo,Sulawesi,2023,0.5435,123.0568,1.21,26.9,Tinggi (20-30%),58.6,Di Bawah Ideal (<60%),1.43,0.56,4.7,0.9,31.6,25.2,20,95,68.74,95.1,SSGI/SKI Kemenkes & BPS
+ID-GO,Gorontalo,Sulawesi,2024,0.5435,123.0568,1.22,25.3,Tinggi (20-30%),62.5,Ideal Kemenkes (60-85%),1.47,0.57,4.79,0.91,32.3,25.6,20,96,68.98,96.9,Proyeksi SKI 2023-2024 & BPS
+ID-SR,Sulawesi Barat,Sulawesi,2019,-2.6775,118.8862,1.42,40.4,Sangat Tinggi (≥30%),55.0,Di Bawah Ideal (<60%),0.97,0.29,2.44,0.46,22.1,21.4,14,95,65.12,86.1,SSGI/SKI Kemenkes & BPS
+ID-SR,Sulawesi Barat,Sulawesi,2020,-2.6775,118.8862,1.43,37.1,Sangat Tinggi (≥30%),46.0,Di Bawah Ideal (<60%),1.02,0.31,2.6,0.5,22.6,21.8,15,96,65.36,88.0,Interpolasi SSGI 2019-2021 & BPS
+ID-SR,Sulawesi Barat,Sulawesi,2021,-2.6775,118.8862,1.45,33.8,Sangat Tinggi (≥30%),57.6,Di Bawah Ideal (<60%),1.02,0.31,2.6,0.5,23.1,22.1,15,96,65.42,89.8,SSGI/SKI Kemenkes & BPS
+ID-SR,Sulawesi Barat,Sulawesi,2022,-2.6775,118.8862,1.46,35.0,Sangat Tinggi (≥30%),51.2,Di Bawah Ideal (<60%),1.04,0.35,2.94,0.56,23.7,22.5,16,97,65.84,91.7,SSGI/SKI Kemenkes & BPS
+ID-SR,Sulawesi Barat,Sulawesi,2023,-2.6775,118.8862,1.48,30.3,Sangat Tinggi (≥30%),52.9,Di Bawah Ideal (<60%),1.06,0.33,2.77,0.53,24.2,22.8,16,98,66.08,93.5,SSGI/SKI Kemenkes & BPS
+ID-SR,Sulawesi Barat,Sulawesi,2024,-2.6775,118.8862,1.5,28.4,Tinggi (20-30%),53.9,Di Bawah Ideal (<60%),1.06,0.34,2.86,0.54,24.7,23.1,16,99,66.32,95.3,Proyeksi SKI 2023-2024 & BPS
+ID-MA,Maluku,Maluku & Papua,2019,-3.6954,128.1814,1.83,30.4,Sangat Tinggi (≥30%),53.4,Di Bawah Ideal (<60%),1.23,0.38,3.19,0.61,29.5,22.7,31,227,65.89,85.2,SSGI/SKI Kemenkes & BPS
+ID-MA,Maluku,Maluku & Papua,2020,-3.6954,128.1814,1.85,29.5,Tinggi (20-30%),42.3,Di Bawah Ideal (<60%),1.23,0.39,3.28,0.62,30.3,23.0,31,228,66.13,87.0,Interpolasi SSGI 2019-2021 & BPS
+ID-MA,Maluku,Maluku & Papua,2021,-3.6954,128.1814,1.87,28.7,Tinggi (20-30%),58.2,Di Bawah Ideal (<60%),1.33,0.4,3.36,0.64,31.0,23.4,32,230,66.19,88.9,SSGI/SKI Kemenkes & BPS
+ID-MA,Maluku,Maluku & Papua,2022,-3.6954,128.1814,1.89,26.1,Tinggi (20-30%),48.7,Di Bawah Ideal (<60%),1.3,0.41,3.44,0.66,31.7,23.7,33,232,66.61,90.8,SSGI/SKI Kemenkes & BPS
+ID-MA,Maluku,Maluku & Papua,2023,-3.6954,128.1814,1.91,28.4,Tinggi (20-30%),50.2,Di Bawah Ideal (<60%),1.33,0.42,3.53,0.67,32.4,24.1,34,234,66.85,92.6,SSGI/SKI Kemenkes & BPS
+ID-MA,Maluku,Maluku & Papua,2024,-3.6954,128.1814,1.93,28.0,Tinggi (20-30%),53.9,Di Bawah Ideal (<60%),1.37,0.45,3.78,0.72,33.1,24.5,35,236,67.09,94.4,Proyeksi SKI 2023-2024 & BPS
+ID-MU,Maluku Utara,Maluku & Papua,2019,0.7893,127.387,1.28,29.4,Tinggi (20-30%),52.0,Di Bawah Ideal (<60%),1.16,0.36,3.02,0.58,28.1,22.2,22,144,68.16,83.8,SSGI/SKI Kemenkes & BPS
+ID-MU,Maluku Utara,Maluku & Papua,2020,0.7893,127.387,1.3,28.4,Tinggi (20-30%),43.3,Di Bawah Ideal (<60%),1.2,0.37,3.11,0.59,28.8,22.5,23,145,68.4,85.7,Interpolasi SSGI 2019-2021 & BPS
+ID-MU,Maluku Utara,Maluku & Papua,2021,0.7893,127.387,1.31,27.5,Tinggi (20-30%),55.9,Di Bawah Ideal (<60%),1.21,0.37,3.11,0.59,29.4,22.9,24,147,68.46,87.5,SSGI/SKI Kemenkes & BPS
+ID-MU,Maluku Utara,Maluku & Papua,2022,0.7893,127.387,1.33,26.1,Tinggi (20-30%),49.3,Di Bawah Ideal (<60%),1.23,0.4,3.36,0.64,30.1,23.2,24,148,68.88,89.4,SSGI/SKI Kemenkes & BPS
+ID-MU,Maluku Utara,Maluku & Papua,2023,0.7893,127.387,1.34,23.7,Tinggi (20-30%),51.8,Di Bawah Ideal (<60%),1.29,0.42,3.53,0.67,30.8,23.6,25,149,69.12,91.2,SSGI/SKI Kemenkes & BPS
+ID-MU,Maluku Utara,Maluku & Papua,2024,0.7893,127.387,1.35,22.6,Tinggi (20-30%),51.4,Di Bawah Ideal (<60%),1.29,0.44,3.7,0.7,31.5,24.0,26,150,69.36,93.0,Proyeksi SKI 2023-2024 & BPS
+ID-PB,Papua Barat,Maluku & Papua,2019,-0.8615,134.062,1.13,24.6,Tinggi (20-30%),49.6,Di Bawah Ideal (<60%),1.38,0.4,3.36,0.64,32.1,20.5,23,159,65.96,88.8,SSGI/SKI Kemenkes & BPS
+ID-PB,Papua Barat,Maluku & Papua,2020,-0.8615,134.062,1.14,25.4,Tinggi (20-30%),42.8,Di Bawah Ideal (<60%),1.41,0.42,3.53,0.67,32.9,20.8,24,160,66.2,90.7,Interpolasi SSGI 2019-2021 & BPS
+ID-PB,Papua Barat,Maluku & Papua,2021,-0.8615,134.062,1.15,26.2,Tinggi (20-30%),54.6,Di Bawah Ideal (<60%),1.41,0.43,3.61,0.69,33.7,21.1,25,161,66.26,92.5,SSGI/SKI Kemenkes & BPS
+ID-PB,Papua Barat,Maluku & Papua,2022,-0.8615,134.062,1.17,30.0,Sangat Tinggi (≥30%),47.3,Di Bawah Ideal (<60%),1.46,0.45,3.78,0.72,34.4,21.5,25,163,66.68,94.4,SSGI/SKI Kemenkes & BPS
+ID-PB,Papua Barat,Maluku & Papua,2023,-0.8615,134.062,1.18,24.8,Tinggi (20-30%),47.5,Di Bawah Ideal (<60%),1.48,0.48,4.03,0.77,35.2,21.8,26,164,66.92,96.2,SSGI/SKI Kemenkes & BPS
+ID-PB,Papua Barat,Maluku & Papua,2024,-0.8615,134.062,1.19,24.6,Tinggi (20-30%),46.6,Di Bawah Ideal (<60%),1.52,0.5,4.2,0.8,36.0,22.1,27,165,67.16,98.0,Proyeksi SKI 2023-2024 & BPS
+ID-PA,Papua,Maluku & Papua,2019,-2.5337,140.7181,4.27,33.1,Sangat Tinggi (≥30%),48.0,Di Bawah Ideal (<60%),1.02,0.26,2.18,0.42,24.2,16.7,47,425,65.52,87.4,SSGI/SKI Kemenkes & BPS
+ID-PA,Papua,Maluku & Papua,2020,-2.5337,140.7181,4.32,31.3,Sangat Tinggi (≥30%),38.2,Di Bawah Ideal (<60%),1.08,0.28,2.35,0.45,24.8,17.0,48,428,65.76,89.2,Interpolasi SSGI 2019-2021 & BPS
+ID-PA,Papua,Maluku & Papua,2021,-2.5337,140.7181,4.36,29.5,Tinggi (20-30%),53.0,Di Bawah Ideal (<60%),1.08,0.29,2.44,0.46,25.3,17.3,49,432,65.82,91.1,SSGI/SKI Kemenkes & BPS
+ID-PA,Papua,Maluku & Papua,2022,-2.5337,140.7181,4.41,34.6,Sangat Tinggi (≥30%),45.0,Di Bawah Ideal (<60%),1.13,0.29,2.44,0.46,25.9,17.5,51,435,66.24,93.0,SSGI/SKI Kemenkes & BPS
+ID-PA,Papua,Maluku & Papua,2023,-2.5337,140.7181,4.46,28.6,Tinggi (20-30%),47.7,Di Bawah Ideal (<60%),1.13,0.3,2.52,0.48,26.5,17.8,52,439,66.48,94.8,SSGI/SKI Kemenkes & BPS
+ID-PA,Papua,Maluku & Papua,2024,-2.5337,140.7181,4.51,27.7,Tinggi (20-30%),48.1,Di Bawah Ideal (<60%),1.13,0.31,2.6,0.5,27.1,18.1,53,443,66.72,96.6,Proyeksi SKI 2023-2024 & BPS
