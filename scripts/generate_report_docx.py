@@ -608,9 +608,9 @@ def build_report() -> None:
 
     _add_label(p_links, "Domain Publik (HTTP 200 OK, tanpa login): ")
     add_hyperlink(p_links, LIVE_URL, LIVE_URL, font_size_pt=9.6)
-    _add_plain(p_links, "  (Mode 2D: ")
-    add_hyperlink(p_links, LIVE_URL_2D, LIVE_URL_2D, font_size_pt=9.6)
-    _add_plain(p_links, ")\n")
+    _add_plain(p_links, "  ·  Alternatif 2D: ")
+    add_hyperlink(p_links, LIVE_URL_2D, "/2d", font_size_pt=9.6)
+    _add_plain(p_links, "\n")
     _add_label(p_links, "Repositori GitHub Publik: ")
     add_hyperlink(p_links, GITHUB_URL, GITHUB_URL, font_size_pt=9.6)
 
@@ -627,53 +627,54 @@ def build_report() -> None:
 
     add_body(
         doc,
-        "NusaSehat Analytics adalah aplikasi web analitik terbuka untuk mengeksplorasi indikator "
-        "kesehatan publik 34 provinsi Indonesia periode 2019–2024: prevalensi stunting balita, "
-        "Bed Occupancy Rate (BOR) rumah sakit, rasio dokter dan tenaga medis, angka harapan hidup "
-        "(UHH), cakupan JKN, serta profil 6 penyakit prioritas. Seluruh angka dihitung dari basis "
-        "data terstruktur dengan bobot populasi (dan bobot jumlah RS untuk BOR) serta dilengkapi "
-        "5 filter interaktif dan ekspor CSV.",
+        "NusaSehat Analytics menghimpun indikator kesehatan publik 34 provinsi Indonesia periode "
+        "2019–2024 ke dalam satu dashboard web terbuka tanpa login: prevalensi stunting balita, "
+        "Bed Occupancy Rate (BOR) rumah sakit, rasio dokter dan tenaga kesehatan, angka harapan "
+        "hidup (UHH), cakupan JKN, serta profil 6 penyakit prioritas. Seluruh angka nasional dan "
+        "kawasan dihitung dengan rata-rata tertimbang populasi (serta bobot jumlah RS untuk BOR), "
+        "dilengkapi 5 filter global, 6 jenis grafik interaktif, tabel 34 provinsi, dan ekspor CSV.",
         space_after=5.0,
     )
 
     add_callout(
         doc,
-        "Catatan Metodologi & Transparansi Dataset",
-        "Dataset pada repositori bersifat semi-sintetis terkalibrasi (dibangun melalui "
-        "scripts/build_dataset.py). Angka stunting 2019, 2021–2023 dan profil dasar 2023 merujuk "
-        "publikasi SSGI/SKI Kemenkes RI serta BPS; jeda survei 2020 diinterpolasi linier dan "
-        "tahun 2024 berupa proyeksi historis. Deret BOR/fasilitas/SDM 2019–2024 direkonstruksi "
-        "dengan seed deterministik (202505), sedangkan tabel 6 penyakit (1.224 baris) dimodelkan "
-        "sebagai ilustrasi perbandingan lintas kawasan. Poligon 34 provinsi (BAKOSURTANAL/BIG) "
-        "dan citra satelit/elevasi 3D (ESRI, SRTM/GEBCO, NASA Black Marble) merupakan data geospasial asli.",
+        "Catatan Transparansi & Metodologi Dataset (Semi-Sintetis Terkalibrasi)",
+        "Dataset disusun melalui scripts/build_dataset.py dan tidak ditarik langsung dari API "
+        "internal Kemenkes. Prevalensi stunting 2019, 2021–2023, serta profil dasar 2023 mengacu "
+        "pada publikasi SSGI/SKI Kemenkes RI dan BPS; tahun 2020 diinterpolasi linier (karena SSGI "
+        "2020 tidak dilaksanakan) dan tahun 2024 merupakan proyeksi tren historis (batas bawah 5,5%). "
+        "Deret BOR, tenaga medis, dan fasilitas 2019–2024 direkonstruksi dengan seed deterministik "
+        "(202505), sedangkan tabel 6 penyakit (1.224 baris) dimodelkan sebagai ilustrasi perbandingan "
+        "antarkawasan. Batas 34 provinsi (BAKOSURTANAL/BIG) serta citra dan elevasi bumi 3D (ESRI, "
+        "SRTM/GEBCO, NASA Black Marble) merupakan data geospasial asli.",
     )
 
     # =========================================================================
-    # BAGIAN 1 — ARSITEKTUR SISTEM (HALAMAN 1 BAWAH / HALAMAN 2)
+    # BAGIAN 1 — ARSITEKTUR SISTEM
     # =========================================================================
     add_h1(doc, "1", "Arsitektur Sistem dan Alur Data", space_before=6.0)
     add_body(
         doc,
-        "Aplikasi memakai arsitektur web tanpa status (stateless) berbasis Flask (app.py) di atas "
-        "Vercel Python Runtime. Data dibaca sekali dari SQLite terindeks (data/nusasehat.db, 204 "
-        "baris indikator kesehatan dan 1.224 baris penyakit) atau Apache Parquet lalu ditahan pada "
-        "memori menggunakan @lru_cache (data_store.py). Untuk memangkas beban jaringan, poligon "
-        "batas provinsi diambil sekali dari /api/geojson (258 KB, header Cache-Control 24 jam) "
-        "sehingga tiap pergantian filter ke /api/dashboard?geo_cached=1 hanya mentransfer ~57 KB "
-        "JSON (KPI, 6 objek grafik Plotly, narasi, dan tabel).",
+        "Sisi server dijalankan menggunakan Flask (app.py) pada Vercel Python Runtime yang bersifat "
+        "stateless. Data disimpan dalam basis data SQLite terindeks (data/nusasehat.db: 204 baris "
+        "indikator kesehatan dan 1.224 baris penyakit) serta format Apache Parquet, lalu disimpan "
+        "sementara di memori server memakai @lru_cache pada data_store.py. Untuk mempercepat "
+        "pemuatan, batas wilayah hanya diunduh sekali melalui /api/geojson (258 KB, cache 24 jam) "
+        "sehingga setiap perubahan filter ke /api/dashboard?geo_cached=1 hanya mengirim sekitar "
+        "57 KB JSON.",
     )
 
     add_styled_table(
         doc,
-        "Tabel 1. Komponen Utama Kode Sumber pada Repositori",
-        ["Berkas", "Lapisan", "Tanggung Jawab Teknis"],
+        "Tabel 1. Struktur Kode Sumber dan Tugas Tiap Modul",
+        ["Berkas", "Peran", "Tanggung Jawab Teknis"],
         [
-            ["app.py", "Backend Router", "7 endpoint: / (3D), /2d (2D Plotly), /preview-3d, /api/dashboard, /api/geojson, /api/export.csv, /health."],
-            ["data_store.py", "Akses Data", "Pembacaan Parquet/SQLite, @lru_cache(maxsize=256) untuk filter_datasets(), metadata filter & GeoJSON."],
-            ["charts.py", "Visualisasi", "Pabrik 4 KPI tertimbang, 6 grafik Plotly (Peta, Dual-Axis, Box Plot, Scatter OLS, Stacked Bar, Heatmap)."],
-            ["theme.py", "Tema Kustom", "Token Dual Mode (Gelap & Terang), katalog 5 metrik, skala warna kuantil P95, template Plotly & CSS var."],
-            ["dashboard.js", "Controller UI", "5 filter global, sinkronisasi URL query, AbortController anti-tumpang-tindih, tabel sortable & ekspor CSV."],
-            ["archipelago3d.js", "Peta 3D WebGL", "Three.js single-pass MSAA + 3 tekstur WebP lokal (599 KB), kontrol Geser/Orbit/Sinema/Atas, tanpa kunci scroll."],
+            ["app.py", "Router Backend", "Menangani 7 endpoint publik: / (3D), /2d (2D), /preview-3d, /api/dashboard, /api/geojson, /api/export.csv, dan /health."],
+            ["data_store.py", "Akses Data", "Membaca Parquet/SQLite, menyimpan cache filter via @lru_cache(maxsize=256), metadata 6 kawasan & 34 provinsi, serta GeoJSON."],
+            ["charts.py", "Visualisasi", "Menyusun 4 KPI tertimbang dan 6 grafik Plotly: Peta Koroplet, Grafik Tren Ganda, Box Plot + Jitter, Scatter OLS, Batang SDM, dan Heatmap."],
+            ["theme.py", "Tema Kustom", "Mengelola terpusat token Mode Gelap & Terang, katalog 5 metrik, skala warna persentil P95, template Plotly, dan variabel CSS."],
+            ["dashboard.js", "Kontrol Antarmuka", "Mengatur 5 filter global, sinkronisasi URL, pembatalan permintaan lama (AbortController), tabel sortable, dan ekspor CSV."],
+            ["archipelago3d.js", "Peta 3D WebGL", "Merender peta satelit 3D memakai Three.js single-pass MSAA dan 3 tekstur WebP lokal (599 KB), kontrol Geser/Orbit/Sinema/Atas tanpa kunci scroll."],
         ],
         col_widths_cm=[3.0, 2.7, 11.3],
         font_pt=8.7,
@@ -683,33 +684,33 @@ def build_report() -> None:
         doc,
         "hero_3d_light.png",
         "Gambar 1. Antarmuka utama NusaSehat Analytics (Mode Terang) di https://nusasehat-analytics.vercel.app: "
-        "peta satelit 3D 34 provinsi, 4 kartu KPI interaktif, filter kawasan kiri, kontrol kamera, dan dock filter bawah.",
+        "peta satelit 3D 34 provinsi, 4 kartu KPI interaktif, filter kawasan di kiri, kontrol kamera di kiri bawah, dan bilah filter di bawah.",
         width_cm=15.0,
     )
 
     # =========================================================================
-    # BAGIAN 2 — PANDUAN DESAIN TEMA KUSTOM (HALAMAN 3)
+    # BAGIAN 2 — PANDUAN DESAIN TEMA KUSTOM
     # =========================================================================
     add_h1(doc, "2", "Panduan Desain Tema Kustom (theme.py & atlas.css)", space_before=6.0)
     add_body(
         doc,
-        "Seluruh tampilan antarmuka HTML dan figur Plotly dikendalikan dari satu sumber kebenaran "
-        "token di theme.py yang disuntikkan ke halaman sebagai variabel CSS (--ns-*) sekaligus "
-        "diterapkan ke grafik lewat apply_clinical_layout(). Pendekatan ini menjamin pergantian "
-        "Mode Gelap dan Mode Terang selalu serempak pada peta WebGL, 5 grafik Plotly, dan tabel "
-        "tanpa kedipan awal (anti-FOUC melalui pembacaan localStorage sebelum stylesheet dimuat).",
+        "Tema kustom NusaSehat dikelola secara terpusat pada theme.py. Fungsi css_variables() "
+        "menyuntikkan seluruh variabel CSS (--ns-*) ke templates/index.html untuk Mode Gelap dan "
+        "Mode Terang, sementara apply_clinical_layout() menerapkan palet dan tipografi yang sama "
+        "ke semua grafik Plotly. Skrip pembaca preferensi tema dijalankan sebelum CSS dimuat agar "
+        "tidak terjadi perubahan warna mendadak saat halaman dibuka (anti-FOUC).",
     )
 
     add_styled_table(
         doc,
-        "Tabel 2. Spesifikasi Token dan Aturan Desain Tema Kustom NusaSehat",
-        ["Dimensi Desain", "Mode Gelap (Default)", "Mode Terang (?theme=light)", "Aturan & Alasan Teknis"],
+        "Tabel 2. Panduan Token, Skala Warna, dan Aturan Keterbacaan Tema Kustom",
+        ["Aspek Desain", "Mode Gelap (Default)", "Mode Terang (?theme=light)", "Alasan Penerapan"],
         [
-            ["Permukaan & Latar", "Biru-laut gelap (#0A131A) + panel kaca (#0F1B24)", "Kertas batu cerah (#F4F8F6) + kartu putih (#FFFFFF)", "Nol gradien CSS dekoratif agar elevasi data dan tepi peta tetap tajam."],
-            ["Kontras Tinta", "Putih/gading (#F4F8FA) di atas permukaan gelap", "Tinta gelap (#0F2420) di atas permukaan terang", "Nol teks hitam di atas blok berwarna; sel heatmap selalu bertinta putih."],
-            ["Skala Warna Metrik", "Teal (#1F6E5D) → Kuning-Oker → Merah Tua (#B9382C)", "Teal (#1F6E5D) → Terakota → Merah Tua (#B9382C)", "Stunting: rendah=teal, tinggi=merah. Metrik kapasitas dibatasi P95."],
-            ["Tipografi", "Plus Jakarta Sans (UI) & IBM Plex Mono (angka)", "Plus Jakarta Sans (UI) & IBM Plex Mono (angka)", "Angka tabular monospace menjaga kesejajaran kolom KPI dan tabel 34 provinsi."],
-            ["Responsivitas", "Desktop 1440px, Tablet 960px, Ponsel 390px", "Desktop 1440px, Tablet 960px, Ponsel 390px", "HUD mengambang berubah menjadi kartu vertikal di ponsel (overflow 0 px)."],
+            ["Warna Latar & Kartu", "Biru gelap (#0A131A) & panel kaca (#0F1B24)", "Abu-abu sangat muda (#F4F8F6) & kartu putih (#FFFFFF)", "Tidak menggunakan gradien CSS dekoratif agar batas pulau, elevasi 3D, dan garis grafik tetap jelas."],
+            ["Kontras Teks", "Teks putih/gading (#F4F8FA) pada latar gelap", "Teks gelap (#0F2420) pada latar terang", "Tidak memakai teks hitam pada blok berwarna; angka sel heatmap selalu berwarna putih (#FFFFFF)."],
+            ["Skala Warna Metrik", "Teal (#1F6E5D) → Oker → Merah Tua (#B9382C)", "Teal (#1F6E5D) → Terakota → Merah Tua (#B9382C)", "Stunting rendah=teal, tinggi=merah. Metrik kapasitas dibatasi P95 agar DKI Jakarta tidak meratakan warna 33 provinsi lain."],
+            ["Tipografi", "Plus Jakarta Sans (UI) & IBM Plex Mono (angka)", "Plus Jakarta Sans (UI) & IBM Plex Mono (angka)", "Angka monospace tabular menjaga deretan digit tetap sejajar pada kartu KPI, tooltip, dan tabel 34 provinsi."],
+            ["Tata Letak Responsif", "Desktop 1440px, Tablet 960px, Ponsel 390px", "Desktop 1440px, Tablet 960px, Ponsel 390px", "Panel kontrol di tepi peta otomatis tersusun ke bawah pada layar ponsel tanpa perlu geser horizontal."],
         ],
         col_widths_cm=[2.8, 4.1, 4.1, 6.0],
         font_pt=8.5,
@@ -719,22 +720,23 @@ def build_report() -> None:
         doc,
         "hero_3d_dark.png",
         "focus_kalteng_3d.png",
-        "Gambar 2. Kiri: Mode Gelap dengan pendar lampu malam NASA Black Marble dan penanda ekstrem Bali–NTT. "
-        "Kanan: Mode fokus 1 provinsi (Kalimantan Tengah, 21,8%) dengan judul 1 baris dan kartu spotlight kanan atas.",
+        "Gambar 2. Kiri: Mode Gelap dengan tampilan lampu kota malam hari (NASA Black Marble) dan penanda ekstrem Bali–NTT. "
+        "Kanan: Mode sorotan 1 provinsi (Kalimantan Tengah, 21,8%) dengan judul satu baris dan kartu ringkasan provinsi di kanan atas.",
         each_width_cm=8.2,
     )
 
     add_body(
         doc,
-        "Pembatasan warna pada persentil ke-95 (P95) untuk metrik kapasitas (rasio dokter dan "
-        "tempat tidur) mencegah nilai ekstrem DKI Jakarta meratakan gradasi warna 33 provinsi "
-        "lainnya. Pada peta 3D, warna koroplet dan tinggi ekstrusi daratan dipadukan dengan "
-        "tekstur relief SRTM/GEBCO serta tombol beralih cepat ke rute /2d bagi perangkat tanpa WebGL.",
+        "Untuk menjaga keterbacaan lintas grafik, tiap kawasan dibedakan dengan kombinasi warna "
+        "sekaligus bentuk simbol pada diagram pencar (lingkaran untuk Sumatera, belah ketupat untuk "
+        "Jawa & Bali, persegi untuk Kalimantan, segitiga untuk Sulawesi, bintang untuk Nusa Tenggara, "
+        "dan heksagon untuk Maluku & Papua) sehingga tetap mudah dibedakan pada cetakan hitam-putih "
+        "maupun bagi pembaca dengan keterbatasan penglihatan warna.",
         space_after=4.0,
     )
 
     # =========================================================================
-    # BAGIAN 3 — 3 TEMUAN UTAMA (KEY INSIGHTS) (HALAMAN 4 & 5)
+    # BAGIAN 3 — 3 TEMUAN UTAMA (KEY INSIGHTS)
     # =========================================================================
     add_h1(doc, "3", "Tiga Temuan Utama (Key Insights) dari Visualisasi", space_before=6.0)
 
@@ -744,18 +746,19 @@ def build_report() -> None:
     gap_24 = float(t0["stunting_pct"] - b0["stunting_pct"])
     jabar, jatim, jateng = m["top3_pop"].iloc[0], m["top3_pop"].iloc[1], m["top3_pop"].iloc[2]
 
-    add_h2(doc, "Temuan Utama 1 — Penurunan Stunting 2019–2024 Belum Mengejar Target RPJMN 14% dengan Kesenjangan 30,5 pp")
+    add_h2(doc, "Temuan Utama 1 — Penurunan Stunting Belum Mengejar Target RPJMN 14% dengan Kesenjangan 30,5 pp")
     add_body(
         doc,
-        f"Secara tertimbang penduduk, prevalensi stunting nasional turun konsisten dari "
-        f"{fmt_id(y19['stunt'])}% (2019) ke {fmt_id(y24['stunt'])}% (2024) atau turun "
-        f"{fmt_id(stunt_drop)} pp (~1,5 pp/tahun), namun masih +{fmt_id(y24['stunt'] - 14.0)} pp "
-        f"di atas target RPJMN 14,0%. Sementara itu, BOR rumah sakit pulih ke {fmt_id(y24['bor'])}% "
-        f"(dalam pita ideal Kemenkes 60–85%) pasca-kontraksi 2020 ({fmt_id(m['yearly'][1]['bor'])}%) "
-        f"dan lonjakan pandemi 2021 ({fmt_id(m['yearly'][2]['bor'])}%). Di balik rata-rata nasional, "
-        f"selisih ekstrem {t0['province']} ({fmt_id(t0['stunting_pct'])}%) vs {b0['province']} "
-        f"({fmt_id(b0['stunting_pct'])}%) mencapai {fmt_id(gap_24)} pp, sedangkan beban absolut balita "
-        f"terkonsentrasi di {jabar['province']} ({fmt_id(jabar['population_million'], 2)} jt jiwa; "
+        f"Berdasarkan rata-rata tertimbang penduduk, prevalensi stunting nasional turun konsisten "
+        f"dari {fmt_id(y19['stunt'])}% (2019) menjadi {fmt_id(y24['stunt'])}% (2024), atau berkurang "
+        f"{fmt_id(stunt_drop)} pp (sekitar 1,5 pp/tahun). Laju tersebut belum cukup mengejar target "
+        f"RPJMN 14,0% pada 2024 (masih {fmt_id(y24['stunt'] - 14.0)} pp di atas target). Sementara itu, "
+        f"BOR rumah sakit kembali pulih ke {fmt_id(y24['bor'])}% (dalam rentang ideal Kemenkes 60–85%) "
+        f"setelah sempat turun pada 2020 ({fmt_id(m['yearly'][1]['bor'])}%) dan melonjak saat puncak "
+        f"pandemi 2021 ({fmt_id(m['yearly'][2]['bor'])}%). Di balik rata-rata nasional, selisih antara "
+        f"{t0['province']} ({fmt_id(t0['stunting_pct'])}%) dan {b0['province']} "
+        f"({fmt_id(b0['stunting_pct'])}%) mencapai {fmt_id(gap_24)} pp, sedangkan jumlah absolut balita "
+        f"stunting terbesar berada di {jabar['province']} ({fmt_id(jabar['population_million'], 2)} jt jiwa; "
         f"{fmt_id(jabar['stunting_pct'])}%), {jatim['province']} ({fmt_id(jatim['population_million'], 2)} jt; "
         f"{fmt_id(jatim['stunting_pct'])}%), dan {jateng['province']} ({fmt_id(jateng['population_million'], 2)} jt; "
         f"{fmt_id(jateng['stunting_pct'])}%).",
@@ -776,7 +779,7 @@ def build_report() -> None:
     ]
     add_styled_table(
         doc,
-        "Tabel 3. Ringkasan Indikator Kesehatan Nasional Tertimbang (2019–2024)",
+        "Tabel 3. Perkembangan Indikator Kesehatan Nasional Tertimbang (2019–2024)",
         ["Tahun", "Stunting", "BOR RS", "Dokter/1rb", "TT/1rb", "UHH (Thn)", "JKN", "Total RS"],
         yr_rows,
         col_widths_cm=[1.5, 2.2, 2.1, 2.3, 1.9, 2.3, 2.2, 2.5],
@@ -787,7 +790,7 @@ def build_report() -> None:
     add_figure(
         doc,
         "act2_trend_rank.png",
-        "Gambar 3. Grafik tren sumbu ganda Stunting vs BOR RS (2019–2024) dan peringkat provinsi ekstrem 2024.",
+        "Gambar 3. Grafik tren ganda Stunting vs BOR RS (2019–2024) dan daftar peringkat provinsi ekstrem 2024.",
         width_cm=15.4,
     )
 
@@ -797,23 +800,25 @@ def build_report() -> None:
         for _, r in m["above_who_doc"].iterrows()
     ]
     above_str = ", ".join(above_items[:-1]) + f", dan {above_items[-1]}"
-    add_h2(doc, f"Temuan Utama 2 — Defisit Dokter Meluas ({m['below_who_doc']}/34 Provinsi < WHO 1,00) Berkorelasi Negatif dengan Stunting (r = {fmt_id(m['corr_doc_stunt'], 2)})")
+    add_h2(doc, f"Temuan Utama 2 — Defisit Dokter Meluas ({m['below_who_doc']}/34 Provinsi < WHO 1,00) Berkorelasi Negatif dengan Stunting")
     add_body(
         doc,
-        f"Pada 2024, {m['below_who_doc']} dari 34 provinsi berada di bawah standar minimum WHO "
-        f"1,00 dokter per 1.000 penduduk; hanya tiga provinsi yang memenuhi ambang, yaitu {above_str}. "
-        f"Sebaliknya, rasio tempat tidur rawat inap lebih merata (hanya {m['below_who_bed']} provinsi, "
-        f"NTT 0,97/1.000, di bawah 1,00). Regresi OLS pada Gambar 4 menghasilkan korelasi negatif "
-        f"moderat r = {fmt_id(m['corr_doc_stunt'], 2)}: wilayah dengan rasio dokter rendah cenderung "
-        f"mencatat stunting lebih tinggi, walau korelasi ini bukan hubungan sebab-akibat tunggal "
-        f"karena sanitasi, air bersih, dan tingkat kemiskinan ikut memengaruhi status gizi balita.",
+        f"Ketimpangan tenaga kesehatan paling tajam terlihat pada rasio dokter per 1.000 penduduk. "
+        f"Pada 2024, {m['below_who_doc']} dari 34 provinsi masih berada di bawah standar minimum WHO "
+        f"(1,00 dokter per 1.000 penduduk); hanya tiga provinsi yang melampaui ambang tersebut, yaitu "
+        f"{above_str}. Sebaliknya, rasio tempat tidur rawat inap relatif lebih merata karena hanya "
+        f"{m['below_who_bed']} provinsi (NTT, 0,97/1.000) yang berada di bawah 1,00. Diagram pencar "
+        f"pada Gambar 4 menghasilkan korelasi Pearson r = {fmt_id(m['corr_doc_stunt'], 2)}: wilayah "
+        f"dengan dokter lebih sedikit cenderung mencatat stunting lebih tinggi, meski korelasi ini "
+        f"tidak otomatis membuktikan sebab-akibat tunggal karena sanitasi, air bersih, kemiskinan, "
+        f"dan pola asuh juga berperan besar.",
     )
 
     add_figure(
         doc,
         "act2_box_scatter.png",
-        "Gambar 4. Box plot sebaran stunting antar-kawasan 2019–2024 (kiri) dan diagram pencar rasio dokter "
-        "terhadap stunting 2024 dengan garis regresi OLS serta ambang WHO 1,00 (kanan).",
+        "Gambar 4. Box plot sebaran stunting antarkawasan 2019–2024 (kiri) dan diagram pencar rasio dokter "
+        "vs stunting 2024 dengan garis regresi OLS serta ambang WHO 1,00 (kanan).",
         width_cm=15.4,
     )
 
@@ -824,51 +829,55 @@ def build_report() -> None:
     jb_tot = m["reg_wf"]["Jawa & Bali"]["total"]
     sp_ratio = jb_sp / max(0.01, nt_sp)
 
-    add_h2(doc, f"Temuan Utama 3 — Ketimpangan Dokter Spesialis ({fmt_id(sp_ratio, 1)}×) dan Pola Beban Ganda Penyakit Lintas Kawasan")
+    add_h2(doc, f"Temuan Utama 3 — Ketimpangan Dokter Spesialis ({fmt_id(sp_ratio, 1)}×) dan Perbedaan Pola Penyakit Antarkawasan")
     add_body(
         doc,
-        f"Penguraian 4 profesi SDM per 10.000 penduduk pada Gambar 5 memperlihatkan kontras struktural: "
-        f"kepadatan total tertinggi berada di Sulawesi ({fmt_id(sul_tot)}/10.000) dibandingkan Jawa & Bali "
-        f"({fmt_id(jb_tot)}/10.000) karena dominasi perawat dan bidan. Namun, distribusi dokter spesialis "
-        f"justru berbalik tajam: Jawa & Bali mencatat {fmt_id(jb_sp, 2)} spesialis/10.000 penduduk, sekitar "
-        f"{fmt_id(sp_ratio, 1)} kali lipat Nusa Tenggara ({fmt_id(nt_sp, 2)}/10.000). Pada sisi kanan "
-        f"Gambar 5, matriks 6 penyakit (normalisasi warna per baris) memperlihatkan pemisahan beban ganda "
-        f"antara PTM (Hipertensi & Diabetes di Kalimantan dan Jawa–Bali) versus PM (ISPA, Diare, TB Paru "
-        f"di kawasan timur), dengan catatan angka penyakit ini merupakan data model ilustratif.",
+        f"Rincian 4 jenis tenaga kesehatan per 10.000 penduduk pada Gambar 5 menunjukkan kepadatan "
+        f"total tertinggi justru berada di Sulawesi ({fmt_id(sul_tot)}/10.000) dibanding Jawa & Bali "
+        f"({fmt_id(jb_tot)}/10.000) karena besarnya jumlah perawat dan bidan. Sebaliknya, sebaran "
+        f"dokter spesialis timpang tajam: Jawa & Bali memiliki {fmt_id(jb_sp, 2)} spesialis per 10.000 "
+        f"penduduk, sekitar {fmt_id(sp_ratio, 1)} kali lipat Nusa Tenggara ({fmt_id(nt_sp, 2)}/10.000). "
+        f"Pada sisi kanan Gambar 5, matriks 6 penyakit (normalisasi warna per baris) memperlihatkan "
+        f"pola beban ganda antara PTM (Hipertensi & Diabetes di Kalimantan dan Jawa–Bali) versus PM "
+        f"(ISPA, Diare Balita, TB Paru di wilayah timur), dengan catatan tabel 6 penyakit ini "
+        f"merupakan data model ilustratif.",
     )
 
     add_figure(
         doc,
         "act2_workforce_heatmap.png",
-        "Gambar 5. Komposisi 4 profesi tenaga kesehatan per 10.000 penduduk (kiri) dan heatmap 6 penyakit "
-        "prioritas lintas 6 kawasan dengan normalisasi warna per baris (kanan).",
+        "Gambar 5. Komposisi 4 jenis tenaga kesehatan per 10.000 penduduk (kiri) dan heatmap 6 penyakit "
+        "prioritas × 6 kawasan dengan normalisasi warna per baris serta nilai aktual pada tiap sel (kanan).",
         width_cm=15.4,
     )
 
     # =========================================================================
-    # BAGIAN 4 — KETERBATASAN, REKOMENDASI & SITASI SUMBER RESMI (HALAMAN 6)
+    # BAGIAN 4 — KETERBATASAN, REKOMENDASI & SITASI SUMBER RESMI
     # =========================================================================
-    add_h1(doc, "4", "Keterbatasan, Rekomendasi dan Sitasi Sumber Dataset", space_before=6.0)
+    add_h1(doc, "4", "Keterbatasan, Rekomendasi, dan Sitasi Sumber Dataset", space_before=6.0)
     add_bullet(
         doc,
-        "Keterbatasan utama: ",
-        "Dataset bersifat semi-sintetis terkalibrasi (interpolasi 2020, proyeksi 2024, dan tabel "
-        "6 penyakit dimodelkan), agregasi masih pada 34 provinsi pra-pemekaran Papua (belum 514 "
-        "kabupaten/kota), serta mode peta 3D membutuhkan WebGL (tersedia rute /2d sebagai alternatif).",
+        "Keterbatasan sistem & data: ",
+        "Sebagian deret tahunan (stunting 2020/2024, rekonstruksi BOR/SDM 2019–2024, dan matriks "
+        "6 penyakit) bersifat semi-sintetis terkalibrasi; data masih diagregasi pada 34 provinsi "
+        "pra-pemekaran Papua (belum mencakup 514 kabupaten/kota); serta tampilan utama 3D memerlukan "
+        "dukungan WebGL (tersedia rute /2d untuk perangkat tanpa WebGL).",
     )
     add_bullet(
         doc,
-        "Prioritas ganda intervensi stunting: ",
-        "Pemisahan target antara provinsi berprevalensi ekstrem (NTT 36,7%, Sulawesi Tenggara 29,7%, "
-        "Aceh 28,5%) dan provinsi berpopulasi besar (Jawa Barat, Jawa Timur, Jawa Tengah) diperlukan "
-        "agar penurunan persentase dan jumlah absolut balita stunting berjalan bersamaan.",
+        "Prioritas ganda penanganan stunting: ",
+        "Program intervensi gizi perlu menyasar dua kelompok sekaligus — provinsi dengan prevalensi "
+        "tinggi (NTT 36,7%, Sulawesi Tenggara 29,7%, Aceh 28,5%, Sulawesi Barat 28,4%) untuk menekan "
+        "disparitas, serta provinsi padat penduduk (Jawa Barat, Jawa Timur, Jawa Tengah) untuk "
+        "menurunkan jumlah absolut balita stunting.",
     )
     add_bullet(
         doc,
-        "Pemerataan dokter spesialis & integrasi ETL langsung: ",
-        "Kesenjangan spesialis 3,8× menuntut insentif penugasan khusus serta penguatan telemedisin "
-        "RS daerah; pengembangan berikutnya perlu mengganti generator lokal dengan API Satu Data "
-        "Kesehatan Kemenkes dan Web API BPS untuk 38 provinsi.",
+        "Pemerataan dokter spesialis & integrasi data langsung: ",
+        "Kesenjangan dokter spesialis 3,8× antara Jawa–Bali dan Nusa Tenggara memerlukan skema "
+        "penugasan khusus disertai insentif serta penguatan rujukan telemedisin RS daerah. Pada "
+        "pengembangan lanjut, skrip generator lokal sebaiknya diganti dengan alur integrasi data "
+        "(ETL) langsung dari portal Satu Data Kesehatan Kemenkes dan Web API BPS untuk 38 provinsi.",
     )
 
     add_h2(doc, "Sitasi Sumber Dataset Resmi", space_before=6.0)
