@@ -75,21 +75,18 @@ def fmt_int_id(val: int) -> str:
     return f"{int(val):,}".replace(",", ".")
 
 
-def img_data_uri(filename: str, max_w: int = 1600) -> str:
+def img_data_uri(filename: str, max_w: int = 1280, quality: int = 80) -> str:
     p = ASSETS_DIR / filename
     if not p.exists():
         raise FileNotFoundError(f"Missing screenshot: {p}")
-    if p.stat().st_size > 650_000:
-        with Image.open(p) as im:
-            im = im.convert("RGB")
-            if im.width > max_w:
-                im = im.resize((max_w, int(im.height * (max_w / im.width))), Image.Resampling.LANCZOS)
-            buf = io.BytesIO()
-            im.save(buf, format="JPEG", quality=89, optimize=True, subsampling=0)
-            b64 = base64.b64encode(buf.getvalue()).decode("ascii")
-            return f"data:image/jpeg;base64,{b64}"
-    b64 = base64.b64encode(p.read_bytes()).decode("ascii")
-    return f"data:image/png;base64,{b64}"
+    with Image.open(p) as im:
+        im = im.convert("RGB")
+        if im.width > max_w:
+            im = im.resize((max_w, int(im.height * (max_w / im.width))), Image.Resampling.LANCZOS)
+        buf = io.BytesIO()
+        im.save(buf, format="JPEG", quality=quality, optimize=True, progressive=True)
+        b64 = base64.b64encode(buf.getvalue()).decode("ascii")
+        return f"data:image/jpeg;base64,{b64}"
 
 
 def compute_metrics() -> dict:
@@ -166,12 +163,12 @@ def build_html(m: dict) -> str:
         for r in m["yearly"]
     )
 
-    img_light = img_data_uri("hero_3d_light.png", 1550)
-    img_dark = img_data_uri("hero_3d_dark.png", 1300)
-    img_focus = img_data_uri("focus_kalteng_3d.png", 1300)
-    img_trend = img_data_uri("act2_trend_rank.png")
-    img_box = img_data_uri("act2_box_scatter.png")
-    img_wf = img_data_uri("act2_workforce_heatmap.png")
+    img_light = img_data_uri("hero_3d_light.png", max_w=1200, quality=76)
+    img_dark = img_data_uri("hero_3d_dark.png", max_w=960, quality=74)
+    img_focus = img_data_uri("focus_kalteng_3d.png", max_w=960, quality=74)
+    img_trend = img_data_uri("act2_trend_rank.png", max_w=1280, quality=82)
+    img_box = img_data_uri("act2_box_scatter.png", max_w=1280, quality=82)
+    img_wf = img_data_uri("act2_workforce_heatmap.png", max_w=1280, quality=82)
 
     doc_html = f"""<!DOCTYPE html>
 <html lang="id">
@@ -648,7 +645,14 @@ def main() -> None:
         )
         browser.close()
 
-    # Verifikasi halaman <= 6 dan tautan klik PDF aktif
+    # Optimasi struktur PDF agar ukuran file selalu aman di bawah batas 1 MB LMS
+    tmp_pdf = OUTPUT_PDF.with_suffix(".tmp.pdf")
+    raw_doc = pymupdf.open(OUTPUT_PDF)
+    raw_doc.save(tmp_pdf, garbage=4, deflate=True, clean=True)
+    raw_doc.close()
+    tmp_pdf.replace(OUTPUT_PDF)
+
+    # Verifikasi halaman <= 6, ukuran < 1 MB, dan tautan klik PDF aktif
     pdf_doc = pymupdf.open(OUTPUT_PDF)
     page_count = len(pdf_doc)
     links = []
@@ -663,9 +667,11 @@ def main() -> None:
         print(f"  Page {i+1}: chars={len(pg.get_text().strip())}, links={pg_links}")
     pdf_doc.close()
 
-    print(f"OK PDF: {OUTPUT_PDF} ({OUTPUT_PDF.stat().st_size:,} bytes) | Pages={page_count} | Links={len(links)}")
+    size_bytes = OUTPUT_PDF.stat().st_size
+    print(f"OK PDF: {OUTPUT_PDF} ({size_bytes:,} bytes / {size_bytes/1024:.1f} KB) | Pages={page_count} | Links={len(links)}")
     norm_links = {u.rstrip("/") for u in links}
     assert page_count <= 6, f"PDF melebihi batas 6 halaman: {page_count} halaman!"
+    assert size_bytes < 1_000_000, f"PDF masih >= 1 MB ({size_bytes:,} bytes)!"
     assert LIVE_URL in norm_links and LIVE_URL_2D in norm_links and GITHUB_URL in norm_links, (
         f"Tautan klik tidak lengkap: {links}"
     )
